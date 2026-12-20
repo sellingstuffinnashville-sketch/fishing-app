@@ -72,3 +72,12 @@ td.v{font-weight:700}
 .foot li{margin:3px 0}
 .err{background:var(--badbg);color:var(--bad);padding:12px;border-radius:8px;font-weight:700}
 @media (max-width:380px){ .pool{font-size:44px} h1{font-size:26px} td,th{font-size:16px} }
+.summary{border:3px solid var(--navy)}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.chip{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:#f8fafb;min-width:0}
+.chip .k{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.3px}
+.chip .k .ico{width:18px;height:18px;color:var(--lake)}
+.chip .v{font-size:21px;font-weight:800;color:var(--navy);margin-top:2px;line-height:1.2}
+.chip-note{font-size:14px;color:var(--muted);margin-top:2px}
+.chip-badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.chip-badges .badge{font-size:14px;padding:2px 8px;border-width:1.5px}

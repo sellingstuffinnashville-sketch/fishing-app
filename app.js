@@ -121,21 +121,37 @@
     return h + '</div>';
   }
 
-  function renderDay(d) {
+  function renderSummary(d) {
     var day = d.days[selected], w = day.weather, s = day.solunar;
-    var h = '<section class="card"><h2>' + esc(day.label.weekday) + ', ' + esc(day.label.date) + ' Profile</h2>';
+    var wt = d.water, wa = d.water_assessment;
+    var h = '<section class="card summary" id="summary"><h2>' + esc(day.label.weekday) + ', ' + esc(day.label.date) + ' Summary</h2>';
     h += '<div class="scores">'
       + '<div class="score"><div class="t">Comfortability</div><div class="n">' + day.comfort.score + '<small>/100</small></div><div class="l badge ' + scoreCls(day.comfort.label) + '">' + esc(day.comfort.label) + '</div></div>'
       + '<div class="score"><div class="t">Fishability</div><div class="n">' + day.fish.score + '<small>/100</small></div><div class="l badge ' + scoreCls(day.fish.label) + '">' + esc(day.fish.label) + '</div></div>'
       + '</div>';
     h += '<p class="bottom">' + esc(day.bottom_line) + '</p>';
+    function chip(icon, k, v, extra) {
+      return '<div class="chip"><div class="k">' + ICONS[icon] + esc(k) + '</div><div class="v">' + v + '</div>' + (extra || '') + '</div>';
+    }
+    h += '<div class="chips">';
+    h += chip('level', 'Pool level', num(wt.lake_pool_ft, 2) + ' ft', '<div class="chip-badges">' + levelBadge(wa.level_status) + clarityBadge(wa.clarity_risk) + '</div>');
+    h += chip('temp', 'Water temp', wt.water_temp_f !== null && wt.water_temp_f !== undefined ? num(wt.water_temp_f, 1) + '&deg;F' : 'n/a', '<div class="chip-note">Dover gauge</div>');
+    h += chip('temp', 'Air high / low', num(w.high_f) + '&deg; / ' + num(w.low_f) + '&deg;F', '<div class="chip-note">Feels ' + num(w.feels_high_f) + '&deg; / ' + num(w.feels_low_f) + '&deg;</div>');
+    h += chip('wind', 'Wind', esc(w.daylight_wind_dir) + ' ' + num(w.daylight_wind_kt) + ' kt', '<div class="chip-note">Gusts ' + num(w.daylight_gust_kt) + ' kt</div>');
+    h += chip('moon', 'Best solunar', s.best ? esc(s.best.label) : 'n/a', '<div class="chip-note">' + esc(s.rating) + ' &middot; ' + esc(s.phase_name) + '</div>');
+    h += chip('rain', 'Rain chance', num(w.pop_max) + '%', '<div class="chip-note">' + esc(w.sky) + '</div>');
+    h += '</div>';
     var rs = [];
     if (day.comfort.reasons.length) rs.push('Comfort: ' + day.comfort.reasons.join(', '));
     if (day.fish.reasons.length) rs.push('Fishing: ' + day.fish.reasons.join(', '));
     if (rs.length) { h += '<ul class="why">' + rs.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>'; }
     h += '</section>';
+    return h;
+  }
 
-    h += '<section class="card"><h2>' + ICONS.temp + 'Weather</h2><div class="grid2">';
+  function renderWeather(d) {
+    var day = d.days[selected], w = day.weather, s = day.solunar;
+    var h = '<section class="card" id="weather"><h2>' + ICONS.temp + 'Weather &middot; ' + esc(day.label.short) + '</h2><div class="grid2">';
     function kv(icon, k, v) { return '<div class="kv"><div class="k">' + ICONS[icon] + esc(k) + '</div><div class="v">' + v + '</div></div>'; }
     h += kv('cloud', 'Sky', esc(w.sky));
     h += kv('temp', 'High / Low', num(w.high_f) + '&deg;F / ' + num(w.low_f) + '&deg;F');
@@ -145,21 +161,18 @@
     h += kv('baro', 'Pressure trend 6 AM - 6 PM', trendBadge(w.pressure.trend) + ' (' + signed(w.pressure.change_6a_6p_inhg) + ')');
     h += kv('rain', 'Rain chance / amount', num(w.pop_max) + '% / ' + num(w.precip_in, 2) + ' in');
     h += kv('cloud', 'Cloud cover / humidity', num(w.cloud_avg) + '% / ' + num(w.humidity_avg) + '%');
-    h += kv('sun', 'Sunrise / Sunset', esc(s.sunrise_label) + ' / ' + esc(s.sunset_label));
-    h += kv('sun', 'First light / Last light', esc(s.first_light_label) + ' / ' + esc(s.last_light_label));
     h += '</div>';
     h += '<h3>Morning &middot; Midday &middot; Evening</h3><table><thead><tr><th>Time</th><th>Air / Feels</th><th>Wind</th><th>Rain</th></tr></thead><tbody>';
     w.snapshots.forEach(function (x) {
       h += '<tr><td class="k">' + esc(x.label) + '<br><span class="src">' + esc(x.sky) + '</span></td><td class="v">' + num(x.temp_f) + '&deg; / ' + num(x.feels_f) + '&deg;</td><td class="v">' + esc(x.wind_text) + '</td><td class="v">' + num(x.pop) + '%</td></tr>';
     });
     h += '</tbody></table><p class="src">Wind in knots (kt). Forecast: Open-Meteo.</p></section>';
+    return h;
+  }
 
-    h += '<section class="card"><h2>' + ICONS.moon + 'Sun, Moon &amp; Solunar</h2>';
-    h += '<div class="sol-row"><span class="lab">Moon phase</span><span class="val">' + esc(s.phase_name) + ' &middot; ' + num(s.illum_pct) + '% lit</span></div>';
-    if (s.phase_note) h += '<div class="sol-row"><span class="lab">Next phase</span><span class="val">' + esc(s.phase_note) + ' CT</span></div>';
-    h += '<div class="sol-row"><span class="lab">Moonrise / Moonset</span><span class="val">' + esc(s.moonrise_label) + ' / ' + esc(s.moonset_label) + '</span></div>';
-    h += '<div class="sol-row"><span class="lab">First light / Sunrise</span><span class="val">' + esc(s.first_light_label) + ' / ' + esc(s.sunrise_label) + '</span></div>';
-    h += '<div class="sol-row"><span class="lab">Sunset / Last light</span><span class="val">' + esc(s.sunset_label) + ' / ' + esc(s.last_light_label) + '</span></div>';
+  function renderSolunar(d) {
+    var day = d.days[selected], s = day.solunar;
+    var h = '<section class="card" id="solunar"><h2>' + ICONS.moon + 'Solunar &amp; Moon &middot; ' + esc(day.label.short) + '</h2>';
     h += '<div class="sol-row"><span class="lab">Solunar rating</span><span class="val">' + esc(s.rating) + ' (' + s.score + '/100)</span></div>';
     h += '<h3>Major periods (about 2 hrs)</h3>';
     if (!s.majors.length) h += '<p class="src">None in this day</p>';
@@ -167,8 +180,18 @@
     h += '<h3>Minor periods (about 1 hr)</h3>';
     if (!s.minors.length) h += '<p class="src">None in this day</p>';
     s.minors.forEach(function (m) { h += '<div class="win minor"><span>' + esc(m.cause) + '</span><span class="val">' + esc(m.label) + '</span></div>'; });
+    h += '<h3>Moon &amp; sun times</h3>';
+    h += '<div class="sol-row"><span class="lab">Moon phase</span><span class="val">' + esc(s.phase_name) + ' &middot; ' + num(s.illum_pct) + '% lit</span></div>';
+    if (s.phase_note) h += '<div class="sol-row"><span class="lab">Next phase</span><span class="val">' + esc(s.phase_note) + ' CT</span></div>';
+    h += '<div class="sol-row"><span class="lab">Moonrise / Moonset</span><span class="val">' + esc(s.moonrise_label) + ' / ' + esc(s.moonset_label) + '</span></div>';
+    h += '<div class="sol-row"><span class="lab">First light / Sunrise</span><span class="val">' + esc(s.first_light_label) + ' / ' + esc(s.sunrise_label) + '</span></div>';
+    h += '<div class="sol-row"><span class="lab">Sunset / Last light</span><span class="val">' + esc(s.sunset_label) + ' / ' + esc(s.last_light_label) + '</span></div>';
     h += '<p class="src">All times Central. First light and last light are civil twilight.</p></section>';
     return h;
+  }
+
+  function renderDetails(d) {
+    return renderSolunar(d) + renderWeather(d) + renderWater(d);
   }
 
   function renderReport(d) {
@@ -200,12 +223,14 @@
     if (!DATA || !DATA.days) { app.innerHTML = '<p class="err">Data did not load. Tap Refresh.</p>'; return; }
     if (selected >= DATA.days.length) selected = 0;
     document.getElementById('updated').textContent = 'Updated ' + DATA.updated_label + (DATA.refreshed_label ? ' · Refreshed ' + DATA.refreshed_label : '');
-    app.innerHTML = renderWater(DATA) + renderTabs(DATA) + '<div id="day">' + renderDay(DATA) + '</div>' + renderReport(DATA);
+    app.innerHTML = renderTabs(DATA) + '<div id="summary-wrap">' + renderSummary(DATA) + '</div>' + renderReport(DATA)
+      + '<div id="details">' + renderDetails(DATA) + '</div>';
     Array.prototype.forEach.call(app.querySelectorAll('.tab'), function (b) {
       b.addEventListener('click', function () {
         selected = +b.getAttribute('data-i');
         Array.prototype.forEach.call(app.querySelectorAll('.tab'), function (x) { x.setAttribute('aria-selected', String(+x.getAttribute('data-i') === selected)); });
-        document.getElementById('day').innerHTML = renderDay(DATA);
+        document.getElementById('summary-wrap').innerHTML = renderSummary(DATA);
+        document.getElementById('details').innerHTML = renderDetails(DATA);
       });
     });
     renderFoot(DATA);
