@@ -458,7 +458,14 @@
     };
   }
 
-  var api = { build: build, fmtTime: fmtTime, fmtDayTime: fmtDayTime, fmtShortDate: fmtShortDate, ctDateStr: ctDateStr,
+  function withTZ(tz, fn) {
+    var prev = TZ;
+    TZ = tz || prev;
+    try { return fn(); } finally { TZ = prev; }
+  }
+
+  var api = { withTZ: withTZ, hourlyRows: hourlyRows, weatherDay: weatherDay, rainfall: rainfall,
+    solunarDay: solunarDay, comfortScore: comfortScore, build: build, fmtTime: fmtTime, fmtDayTime: fmtDayTime, fmtShortDate: fmtShortDate, ctDateStr: ctDateStr,
     addDays: addDays, LAT: LAT, LON: LON, compass: compass, signed: signed, phaseName: phaseName, dayLabel: dayLabel };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   root.FishingCore = api;

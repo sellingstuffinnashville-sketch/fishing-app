@@ -2,9 +2,14 @@
 (function () {
   'use strict';
   var C = window.FishingCore;
-  var DATA = window.FISHING_DATA || null;
+  var ROOT = window.FISHING_DATA || null;
+  var DATA = ROOT && ROOT.version >= 3 ? (ROOT.linton || null) : ROOT; // Linton dashboard data (v2 shape)
+  var RDATA = ROOT && ROOT.version >= 3 ? (ROOT.rhine || null) : null; // Rhine hunting data
   var selected = 0;
+  var rselected = 0;
   var refreshing = false;
+  var refreshingR = false;
+  var page = 'home';
 
   var ICONS = {
     level: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15c3-3 6-3 9 0s6 3 9 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M3 20c3-3 6-3 9 0s6 3 9 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M12 3v8m-3-3 3 3 3-3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
@@ -219,6 +224,8 @@
   }
 
   function render() {
+    if (page !== 'linton') { route(); return; }
+    setHeader('linton');
     var app = document.getElementById('app');
     if (!DATA || !DATA.days) { app.innerHTML = '<p class="err">Data did not load. Tap Refresh.</p>'; return; }
     if (selected >= DATA.days.length) selected = 0;
@@ -428,11 +435,394 @@
     });
   }
 
-  document.getElementById('refresh').addEventListener('click', refresh);
+  // ---------------- v3: landing page, routing, Rhine hunting page ----------------
+  ICONS.deer = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3c0 4 1 6 3 7M17 3c0 4-1 6-3 7M4 5c1 1 2 2 3 3M20 5c-1 1-2 2-3 3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M8 10h8l-1.5 6L12 21l-2.5-5z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="10.3" cy="12.5" r=".9" fill="currentColor"/><circle cx="13.7" cy="12.5" r=".9" fill="currentColor"/></svg>';
+  ICONS.fish = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12c3-4.5 7-6.5 11-6.5 3 0 5.5 2.5 7 6.5-1.5 4-4 6.5-7 6.5-4 0-8-2-11-6.5z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M3 12l-1.5-3.5M3 12l-1.5 3.5M16 9.5v5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="18" cy="11" r="1" fill="currentColor"/></svg>';
 
-  if (!DATA) {
-    fetch('data.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) { DATA = j; render(); }).catch(function () { render(); });
+  function route() {
+    var h = (location.hash || '').replace('#', '').toLowerCase();
+    page = (h === 'linton' || h === 'rhine') ? h : 'home';
+    window.scrollTo(0, 0);
+    document.getElementById('refresh-status').textContent = '';
+    if (page === 'linton') { C.withTZ('America/Chicago', render); }
+    else if (page === 'rhine') renderRhine();
+    else renderHome();
+  }
+
+  function setHeader(which) {
+    var back = document.getElementById('back');
+    var title = document.getElementById('title');
+    var sub = document.getElementById('sub');
+    var btn = document.getElementById('refresh');
+    var upd = document.getElementById('updated');
+    back.hidden = which === 'home';
+    btn.hidden = which === 'home';
+    document.title = which === 'home' ? 'Forecasts - Linton, TN and Rhine, GA' : (which === 'linton' ? 'Fishing App - Linton Park, Lake Barkley' : 'Hunting Forecast - Rhine, GA, Ocmulgee River');
+    if (which === 'home') {
+      title.textContent = 'Forecasts';
+      sub.innerHTML = 'Choose a location';
+      upd.textContent = ROOT && ROOT.updated_label ? 'Saved update ' + ROOT.updated_label : '';
+    } else if (which === 'linton') {
+      title.textContent = 'Fishing App';
+      sub.innerHTML = 'Linton Park boat ramp &middot; Lake Barkley &middot; Cadiz, KY';
+    } else {
+      title.textContent = 'Rhine, GA';
+      sub.innerHTML = 'Ocmulgee River &middot; Hunting Forecast';
+      if (RDATA) upd.textContent = 'Updated ' + RDATA.updated_label + (RDATA.refreshed_label ? ' · Refreshed ' + RDATA.refreshed_label : '');
+      else upd.textContent = 'Data did not load';
+    }
+  }
+
+  function scorePill(name, sc) {
+    if (!sc) return '';
+    return '<span class="gpill"><span class="gp-k">' + esc(name) + '</span> <b>' + sc.score + '</b> <span class="badge ' + scoreCls(sc.label) + '">' + esc(sc.label) + '</span></span>';
+  }
+
+  function renderHome() {
+    setHeader('home');
+    var app = document.getElementById('app');
+    var h = '';
+    // Linton card
+    var ld = DATA && DATA.days ? DATA.days[0] : null;
+    h += '<a class="loc-card" href="#linton" id="card-linton"><div class="loc-top"><div>'
+      + '<div class="loc-name">Linton, TN</div><div class="loc-place">Lake Barkley</div></div>'
+      + '<span class="loc-kind">' + ICONS.fish + 'Fishing Forecast</span></div>';
+    if (ld) {
+      var wt = DATA.water, wa = DATA.water_assessment;
+      h += '<div class="loc-day">Today, ' + esc(ld.label.short) + '</div><div class="gpills">' + scorePill('Comfort', ld.comfort) + scorePill('Fishing', ld.fish) + '</div>';
+      h += '<div class="loc-glance">' + ICONS.level + 'Pool ' + num(wt.lake_pool_ft, 2) + ' ft (' + esc(wa.level_status) + ', ' + esc(wa.clarity_risk) + ') &middot; '
+        + esc(ld.weather.sky) + ', ' + num(ld.weather.low_f) + '&deg; to ' + num(ld.weather.high_f) + '&deg;F &middot; Wind ' + esc(ld.weather.daylight_wind_dir) + ' ' + num(ld.weather.daylight_wind_kt) + ' kt</div>';
+    } else h += '<div class="loc-glance">Data did not load</div>';
+    h += '<div class="loc-go">Open fishing forecast &#8250;</div></a>';
+
+    // Rhine card
+    var rd = RDATA && RDATA.days ? RDATA.days[0] : null;
+    h += '<a class="loc-card hunt" href="#rhine" id="card-rhine"><div class="loc-top"><div>'
+      + '<div class="loc-name">Rhine, GA</div><div class="loc-place">Ocmulgee River</div></div>'
+      + '<span class="loc-kind">' + ICONS.deer + 'Hunting Forecast</span></div>';
+    if (rd) {
+      var rv = RDATA.river, rs = RDATA.river_status;
+      h += '<div class="loc-day">Today, ' + esc(rd.label.short) + '</div><div class="gpills">' + scorePill('Comfort', rd.comfort) + scorePill('Hunting', rd.hunt) + '</div>';
+      h += '<div class="loc-glance">' + ICONS.level + 'River ' + num(rv.stage_ft, 2) + ' ft (' + esc(rs.status) + ') &middot; '
+        + esc(rd.weather.sky) + ', ' + num(rd.weather.low_f) + '&deg; to ' + num(rd.weather.high_f) + '&deg;F &middot; Wind ' + esc(rd.weather.daylight_wind_text_ktmph).replace(/, gusts.*$/, '') + '</div>';
+    } else h += '<div class="loc-glance">Data did not load</div>';
+    h += '<div class="loc-go">Open hunting forecast &#8250;</div></a>';
+    app.innerHTML = h;
+
+    var f = '<h2>About</h2><ul><li>Each location opens its own forecast. Tap Refresh on a location page to pull live data.</li>';
+    if (DATA) f += '<li>Linton: saved update ' + esc(DATA.updated_label) + (DATA.refreshed_label ? ', refreshed ' + esc(DATA.refreshed_label) : '') + '.</li>';
+    if (RDATA) f += '<li>Rhine: saved update ' + esc(RDATA.updated_label) + (RDATA.refreshed_label ? ', refreshed ' + esc(RDATA.refreshed_label) : '') + '.</li>';
+    f += '</ul>';
+    document.getElementById('foot').innerHTML = f;
+  }
+
+  // ---------- Rhine rendering (Eastern Time) ----------
+  function etWhen(iso) {
+    if (!iso) return 'n/a';
+    return C.withTZ('America/New_York', function () { return C.fmtDayTime(iso); }) + ' ET';
+  }
+  function riverBadge(st) {
+    var cls = st === 'Normal' ? 'b-good' : (st === 'High' ? 'b-warn' : (st === 'Flood' ? 'b-bad' : 'b-info'));
+    return '<span class="badge ' + cls + '">' + esc(st) + '</span>';
+  }
+  function ktMph(kt) { return kt === null || kt === undefined || isNaN(kt) ? 'n/a' : Math.round(kt) + ' kt (' + Math.round(kt * 1.150779) + ' mph)'; }
+
+  function renderRhineTabs(d) {
+    var h = '<div class="tabs" role="tablist">';
+    d.days.forEach(function (day, i) {
+      h += '<button class="tab" role="tab" type="button" data-i="' + i + '" aria-selected="' + (i === rselected) + '">' + esc(day.label.weekday) + '<small>' + esc(day.label.date) + '</small></button>';
+    });
+    return h + '</div>';
+  }
+
+  function renderRhineSummary(d) {
+    var day = d.days[rselected], w = day.weather, s = day.solunar;
+    var rv = d.river, rs = d.river_status;
+    var h = '<section class="card summary" id="summary"><h2>' + esc(day.label.weekday) + ', ' + esc(day.label.date) + ' Summary</h2>';
+    h += '<div class="scores">'
+      + '<div class="score"><div class="t">Comfortability</div><div class="n">' + day.comfort.score + '<small>/100</small></div><div class="l badge ' + scoreCls(day.comfort.label) + '">' + esc(day.comfort.label) + '</div></div>'
+      + '<div class="score"><div class="t">Huntability</div><div class="n">' + day.hunt.score + '<small>/100</small></div><div class="l badge ' + scoreCls(day.hunt.label) + '">' + esc(day.hunt.label) + '</div></div>'
+      + '</div>';
+    h += '<p class="bottom">' + esc(day.bottom_line) + '</p>';
+    function chip(icon, k, v, extra) {
+      return '<div class="chip"><div class="k">' + ICONS[icon] + esc(k) + '</div><div class="v">' + v + '</div>' + (extra || '') + '</div>';
+    }
+    h += '<div class="chips">';
+    h += chip('level', 'River level', num(rv.stage_ft, 2) + ' ft', '<div class="chip-badges">' + riverBadge(rs.status) + '</div><div class="chip-note">' + trendBadge(rv.trend_24h) + ' 24 hrs</div>');
+    h += chip('temp', 'Air high / low', num(w.high_f) + '&deg; / ' + num(w.low_f) + '&deg;F', '<div class="chip-note">Feels ' + num(w.feels_high_f) + '&deg; / ' + num(w.feels_low_f) + '&deg;</div>');
+    h += chip('wind', 'Wind', esc(w.daylight_wind_dir) + ' ' + ktMph(w.daylight_wind_kt), '<div class="chip-note">Gusts ' + ktMph(w.daylight_gust_kt) + '</div>');
+    h += chip('baro', 'Pressure', num(w.pressure.midday_inhg, 2) + ' inHg', '<div class="chip-note">' + trendBadge(w.pressure.trend) + ' (' + signed(w.pressure.change_6a_6p_inhg) + ')</div>');
+    h += chip('moon', 'Best solunar', s.best ? esc(s.best.label) : 'n/a', '<div class="chip-note">' + (s.best ? esc(s.best.cause) + ' &middot; ' : '') + esc(s.rating) + '</div>');
+    h += chip('rain', 'Rain chance', num(w.pop_max) + '%', '<div class="chip-note">' + esc(w.sky) + '</div>');
+    h += '</div>';
+    var rs2 = [];
+    if (day.comfort.reasons.length) rs2.push('Comfort: ' + day.comfort.reasons.join(', '));
+    if (day.hunt.reasons.length) rs2.push('Hunting: ' + day.hunt.reasons.join(', '));
+    if (rs2.length) { h += '<ul class="why">' + rs2.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>'; }
+    h += '</section>';
+    return h;
+  }
+
+  function renderRhineSolunar(d) {
+    var day = d.days[rselected], s = day.solunar;
+    var h = '<section class="card" id="solunar"><h2>' + ICONS.moon + 'Solunar &amp; Light &middot; ' + esc(day.label.short) + '</h2>';
+    h += '<div class="sol-row"><span class="lab">Solunar rating</span><span class="val">' + esc(s.rating) + ' (' + s.score + '/100)</span></div>';
+    h += '<h3>Major periods (about 2 hrs)</h3>';
+    if (!s.majors.length) h += '<p class="src">None in this day</p>';
+    s.majors.forEach(function (m) { h += '<div class="win major' + (s.best && s.best.label === m.label ? ' best' : '') + '"><span>' + esc(m.cause) + (s.best && s.best.label === m.label ? ' &middot; best' : '') + '</span><span class="val">' + esc(m.label) + '</span></div>'; });
+    h += '<h3>Minor periods (about 1 hr)</h3>';
+    if (!s.minors.length) h += '<p class="src">None in this day</p>';
+    s.minors.forEach(function (m) { h += '<div class="win minor' + (s.best && s.best.label === m.label ? ' best' : '') + '"><span>' + esc(m.cause) + (s.best && s.best.label === m.label ? ' &middot; best' : '') + '</span><span class="val">' + esc(m.label) + '</span></div>'; });
+    h += '<h3>Moon &amp; sun times</h3>';
+    h += '<div class="sol-row"><span class="lab">Moon phase</span><span class="val">' + esc(s.phase_name) + ' &middot; ' + num(s.illum_pct) + '% lit</span></div>';
+    if (s.phase_note) h += '<div class="sol-row"><span class="lab">Next phase</span><span class="val">' + esc(s.phase_note) + ' ET</span></div>';
+    h += '<div class="sol-row"><span class="lab">Moonrise / Moonset</span><span class="val">' + esc(s.moonrise_label) + ' / ' + esc(s.moonset_label) + '</span></div>';
+    h += '<div class="sol-row"><span class="lab">First light / Sunrise</span><span class="val">' + esc(s.first_light_label) + ' / ' + esc(s.sunrise_label) + '</span></div>';
+    h += '<div class="sol-row"><span class="lab">Sunset / Last light</span><span class="val">' + esc(s.sunset_label) + ' / ' + esc(s.last_light_label) + '</span></div>';
+    h += '<p class="src">All times Eastern. First light and last light are civil twilight. Computed for the hunting property at Adam Springs on the Ocmulgee River.</p></section>';
+    return h;
+  }
+
+  function renderRhineWeather(d) {
+    var day = d.days[rselected], w = day.weather;
+    var h = '<section class="card" id="weather"><h2>' + ICONS.temp + 'Weather &middot; ' + esc(day.label.short) + '</h2><div class="grid2">';
+    function kv(icon, k, v) { return '<div class="kv"><div class="k">' + ICONS[icon] + esc(k) + '</div><div class="v">' + v + '</div></div>'; }
+    h += kv('cloud', 'Sky', esc(w.sky));
+    h += kv('temp', 'High / Low', num(w.high_f) + '&deg;F / ' + num(w.low_f) + '&deg;F');
+    h += kv('temp', 'Feels like high / low', num(w.feels_high_f) + '&deg;F / ' + num(w.feels_low_f) + '&deg;F');
+    h += kv('wind', 'Wind (daylight max)', esc(w.daylight_wind_text_ktmph));
+    h += kv('baro', 'Pressure midday', num(w.pressure.midday_inhg, 2) + ' inHg');
+    h += kv('baro', 'Pressure trend 6 AM - 6 PM', trendBadge(w.pressure.trend) + ' (' + signed(w.pressure.change_6a_6p_inhg) + ')');
+    h += kv('rain', 'Rain chance / amount', num(w.pop_max) + '% / ' + num(w.precip_in, 2) + ' in');
+    h += kv('cloud', 'Cloud cover / humidity', num(w.cloud_avg) + '% / ' + num(w.humidity_avg) + '%');
+    h += '</div>';
+    h += '<h3>Morning &middot; Midday &middot; Evening</h3><table><thead><tr><th>Time</th><th>Air / Feels</th><th>Wind</th><th>Rain</th></tr></thead><tbody>';
+    w.snapshots.forEach(function (x) {
+      h += '<tr><td class="k">' + esc(x.label) + '<br><span class="src">' + esc(x.sky) + '</span></td><td class="v">' + num(x.temp_f) + '&deg; / ' + num(x.feels_f) + '&deg;</td><td class="v">' + esc(x.wind_dir) + ' ' + ktMph(x.wind_kt) + '<br><span class="src">gusts ' + ktMph(x.gust_kt) + '</span></td><td class="v">' + num(x.pop) + '%</td></tr>';
+    });
+    h += '</tbody></table>';
+    if (d.nws && d.nws.length) {
+      h += '<h3>National Weather Service forecast</h3><ul class="why">';
+      d.nws.forEach(function (p) { h += '<li><b>' + esc(p.name) + ':</b> ' + esc(p.short) + ', ' + num(p.temp_f) + '&deg;F, wind ' + esc((p.wind || '').trim()) + (p.pop !== null && p.pop !== undefined ? ', ' + p.pop + '% rain' : '') + '</li>'; });
+      h += '</ul>';
+    }
+    h += '<p class="src">Wind in knots (kt) with mph. Forecast: Open-Meteo and NWS.</p></section>';
+    return h;
+  }
+
+  function renderRhineRiver(d) {
+    var rv = d.river, rs = d.river_status, rain = d.rain, fl = rv.flood || {};
+    var h = '<section class="card water" id="river"><h2>' + ICONS.level + 'Ocmulgee River Conditions</h2>';
+    h += '<div class="pool-row"><div><div class="pool">' + num(rv.stage_ft, 2) + '<small> ft</small></div>'
+      + '<p class="src">River stage &middot; ' + esc(rv.gauge_name || '') + ' &middot; ' + esc(etWhen(rv.stage_time)) + '</p></div></div>';
+    h += '<div class="badges">' + riverBadge(rs.status)
+      + '<span class="badge b-info">' + trendBadge(rv.trend_24h) + ' 24 hrs</span>'
+      + '<span class="badge b-info">' + trendBadge(rv.trend_7d) + ' 7 days</span></div>';
+    h += '<p class="src">' + esc(rs.status_text) + (rs.to_flood_ft !== undefined && rs.to_flood_ft !== null && rs.status !== 'Flood' ? ' &middot; ' + num(rs.to_flood_ft, 2) + ' ft below flood stage' : '') + '</p>';
+    h += '<table><tbody>';
+    h += row('level', 'Change past 24 hrs', signed(rv.change_24h_ft) + ' ft &middot; ' + trendBadge(rv.trend_24h));
+    h += row('level', 'Change past 7 days', signed(rv.change_7d_ft) + ' ft &middot; ' + trendBadge(rv.trend_7d) + (rv.stage_7d_ago_ft !== undefined && rv.stage_7d_ago_ft !== null ? '<br><span class="src">7 days ago ' + num(rv.stage_7d_ago_ft, 2) + ' ft</span>' : ''));
+    h += row('level', 'NWS flood stages', 'Action ' + num(fl.action, 1) + ' ft &middot; Minor ' + num(fl.minor, 1) + ' ft<br>Moderate ' + num(fl.moderate, 1) + ' ft &middot; Major ' + num(fl.major, 1) + ' ft');
+    h += row('flow', 'Discharge', rv.discharge_cfs !== undefined && rv.discharge_cfs !== null ? comma(rv.discharge_cfs) + ' cfs<br><span class="src">' + esc(etWhen(rv.discharge_time)) + '</span>' : 'Unavailable');
+    h += row('temp', 'Water temp', rv.water_temp_f !== null && rv.water_temp_f !== undefined ? num(rv.water_temp_f, 1) + '&deg;F' : 'Not measured at this gauge');
+    h += row('rain', 'Rain near property, 72 hrs', num(rain.total_72h_in, 2) + ' in<br><span class="src">' + rain.days.map(function (x) { return esc(x.label) + ' ' + num(x.precip_in, 2) + ' in'; }).join(' &middot; ') + '</span>');
+    h += row('rain', 'Rain today so far / next 3 days', num(rain.today_so_far_in, 2) + ' in / ' + num(rain.forecast_next_3d_in, 2) + ' in');
+    h += row('level', 'Gauge', esc(rv.gauge_name || '') + '<br><span class="src">' + num(rv.distance_mi, 1) + ' mi from the hunting property (Adam Springs)</span>');
+    h += '</tbody></table></section>';
+    return h;
+  }
+
+  function renderRhineFoot(d) {
+    var rv = d.river;
+    var h = '<h2>Data Sources &amp; Notes</h2><ul>';
+    h += '<li>River stage and discharge: <a href="https://waterdata.usgs.gov/monitoring-location/' + esc(rv.gauge_id) + '/" target="_blank" rel="noopener">' + esc(rv.gauge_name) + '</a>, ' + num(rv.distance_mi, 1) + ' mi from the property. No live water temperature sensor is published at this gauge.</li>';
+    h += '<li>Flood stages: NOAA National Water Prediction Service, <a href="https://water.noaa.gov/gauges/' + esc(rv.nwps_lid) + '" target="_blank" rel="noopener">' + esc(rv.nwps_name || rv.nwps_lid) + '</a>. Status: Normal below action stage, High from action to minor flood stage, Flood at minor flood stage or above.</li>';
+    h += '<li>Weather, pressure and rainfall: Open-Meteo and National Weather Service forecast for ' + d.location.lat.toFixed(4) + ', ' + d.location.lon.toFixed(4) + '.</li>';
+    h += '<li>Sun, moon and solunar: computed with Astronomy Engine for the hunting property at Adam Springs, Georgia 31077, the spring on the northwest corner of the property on the Ocmulgee River (Google Maps pin).</li>';
+    h += '<li>Scores are guides built from temperature, wind, pressure, rain, solunar timing and river level.</li>';
+    h += '<li>Snapshot built ' + esc(d.updated_label) + '.' + (d.refreshed_label ? ' Last browser refresh ' + esc(d.refreshed_label) + '.' : '') + '</li>';
+    h += '</ul>';
+    document.getElementById('foot').innerHTML = h;
+  }
+
+  function renderRhine() {
+    setHeader('rhine');
+    var app = document.getElementById('app');
+    if (!RDATA || !RDATA.days) { app.innerHTML = '<p class="err">Data did not load. Tap Refresh.</p>'; return; }
+    if (rselected >= RDATA.days.length) rselected = 0;
+    app.innerHTML = renderRhineTabs(RDATA) + '<div id="summary-wrap">' + renderRhineSummary(RDATA) + '</div>'
+      + '<div id="details">' + renderRhineSolunar(RDATA) + renderRhineWeather(RDATA) + renderRhineRiver(RDATA) + '</div>';
+    Array.prototype.forEach.call(app.querySelectorAll('.tab'), function (b) {
+      b.addEventListener('click', function () {
+        rselected = +b.getAttribute('data-i');
+        Array.prototype.forEach.call(app.querySelectorAll('.tab'), function (x) { x.setAttribute('aria-selected', String(+x.getAttribute('data-i') === rselected)); });
+        document.getElementById('summary-wrap').innerHTML = renderRhineSummary(RDATA);
+        document.getElementById('details').innerHTML = renderRhineSolunar(RDATA) + renderRhineWeather(RDATA) + renderRhineRiver(RDATA);
+      });
+    });
+    renderRhineFoot(RDATA);
+  }
+
+  // ---------- Rhine refresh ----------
+  var RC = window.RhineCore;
+  function isoET(ms) {
+    var d = new Date(ms);
+    var p = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(d);
+    var o = {}; p.forEach(function (x) { o[x.type] = x.value; });
+    var hh = o.hour === '24' ? '00' : o.hour;
+    var probe = new Date(Date.UTC(+o.year, +o.month - 1, +o.day, 17));
+    var ph = +new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: '2-digit', hour12: false }).format(probe) % 24;
+    var off = ph - 17;
+    return o.year + '-' + o.month + '-' + o.day + 'T' + hh + ':' + o.minute + (off === -4 ? '-04:00' : '-05:00');
+  }
+  function etLabel(d) {
+    var p = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit', hour12: true }).formatToParts(d);
+    var o = {}; p.forEach(function (x) { o[x.type] = x.value; });
+    return o.weekday + ' ' + o.month + ' ' + o.day + ', ' + o.year + ' ' + o.hour + ':' + o.minute + ' ' + o.dayPeriod.toUpperCase() + ' ET';
+  }
+  function etMidnight(ds) {
+    var g = new Date(ds + 'T00:00:00-05:00');
+    var chk = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: '2-digit', hour12: false }).format(g);
+    if ((+chk % 24) !== 0) g = new Date(ds + 'T00:00:00-04:00');
+    return g;
+  }
+  function rhineAstroDays(dates) {
+    var A = window.Astronomy;
+    var obs = new A.Observer(RC.LAT, RC.LON, 56);
+    return dates.map(function (ds) {
+      var start = etMidnight(ds);
+      var nextMid = etMidnight(C.addDays(ds, 1)).getTime();
+      function within(t) { var d = t ? t.date : null; return d && d.getTime() < nextMid ? d.toISOString() : null; }
+      var st = new Date(start.getTime());
+      var noon = new Date(start.getTime() + 12 * 3600000);
+      var rs = function (body, dir) { return within(A.SearchRiseSet(body, obs, dir, st, 1.2)); };
+      var al = function (dir, a) { return within(A.SearchAltitude(A.Body.Sun, obs, dir, st, 1.2, a)); };
+      var ha = function (hh) { var r = A.SearchHourAngle(A.Body.Moon, obs, hh, st, 1); return within(r ? r.time : null); };
+      var illum = A.Illumination(A.Body.Moon, noon).phase_fraction * 100;
+      var pa = A.MoonPhase(noon);
+      function phaseTime(angle) { var t = A.SearchMoonPhase(angle, noon, 40); return t ? t.date.toISOString() : null; }
+      return {
+        date: ds,
+        sunrise: rs(A.Body.Sun, +1), sunset: rs(A.Body.Sun, -1),
+        first_light: al(+1, -6), last_light: al(-1, -6),
+        moonrise: rs(A.Body.Moon, +1), moonset: rs(A.Body.Moon, -1),
+        moon_overhead: ha(0), moon_underfoot: ha(12),
+        illum_pct: Math.round(illum * 10) / 10, phase_angle: Math.round(pa * 100) / 100,
+        next_full_moon: phaseTime(180), next_new_moon: phaseTime(0),
+        prev_full_moon: null, prev_new_moon: null
+      };
+    });
+  }
+  function usgsValues(j, param) {
+    var list = (j.value && j.value.timeSeries) || [];
+    for (var i = 0; i < list.length; i++) {
+      var ts = list[i];
+      if (ts.variable.variableCode[0].value !== param) continue;
+      var out = [];
+      ts.values[0].value.forEach(function (v) {
+        var val = parseFloat(v.value);
+        if (isNaN(val) || val <= -999999) return;
+        out.push([new Date(v.dateTime).getTime(), val, v.dateTime]);
+      });
+      return out;
+    }
+    return [];
+  }
+
+  function refreshRhine() {
+    if (refreshingR) return;
+    refreshingR = true;
+    var btn = document.getElementById('refresh');
+    var status = document.getElementById('refresh-status');
+    btn.disabled = true;
+    status.textContent = 'Refreshing live data...';
+    var base = RDATA && RDATA.inputs ? JSON.parse(JSON.stringify(RDATA.inputs)) : null;
+    if (!base) { status.textContent = 'Refresh unavailable: saved data missing.'; btn.disabled = false; refreshingR = false; return; }
+    var today = RC.dateInTZ(new Date());
+    var dates = [today, C.addDays(today, 1), C.addDays(today, 2)];
+    var omUrl = 'https://api.open-meteo.com/v1/forecast?latitude=' + RC.LAT + '&longitude=' + RC.LON + '&timezone=America%2FNew_York'
+      + '&past_days=4&forecast_days=3&wind_speed_unit=kn&temperature_unit=fahrenheit&precipitation_unit=inch'
+      + '&daily=sunrise,sunset,weather_code'
+      + '&hourly=temperature_2m,apparent_temperature,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m,wind_direction_10m,pressure_msl,cloud_cover,relative_humidity_2m,weather_code';
+    var usgs = 'https://waterservices.usgs.gov/nwis/iv/?format=json&sites=02215260&period=P9D&parameterCd=';
+    var ok = [], kept = [];
+    var jobs = [];
+    jobs.push(fetchJson(omUrl).then(function (j) { base.raw.open_meteo = j; ok.push('weather'); }, function () { kept.push('weather'); }));
+    var river = base.raw.river;
+    jobs.push(fetchJson(usgs + '00065').then(function (j) {
+      var vals = usgsValues(j, '00065');
+      if (!vals.length) throw new Error('no stage');
+      var last = vals[vals.length - 1];
+      var pairs = vals.map(function (v) { return [v[0], v[1]]; });
+      river.stage_ft = r2(last[1]);
+      river.stage_time = isoET(last[0]);
+      var p24 = atOrBefore(pairs, last[0] - 86400000), p7 = atOrBefore(pairs, last[0] - 7 * 86400000);
+      river.change_24h_ft = p24 ? r2(last[1] - p24[1]) : null;
+      river.change_7d_ft = p7 ? r2(last[1] - p7[1]) : null;
+      river.stage_7d_ago_ft = p7 ? r2(p7[1]) : null;
+      river.trend_24h = trendWord(river.change_24h_ft, 0.10);
+      river.trend_7d = trendWord(river.change_7d_ft, 0.30);
+      ok.push('USGS river gauge');
+    }, function () { kept.push('USGS river gauge'); }).catch(function () { kept.push('USGS river gauge'); }));
+    jobs.push(fetchJson(usgs + '00060').then(function (j) {
+      var q = usgsValues(j, '00060');
+      if (q.length) { river.discharge_cfs = Math.round(q[q.length - 1][1]); river.discharge_time = isoET(q[q.length - 1][0]); }
+    }, function () {}).catch(function () {}));
+    jobs.push(fetchJson(usgs + '00010').then(function (j) {
+      var t = usgsValues(j, '00010');
+      if (t.length) { river.water_temp_f = Math.round((t[t.length - 1][1] * 9 / 5 + 32) * 10) / 10; river.water_temp_time = isoET(t[t.length - 1][0]); }
+    }, function () {}).catch(function () {}));
+    jobs.push(fetchJson('https://api.water.noaa.gov/nwps/v1/gauges/ABBG1').then(function (n) {
+      var f = n.flood && n.flood.categories ? n.flood.categories : null;
+      if (f) {
+        ['action', 'minor', 'moderate', 'major'].forEach(function (k) { if (f[k] && typeof f[k].stage === 'number' && f[k].stage > -999) river.flood[k] = f[k].stage; });
+      }
+      river.nwps_category = n.status && n.status.observed ? n.status.observed.floodCategory : river.nwps_category;
+      if (n.name) river.nwps_name = n.name;
+      ok.push('NWS flood stages');
+    }, function () { kept.push('NWS flood stages'); }));
+    jobs.push(fetch('https://api.weather.gov/points/' + RC.LAT.toFixed(4) + ',' + RC.LON.toFixed(4), { cache: 'no-store' }).then(function (r) { return r.json(); })
+      .then(function (p) { return fetchJson(p.properties.forecast); })
+      .then(function (f) {
+        base.raw.nws = f.properties.periods.slice(0, 6).map(function (x) {
+          return { name: x.name, start: x.startTime, temp_f: x.temperature, wind: x.windDirection + ' ' + x.windSpeed, short: x.shortForecast, pop: x.probabilityOfPrecipitation ? x.probabilityOfPrecipitation.value : null };
+        });
+        ok.push('NWS forecast');
+      }, function () { kept.push('NWS forecast'); }));
+
+    Promise.all(jobs).then(function () {
+      base.raw.dates = dates;
+      try { base.raw.astro = rhineAstroDays(dates); ok.push('sun and moon'); } catch (e) { kept.push('sun and moon'); }
+      var built = RC.buildRhine({ raw: base.raw, updated_iso: base.updated_iso, updated_label: base.updated_label });
+      built.inputs = base;
+      built.refreshed_label = etLabel(new Date());
+      RDATA = built;
+      renderRhine();
+      var msg = 'Refreshed ' + built.refreshed_label + '. Live: ' + ok.join(', ') + '.';
+      if (kept.length) msg += ' Kept from saved update: ' + kept.join(', ') + '.';
+      status.textContent = msg;
+      window.__rhineRefreshResult = { ok: ok, kept: kept, at: built.refreshed_label };
+    }).catch(function (e) {
+      status.textContent = 'Refresh failed: ' + (e && e.message ? e.message : e) + '. Showing saved data.';
+    }).then(function () {
+      btn.disabled = false;
+      refreshingR = false;
+    });
+  }
+
+  document.getElementById('refresh').addEventListener('click', function () {
+    if (page === 'rhine') refreshRhine(); else refresh();
+  });
+  document.getElementById('back').addEventListener('click', function () { location.hash = ''; });
+  window.addEventListener('hashchange', route);
+
+  function start() {
+    if (ROOT && ROOT.version >= 3) { DATA = ROOT.linton || null; RDATA = ROOT.rhine || null; }
+    route();
+  }
+  if (!ROOT) {
+    fetch('data.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) { ROOT = j; start(); }).catch(function () { start(); });
   } else {
-    render();
+    start();
   }
 })();

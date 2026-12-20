@@ -81,3 +81,26 @@ td.v{font-weight:700}
 .chip-note{font-size:14px;color:var(--muted);margin-top:2px}
 .chip-badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
 .chip-badges .badge{font-size:14px;padding:2px 8px;border-width:1.5px}
+.back{display:inline-flex;align-items:center;min-height:44px;margin:0 0 8px;padding:6px 14px;border-radius:8px;border:2px solid #fff;background:transparent;color:#fff;font-size:18px;font-weight:800;cursor:pointer}
+.back[hidden],.refresh[hidden]{display:none}
+.loc-card{display:block;background:var(--card);border:3px solid var(--navy);border-radius:14px;padding:18px 16px 14px;margin:4px 0 18px;color:var(--ink);text-decoration:none;box-shadow:0 2px 4px rgba(0,0,0,.08)}
+.loc-card.hunt{border-color:#3f5a2a}
+.loc-card:active{transform:translateY(1px)}
+.loc-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.loc-name{font-size:34px;font-weight:800;color:var(--navy);line-height:1.05}
+.loc-card.hunt .loc-name{color:#2f4520}
+.loc-place{font-size:22px;font-weight:700;color:var(--navy2);margin-top:2px}
+.loc-kind{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;background:var(--navy);color:#fff;font-weight:800;font-size:16px}
+.loc-card.hunt .loc-kind{background:#3f5a2a}
+.loc-kind .ico{width:22px;height:22px}
+.loc-day{margin-top:12px;font-size:15px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.4px}
+.gpills{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.gpill{display:inline-flex;align-items:center;gap:6px;font-size:18px;border:1px solid var(--line);border-radius:8px;padding:4px 8px;background:#f8fafb}
+.gpill .gp-k{color:var(--muted);font-weight:700}
+.gpill b{font-size:22px;color:var(--navy)}
+.gpill .badge{font-size:15px;padding:2px 8px;border-width:1.5px}
+.loc-glance{margin-top:10px;font-size:17px;font-weight:600;color:var(--ink)}
+.loc-glance .ico{width:20px;height:20px;color:var(--lake);margin-right:4px}
+.loc-go{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:19px;font-weight:800;color:var(--lake)}
+.loc-card.hunt .loc-go{color:#3f5a2a}
+.win.best{outline:2px solid #c9a24a}

@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """
-Fishing App data builder - Linton Park boat ramp, Lake Barkley (Cadiz, KY).
+Fishing App data builder - Linton Park, Lake Barkley (CT) and Rhine, GA, Ocmulgee River (ET).
+
+One run refreshes BOTH locations into site/data.json and site/data.js.
 
 Fetches live data, computes the 3-day forecast profile (weather, solunar,
 Comfortability and Fishability) and writes site/data.json and site/data.js
@@ -274,6 +276,197 @@ def astro_days(dates):
     return out
 
 
+# ======================= Rhine, GA / Ocmulgee River (hunting) =======================
+ET = ZoneInfo("America/New_York")
+RHINE_LAT = 31.9674011   # Adam Springs, from Brian's Google Maps pin (NW corner of the hunting property on the Ocmulgee River)
+RHINE_LON = -83.2754341
+RHINE_ELEV_M = 56
+USGS_SITE = "02215260"    # Ocmulgee River at Abbeville, GA
+NWPS_LID = "ABBG1"
+
+
+def iso_et(t):
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=UTC)
+    return t.astimezone(ET).isoformat(timespec="minutes")
+
+
+def rhine_open_meteo():
+    url = ("https://api.open-meteo.com/v1/forecast?latitude=%s&longitude=%s&timezone=America%%2FNew_York"
+           "&past_days=4&forecast_days=3&wind_speed_unit=kn&temperature_unit=fahrenheit&precipitation_unit=inch"
+           "&daily=sunrise,sunset,weather_code"
+           "&hourly=temperature_2m,apparent_temperature,precipitation_probability,precipitation,wind_speed_10m,"
+           "wind_gusts_10m,wind_direction_10m,pressure_msl,cloud_cover,relative_humidity_2m,weather_code") % (RHINE_LAT, RHINE_LON)
+    return get_json(url)
+
+
+def rhine_nws():
+    try:
+        p = get_json("https://api.weather.gov/points/%s,%s" % (RHINE_LAT, RHINE_LON))
+        f = get_json(p["properties"]["forecast"])
+        return [{"name": x["name"], "start": x["startTime"], "temp_f": x["temperature"],
+                 "wind": f'{x["windDirection"]} {x["windSpeed"]}', "short": x["shortForecast"],
+                 "pop": (x.get("probabilityOfPrecipitation") or {}).get("value")}
+                for x in f["properties"]["periods"][:6]]
+    except Exception as e:
+        return {"error": str(e)}
+
+
+def rhine_astro(dates):
+    import astronomy
+    obs = astronomy.Observer(RHINE_LAT, RHINE_LON, RHINE_ELEV_M)
+
+    def et_of(t):
+        if t is None:
+            return None
+        return t.Utc().replace(tzinfo=UTC).astimezone(ET)
+
+    out = []
+    for ds in dates:
+        d = dt.date.fromisoformat(ds)
+        start_local = dt.datetime(d.year, d.month, d.day, 0, 0, tzinfo=ET)
+        end_ms = (start_local + dt.timedelta(days=1)).timestamp()
+        start = astronomy.Time(start_local.astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"))
+
+        def within(t):
+            c = et_of(t)
+            return c if (c is not None and c.timestamp() < end_ms) else None
+
+        def rs(body, direction):
+            return within(astronomy.SearchRiseSet(body, obs, direction, start, 1.2))
+
+        def alt(direction, altitude):
+            return within(astronomy.SearchAltitude(astronomy.Body.Sun, obs, direction, start, 1.2, altitude))
+
+        def ha(hours):
+            r = astronomy.SearchHourAngle(astronomy.Body.Moon, obs, hours, start, 1)
+            return within(r.time if r else None)
+
+        noon = astronomy.Time((start_local + dt.timedelta(hours=12)).astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"))
+        illum = astronomy.Illumination(astronomy.Body.Moon, noon).phase_fraction * 100
+        phase_angle = astronomy.MoonPhase(noon)
+
+        def fmt(c):
+            return c.isoformat(timespec="minutes") if c else None
+
+        out.append({
+            "date": ds,
+            "sunrise": fmt(rs(astronomy.Body.Sun, astronomy.Direction.Rise)),
+            "sunset": fmt(rs(astronomy.Body.Sun, astronomy.Direction.Set)),
+            "first_light": fmt(alt(astronomy.Direction.Rise, -6)),
+            "last_light": fmt(alt(astronomy.Direction.Set, -6)),
+            "moonrise": fmt(rs(astronomy.Body.Moon, astronomy.Direction.Rise)),
+            "moonset": fmt(rs(astronomy.Body.Moon, astronomy.Direction.Set)),
+            "moon_overhead": fmt(ha(0)),
+            "moon_underfoot": fmt(ha(12)),
+            "illum_pct": round(illum, 1),
+            "phase_angle": round(phase_angle, 2),
+            "next_full_moon": fmt(et_of(astronomy.SearchMoonPhase(180, noon, 40))),
+            "next_new_moon": fmt(et_of(astronomy.SearchMoonPhase(0, noon, 40))),
+            "prev_full_moon": fmt(et_of(astronomy.SearchMoonPhase(180, noon.AddDays(-40), 40))),
+            "prev_new_moon": fmt(et_of(astronomy.SearchMoonPhase(0, noon.AddDays(-40), 40))),
+        })
+    return out
+
+
+def usgs_series(param, days=9):
+    url = ("https://waterservices.usgs.gov/nwis/iv/?format=json&sites=%s&parameterCd=%s&period=P%dD" % (USGS_SITE, param, days))
+    d = get_json(url)
+    for ts in d["value"]["timeSeries"]:
+        if ts["variable"]["variableCode"][0]["value"] != param:
+            continue
+        out = []
+        for v in ts["values"][0]["value"]:
+            try:
+                val = float(v["value"])
+            except (TypeError, ValueError):
+                continue
+            if val <= -999999:
+                continue
+            t = dt.datetime.fromisoformat(v["dateTime"]).timestamp() * 1000
+            out.append([t, val, v["dateTime"]])
+        return {"site_name": ts["sourceInfo"]["siteName"], "unit": ts["variable"]["unit"].get("unitCode"),
+                "lat": ts["sourceInfo"]["geoLocation"]["geogLocation"]["latitude"],
+                "lon": ts["sourceInfo"]["geoLocation"]["geogLocation"]["longitude"], "values": out}
+    return {"values": []}
+
+
+def build_rhine(now):
+    notes = []
+    today = now.astimezone(ET).date()
+    dates = [(today + dt.timedelta(days=i)).isoformat() for i in range(3)]
+    raw = {"location": {
+        "name": "Rhine, GA",
+        "river": "Ocmulgee River",
+        "pin": "Adam Springs, Georgia 31077 (Google Maps pin shared by Brian), NW corner of the hunting property on the Ocmulgee River",
+        "lat": RHINE_LAT, "lon": RHINE_LON,
+        "tz": "America/New_York"}}
+    raw["open_meteo"] = rhine_open_meteo()
+    raw["nws"] = rhine_nws()
+    raw["astro"] = rhine_astro(dates)
+    raw["dates"] = dates
+
+    river = {"gauge_id": USGS_SITE, "nwps_lid": NWPS_LID}
+    try:
+        st = usgs_series("00065")
+        river["gauge_name"] = "USGS " + USGS_SITE + " " + st.get("site_name", "").title().replace("Ga", "GA").replace("At ", "at ")
+        if st.get("lat") is not None:
+            river["gauge_lat"], river["gauge_lon"] = st["lat"], st["lon"]
+            river["distance_mi"] = round(haversine_mi(RHINE_LAT, RHINE_LON, st["lat"], st["lon"]), 1)
+        vals = st["values"]
+        if vals:
+            t_last, v_last, iso_last = vals[-1]
+            river["stage_ft"] = round(v_last, 2)
+            river["stage_time"] = dt.datetime.fromisoformat(iso_last).astimezone(ET).isoformat(timespec="minutes")
+            pairs = [[v[0], v[1]] for v in vals]
+            p24 = value_at_or_before(pairs, t_last - 24 * 3600 * 1000)
+            p7 = value_at_or_before(pairs, t_last - 7 * 24 * 3600 * 1000)
+            river["change_24h_ft"] = round(v_last - p24[1], 2) if p24 else None
+            river["change_7d_ft"] = round(v_last - p7[1], 2) if p7 else None
+            river["stage_7d_ago_ft"] = round(p7[1], 2) if p7 else None
+    except Exception as e:
+        notes.append(f"USGS stage unavailable: {e}")
+    river["trend_24h"] = trend_word(river.get("change_24h_ft"), 0.10)
+    river["trend_7d"] = trend_word(river.get("change_7d_ft"), 0.30)
+    try:
+        q = usgs_series("00060")
+        if q["values"]:
+            river["discharge_cfs"] = round(q["values"][-1][1])
+            river["discharge_time"] = dt.datetime.fromisoformat(q["values"][-1][2]).astimezone(ET).isoformat(timespec="minutes")
+    except Exception as e:
+        notes.append(f"USGS discharge unavailable: {e}")
+    try:
+        wt = usgs_series("00010")
+        if wt["values"]:
+            c = wt["values"][-1][1]
+            river["water_temp_f"] = round(c * 9 / 5 + 32, 1)
+            river["water_temp_time"] = dt.datetime.fromisoformat(wt["values"][-1][2]).astimezone(ET).isoformat(timespec="minutes")
+        else:
+            river["water_temp_f"] = None
+    except Exception as e:
+        river["water_temp_f"] = None
+        notes.append(f"USGS water temp unavailable: {e}")
+    try:
+        n = get_json("https://api.water.noaa.gov/nwps/v1/gauges/%s" % NWPS_LID)
+        cats = n.get("flood", {}).get("categories", {})
+        river["flood"] = {k: (cats.get(k) or {}).get("stage") for k in ("action", "minor", "moderate", "major")}
+        river["flood"] = {k: v for k, v in river["flood"].items() if v is not None and v > -999}
+        river["nwps_category"] = ((n.get("status") or {}).get("observed") or {}).get("floodCategory")
+        river["nwps_name"] = n.get("name")
+    except Exception as e:
+        notes.append(f"NOAA NWPS flood stages unavailable: {e}")
+    raw["river"] = river
+    raw["notes"] = notes
+
+    stamp = now.astimezone(ET)
+    label = stamp.strftime("%a %b ") + str(stamp.day) + stamp.strftime(", %Y ") + stamp.strftime("%I:%M %p").lstrip("0") + " ET"
+    return {"raw": raw, "updated_iso": stamp.isoformat(timespec="seconds"), "updated_label": label}
+
+
+def main_v3():
+    main()
+
+
 def main():
     now = dt.datetime.now(CT)
     today = now.date()
@@ -417,6 +610,8 @@ def main():
     with open(os.path.join(HERE, "raw", "last_raw.json"), "w") as f:
         json.dump(raw, f, indent=1)
 
+    rhine_payload = build_rhine(dt.datetime.now(UTC))
+
     # ---- Run shared core in Node
     stamp = now.strftime("%a %b ") + str(now.day) + now.strftime(", %Y ") + now.strftime("%I:%M %p").lstrip("0") + " CT"
     payload = {"raw": raw, "report": report, "updated_iso": now.isoformat(timespec="seconds"), "updated_label": stamp}
@@ -429,16 +624,34 @@ def main():
         sys.exit(1)
     data = json.loads(res.stdout)
 
+    os.makedirs(os.path.join(HERE, "raw"), exist_ok=True)
+    with open(os.path.join(HERE, "raw", "rhine_core_in.json"), "w") as f:
+        json.dump(rhine_payload, f)
+    res = subprocess.run(["node", os.path.join(HERE, "run_rhine_core.js"), os.path.join(HERE, "raw", "rhine_core_in.json")],
+                         capture_output=True, text=True)
+    if res.returncode != 0:
+        print(res.stderr)
+        sys.exit(1)
+    rhine = json.loads(res.stdout)
+
+    combined = {
+        "app": "Fishing App",
+        "version": 3,
+        "updated_label": data["updated_label"],
+        "linton": data,
+        "rhine": rhine,
+    }
     os.makedirs(SITE, exist_ok=True)
-    js = json.dumps(data, indent=1, ensure_ascii=False)
+    js = json.dumps(combined, indent=1, ensure_ascii=False)
     with open(os.path.join(SITE, "data.json"), "w") as f:
         f.write(js + "\n")
     with open(os.path.join(SITE, "data.js"), "w") as f:
         f.write("window.FISHING_DATA = " + js + ";\n")
-    print("Updated", stamp)
-    print(json.dumps({k: data[k] for k in ("water",) }, indent=1)[:3000])
-    for d in data["days"]:
-        print(d["date"], "comfort", d["comfort"]["score"], d["comfort"]["label"], "| fish", d["fish"]["score"], d["fish"]["label"])
+    print("Rhine updated", rhine["updated_label"])
+    print(json.dumps(rhine["river"], indent=1))
+    print(json.dumps(rhine["river_status"], indent=1))
+    for d in rhine["days"]:
+        print(d["date"], "comfort", d["comfort"]["score"], d["comfort"]["label"], "| hunt", d["hunt"]["score"], d["hunt"]["label"])
         print("   ", d["bottom_line"])
 
 
