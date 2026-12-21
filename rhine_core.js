@@ -169,6 +169,32 @@
       facingArc: true,
       badWinds: [],
       cautionWinds: []
+    },
+    {
+      id: 'bret-stand',
+      name: "Bret's Stand", labelPos: 'right',
+      lat: 31.9709107, lon: -83.2708524,
+      mapsUrl: 'https://maps.app.goo.gl/1N76wzwvRhkDzBtv9',
+      note: 'Lanes NNE & SW \u00b7 Avoid NE, ENE, S, SSW',
+      shortNote: 'Lanes NNE & SW', avoidText: 'Avoid NE, ENE, S, SSW',
+      fieldDir: 'NNE',
+      facingDeg: 10,
+      facingDegs: [10, 225],
+      badWinds: ['NE', 'ENE', 'S', 'SSW'],
+      cautionWinds: ['NNE', 'E', 'SW']
+    },
+    {
+      id: 'tin-can',
+      name: 'Tin Can', labelPos: 'above',
+      lat: 31.96511, lon: -83.270265,
+      mapsUrl: 'https://maps.app.goo.gl/GSTqhwrXSoKZpaLn9',
+      note: 'Woods lanes ENE, SSE & SW \u00b7 Multi',
+      shortNote: 'Woods lanes ENE, SSE & SW \u00b7 Multi',
+      fieldDir: 'ENE',
+      facingDeg: 155,
+      facingDegs: [60, 155, 225],
+      badWinds: [],
+      cautionWinds: []
     }
   ];
   var PERIODS = [

@@ -1,7 +1,7 @@
 window.FISHING_DATA = {
  "app": "Fishing App",
  "version": 3,
- "updated_label": "Mon Dec 21, 2026 7:53 AM CT",
+ "updated_label": "Mon Dec 21, 2026 8:26 AM CT",
  "linton": {
   "app": "Fishing App",
   "location": {
@@ -12,8 +12,8 @@ window.FISHING_DATA = {
    "lon": -87.9105625,
    "coords_source": "Google Maps pin shared by Brian (Linton Park), plus code M3QQ+2Q Cadiz, Kentucky"
   },
-  "updated_iso": "2026-12-21T07:53:01-06:00",
-  "updated_label": "Mon Dec 21, 2026 7:53 AM CT",
+  "updated_iso": "2026-12-21T08:26:20-06:00",
+  "updated_label": "Mon Dec 21, 2026 8:26 AM CT",
   "water": {
    "sources": [
     "USACE CWMS Barkley Lock & Dam hourly pool (BAHK2)",
@@ -60,7 +60,7 @@ window.FISHING_DATA = {
     "clarity": "Muddy",
     "as_of": "6 AM CST Dec. 21",
     "url": "https://www.explorekentuckylake.com/lake-levels/",
-    "fetched_at": "2026-12-21T07:53-06:00"
+    "fetched_at": "2026-12-21T08:26-06:00"
    },
    "pool_ft": 354.46,
    "pool_time": "2026-12-21T07:30-06:00",
@@ -88,7 +88,7 @@ window.FISHING_DATA = {
     "TVA clarity reading via Explore Kentucky Lake: Muddy (as of 6 AM CST Dec. 21)",
     "Rain near Linton past 72 hrs: 0.00 in",
     "Barkley discharge 30,200 cfs (above average)",
-    "Rain forecast next 3 days: 0.98 in"
+    "Rain forecast next 3 days: 0.46 in"
    ]
   },
   "rain": {
@@ -111,7 +111,7 @@ window.FISHING_DATA = {
    ],
    "total_72h_in": 0,
    "today_so_far_in": 0,
-   "forecast_next_3d_in": 0.98
+   "forecast_next_3d_in": 0.46
   },
   "days": [
    {
@@ -122,7 +122,7 @@ window.FISHING_DATA = {
      "date": "Dec 21"
     },
     "weather": {
-     "high_f": 59,
+     "high_f": 58,
      "low_f": 40,
      "feels_high_f": 54,
      "feels_low_f": 34,
@@ -130,24 +130,24 @@ window.FISHING_DATA = {
      "sky_worst": "Overcast",
      "worst_code": 3,
      "wind_max_kt": 7,
-     "gust_max_kt": 16,
+     "gust_max_kt": 14,
      "wind_dir": "SSW",
-     "wind_text": "SSW 7 kt, gusts 16 kt",
+     "wind_text": "SSW 7 kt, gusts 14 kt",
      "daylight_wind_kt": 7,
-     "daylight_gust_kt": 16,
+     "daylight_gust_kt": 14,
      "daylight_wind_dir": "SSW",
-     "daylight_wind_text": "SSW 7 kt, gusts 16 kt",
+     "daylight_wind_text": "SSW 7 kt, gusts 14 kt",
      "precip_in": 0,
      "pop_max": 0,
-     "cloud_avg": 1,
+     "cloud_avg": 5,
      "humidity_avg": 66,
      "pressure": {
-      "morning_inhg": 30.01,
+      "morning_inhg": 30.03,
       "midday_inhg": 30.04,
       "evening_inhg": 30,
-      "change_6a_6p_inhg": -0.01,
-      "trend": "Steady",
-      "change_24h_inhg": -0.03
+      "change_6a_6p_inhg": -0.04,
+      "trend": "Falling",
+      "change_24h_inhg": -0.06
      },
      "snapshots": [
       {
@@ -156,23 +156,23 @@ window.FISHING_DATA = {
        "feels_f": 35,
        "wind_kt": 4,
        "gust_kt": 11,
-       "wind_dir": "SSE",
-       "wind_text": "SSE 4 kt, gusts 11 kt",
+       "wind_dir": "SE",
+       "wind_text": "SE 4 kt, gusts 11 kt",
        "pop": 0,
        "cloud": 0,
-       "pressure_inhg": 30.06,
+       "pressure_inhg": 30.01,
        "sky": "Clear"
       },
       {
        "label": "Midday",
        "temp_f": 55,
-       "feels_f": 51,
+       "feels_f": 50,
        "wind_kt": 6,
        "gust_kt": 11,
-       "wind_dir": "SSW",
-       "wind_text": "SSW 6 kt, gusts 11 kt",
+       "wind_dir": "SW",
+       "wind_text": "SW 6 kt, gusts 11 kt",
        "pop": 0,
-       "cloud": 2,
+       "cloud": 1,
        "pressure_inhg": 30.04,
        "sky": "Clear"
       },
@@ -181,12 +181,12 @@ window.FISHING_DATA = {
        "temp_f": 53,
        "feels_f": 49,
        "wind_kt": 5,
-       "gust_kt": 14,
+       "gust_kt": 12,
        "wind_dir": "SSW",
-       "wind_text": "SSW 5 kt, gusts 14 kt",
+       "wind_text": "SSW 5 kt, gusts 12 kt",
        "pop": 0,
-       "cloud": 0,
-       "pressure_inhg": 30,
+       "cloud": 21,
+       "pressure_inhg": 29.99,
        "sky": "Clear"
       }
      ],
@@ -278,17 +278,17 @@ window.FISHING_DATA = {
      ]
     },
     "fish": {
-     "score": 77,
+     "score": 76,
      "label": "Good",
      "reasons": [
       "level near winter pool",
       "level steady",
       "above-average current",
       "muddy water",
-      "steady barometer"
+      "barometer falling slowly"
      ]
     },
-    "bottom_line": "Water 354.70 ft and rising (normal for winter pool) and muddy. Clear, 40°F to 59°F, wind SSW 7 kt, gusts 16 kt. Best solunar window 8:18 AM - 10:18 AM (moon underfoot). Comfort great and fishing good."
+    "bottom_line": "Water 354.70 ft and rising (normal for winter pool) and muddy. Clear, 40°F to 58°F, wind SSW 7 kt, gusts 14 kt. Best solunar window 8:18 AM - 10:18 AM (moon underfoot). Comfort great and fishing good."
    },
    {
     "date": "2026-12-22",
@@ -298,71 +298,71 @@ window.FISHING_DATA = {
      "date": "Dec 22"
     },
     "weather": {
-     "high_f": 64,
-     "low_f": 42,
-     "feels_high_f": 59,
-     "feels_low_f": 37,
-     "sky": "Clear, heavy rain later",
-     "sky_worst": "Heavy rain",
-     "worst_code": 65,
-     "wind_max_kt": 15,
-     "gust_max_kt": 33,
+     "high_f": 63,
+     "low_f": 44,
+     "feels_high_f": 60,
+     "feels_low_f": 38,
+     "sky": "Overcast, drizzle later",
+     "sky_worst": "Drizzle",
+     "worst_code": 53,
+     "wind_max_kt": 12,
+     "gust_max_kt": 30,
      "wind_dir": "SSE",
-     "wind_text": "SSE 15 kt, gusts 33 kt",
-     "daylight_wind_kt": 10,
+     "wind_text": "SSE 12 kt, gusts 30 kt",
+     "daylight_wind_kt": 8,
      "daylight_gust_kt": 23,
-     "daylight_wind_dir": "S",
-     "daylight_wind_text": "S 10 kt, gusts 23 kt",
-     "precip_in": 0.71,
+     "daylight_wind_dir": "SE",
+     "daylight_wind_text": "SE 8 kt, gusts 23 kt",
+     "precip_in": 0.06,
      "pop_max": 89,
-     "cloud_avg": 31,
-     "humidity_avg": 75,
+     "cloud_avg": 65,
+     "humidity_avg": 71,
      "pressure": {
-      "morning_inhg": 30,
+      "morning_inhg": 29.97,
       "midday_inhg": 29.92,
-      "evening_inhg": 29.8,
-      "change_6a_6p_inhg": -0.2,
+      "evening_inhg": 29.82,
+      "change_6a_6p_inhg": -0.15,
       "trend": "Falling",
-      "change_24h_inhg": -0.27
+      "change_24h_inhg": -0.25
      },
      "snapshots": [
       {
        "label": "Morning",
-       "temp_f": 43,
-       "feels_f": 38,
-       "wind_kt": 4,
-       "gust_kt": 11,
-       "wind_dir": "SSE",
-       "wind_text": "SSE 4 kt, gusts 11 kt",
+       "temp_f": 45,
+       "feels_f": 40,
+       "wind_kt": 5,
+       "gust_kt": 14,
+       "wind_dir": "S",
+       "wind_text": "S 5 kt, gusts 14 kt",
        "pop": 0,
-       "cloud": 0,
-       "pressure_inhg": 29.99,
+       "cloud": 3,
+       "pressure_inhg": 29.97,
        "sky": "Clear"
       },
       {
        "label": "Midday",
-       "temp_f": 60,
+       "temp_f": 59,
        "feels_f": 56,
-       "wind_kt": 10,
-       "gust_kt": 21,
+       "wind_kt": 8,
+       "gust_kt": 20,
        "wind_dir": "S",
-       "wind_text": "S 10 kt, gusts 21 kt",
+       "wind_text": "S 8 kt, gusts 20 kt",
        "pop": 1,
-       "cloud": 16,
+       "cloud": 83,
        "pressure_inhg": 29.92,
-       "sky": "Clear"
+       "sky": "Overcast"
       },
       {
        "label": "Evening",
-       "temp_f": 59,
-       "feels_f": 55,
+       "temp_f": 58,
+       "feels_f": 52,
        "wind_kt": 8,
-       "gust_kt": 21,
-       "wind_dir": "SSE",
-       "wind_text": "SSE 8 kt, gusts 21 kt",
+       "gust_kt": 19,
+       "wind_dir": "SE",
+       "wind_text": "SE 8 kt, gusts 19 kt",
        "pop": 8,
-       "cloud": 92,
-       "pressure_inhg": 29.81,
+       "cloud": 74,
+       "pressure_inhg": 29.82,
        "sky": "Overcast"
       }
      ],
@@ -450,13 +450,13 @@ window.FISHING_DATA = {
      "score": 55,
      "label": "Fair",
      "reasons": [
-      "cold start, feels like 37°F",
+      "cold start, feels like 38°F",
       "gusts 23 kt",
       "89% rain chance"
      ]
     },
     "fish": {
-     "score": 59,
+     "score": 64,
      "label": "Fair",
      "reasons": [
       "level near winter pool",
@@ -464,11 +464,10 @@ window.FISHING_DATA = {
       "above-average current",
       "muddy water",
       "barometer falling fast",
-      "gusts 23 kt",
-      "heavy rain"
+      "gusts 23 kt"
      ]
     },
-    "bottom_line": "Water 354.70 ft and rising (normal for winter pool) and muddy. Clear, heavy rain later, 42°F to 64°F, wind S 10 kt, gusts 23 kt, 89% rain chance. Best solunar window 9:22 AM - 11:22 AM (moon underfoot). Comfort fair and fishing fair."
+    "bottom_line": "Water 354.70 ft and rising (normal for winter pool) and muddy. Overcast, drizzle later, 44°F to 63°F, wind SE 8 kt, gusts 23 kt, 89% rain chance. Best solunar window 9:22 AM - 11:22 AM (moon underfoot). Comfort fair and fishing fair."
    },
    {
     "date": "2026-12-23",
@@ -486,14 +485,14 @@ window.FISHING_DATA = {
      "sky_worst": "Thunderstorms",
      "worst_code": 95,
      "wind_max_kt": 16,
-     "gust_max_kt": 36,
+     "gust_max_kt": 32,
      "wind_dir": "SSW",
-     "wind_text": "SSW 16 kt, gusts 36 kt",
+     "wind_text": "SSW 16 kt, gusts 32 kt",
      "daylight_wind_kt": 16,
      "daylight_gust_kt": 32,
      "daylight_wind_dir": "SSW",
      "daylight_wind_text": "SSW 16 kt, gusts 32 kt",
-     "precip_in": 0.27,
+     "precip_in": 0.41,
      "pop_max": 96,
      "cloud_avg": 90,
      "humidity_avg": 83,
@@ -510,10 +509,10 @@ window.FISHING_DATA = {
        "label": "Morning",
        "temp_f": 60,
        "feels_f": 56,
-       "wind_kt": 15,
+       "wind_kt": 14,
        "gust_kt": 31,
-       "wind_dir": "S",
-       "wind_text": "S 15 kt, gusts 31 kt",
+       "wind_dir": "SSE",
+       "wind_text": "SSE 14 kt, gusts 31 kt",
        "pop": 96,
        "cloud": 100,
        "pressure_inhg": 29.61,
@@ -710,7 +709,7 @@ window.FISHING_DATA = {
   },
   "inputs": {
    "raw": {
-    "fetched_at": "2026-12-21T07:53:01-06:00",
+    "fetched_at": "2026-12-21T08:26:20-06:00",
     "location": {
      "name": "Linton Park (Linton Public Use Area) boat ramp",
      "address": "6511 Linton Rd, Cadiz, KY 42211",
@@ -722,7 +721,7 @@ window.FISHING_DATA = {
     "open_meteo": {
      "latitude": 36.69376,
      "longitude": -87.90478,
-     "generationtime_ms": 0.4729032516479492,
+     "generationtime_ms": 0.4843473434448242,
      "utc_offset_seconds": -21600,
      "timezone": "America/Chicago",
      "timezone_abbreviation": "GMT-6",
@@ -1015,55 +1014,55 @@ window.FISHING_DATA = {
        43.3,
        42.3,
        41.7,
-       40.5,
-       39.6,
-       42.2,
+       40.8,
+       39.5,
+       42.1,
+       46.5,
+       49.3,
+       52.4,
+       55.1,
+       57.2,
+       58.2,
+       58.3,
+       56.5,
+       52.2,
+       49.6,
+       48,
+       47.3,
+       47.3,
+       47.1,
        46.7,
-       49.4,
-       52.6,
-       55.4,
-       57.7,
-       58.8,
-       58.9,
-       57,
-       52.6,
-       50.1,
-       48.4,
-       47.5,
-       47.4,
-       47.5,
-       47.9,
+       47,
+       49.5,
+       48.8,
+       46.8,
        45.7,
-       45.2,
-       44.8,
-       44.3,
-       43.4,
-       42.9,
-       42.6,
-       42.3,
-       44.7,
-       50.5,
-       55.2,
-       58.1,
-       60.6,
-       62.1,
-       63.5,
-       63.2,
-       61.3,
-       58.8,
-       58.1,
-       59,
-       54.4,
-       51.9,
-       54.3,
-       55.6,
-       56.3,
-       56.6,
-       57.6,
-       57.8,
-       58.5,
+       45,
+       44.4,
+       43.7,
+       46.4,
+       51.2,
+       54,
+       57,
        59.9,
-       60.8,
+       61.4,
+       63,
+       61.1,
+       59.9,
+       56.8,
+       56.1,
+       56.5,
+       56.6,
+       54.5,
+       53.6,
+       55.5,
+       57.2,
+       57.7,
+       58.5,
+       58.3,
+       57.8,
+       58.3,
+       60,
        59.6,
        59,
        60.4,
@@ -1185,55 +1184,55 @@ window.FISHING_DATA = {
        36.8,
        35.9,
        36,
-       34.6,
-       33.8,
-       37.1,
-       40.5,
-       44,
-       48.1,
-       51.1,
-       53.3,
-       54.2,
-       54.3,
-       53,
-       48.9,
-       46.4,
-       44.5,
-       43.3,
-       43.3,
-       42.6,
-       43,
-       40.7,
-       40.3,
-       39.8,
-       39.4,
-       38.5,
-       37.7,
-       37.4,
-       37.2,
-       40.2,
-       45.3,
-       50.6,
+       34.7,
+       33.5,
+       36.9,
+       40.6,
+       43.9,
+       47.5,
+       50.7,
+       52.7,
        53.5,
-       56.2,
-       57.9,
-       59,
-       59.2,
-       57,
-       54.5,
-       53.1,
-       51,
-       45.8,
-       45,
-       48.7,
-       49.3,
-       50,
-       50.4,
-       51.3,
-       52.4,
-       54.1,
+       53.9,
+       53,
+       48.5,
+       45.6,
+       43.9,
+       42.7,
+       42.7,
+       42.1,
+       41.8,
+       41.6,
+       44.5,
+       43.4,
+       41.2,
+       39.9,
+       39,
+       38.9,
+       38.4,
+       41.5,
+       46,
+       49.9,
+       53.2,
        56.6,
-       55.9,
+       58.5,
+       60.1,
+       58.3,
+       55.7,
+       51.6,
+       49.9,
+       49.6,
+       49.7,
+       48.2,
+       48.4,
+       50.6,
+       53.1,
+       54.2,
+       53.2,
+       54,
+       54.1,
+       56.3,
+       55.7,
        55.7,
        55.1,
        57.3,
@@ -1563,17 +1562,17 @@ window.FISHING_DATA = {
        0,
        0,
        0,
-       0.283,
-       0.354,
-       0.042,
+       0,
        0.028,
-       0.044,
-       0.012,
+       0.028,
        0,
        0,
        0,
-       0.016,
-       0.02,
+       0.114,
+       0.055,
+       0.032,
+       0.008,
+       0.015,
        0.004,
        0.024,
        0,
@@ -1695,55 +1694,55 @@ window.FISHING_DATA = {
        4.3,
        4,
        3.2,
-       4.1,
-       3.8,
-       3.3,
-       6.1,
-       5.5,
-       4.6,
-       5,
-       6,
-       6.6,
-       6.7,
-       5.3,
-       4.1,
-       4.1,
-       4.3,
-       4.9,
-       5.3,
-       6,
-       6.2,
+       4.2,
+       4,
+       3.4,
        5.7,
-       5.1,
        5.3,
-       4.7,
+       5,
+       4.9,
+       5.7,
+       6.7,
+       6.4,
+       4.6,
        4.1,
+       4.2,
+       4.2,
+       5.3,
+       5.8,
+       5.6,
+       5.6,
+       5.8,
+       5.9,
+       6.2,
+       5.6,
+       5.2,
+       5.3,
+       4.5,
        4.4,
-       4.3,
-       4.2,
-       4.2,
-       7.4,
+       5.3,
+       8,
+       7.6,
+       8,
+       8,
+       7.2,
+       7.1,
+       5.7,
+       6.7,
+       7.8,
        8.4,
        9.6,
-       9.7,
        9.5,
-       9.3,
-       8.6,
-       8.3,
-       7.4,
-       8,
-       11.6,
-       14,
-       12.3,
-       12.3,
-       14.6,
-       15.1,
-       15,
-       15.3,
-       14.4,
-       13,
+       10.6,
+       10.6,
        11.9,
-       15.2,
+       10.9,
+       10.3,
+       14.6,
+       13,
+       11,
+       8,
+       13.6,
        13.1,
        12.6,
        11.7,
@@ -1865,55 +1864,55 @@ window.FISHING_DATA = {
        6.2,
        8,
        7.4,
-       8.2,
-       6.8,
+       6.6,
+       7.8,
        10.7,
-       16.3,
-       13.4,
-       11.3,
-       9.7,
-       10.5,
-       13,
        14.4,
-       14.2,
-       9.7,
-       10.3,
-       10.3,
-       11.9,
-       12.6,
-       13.4,
+       11.5,
+       10.9,
+       9.3,
+       10.1,
        13.6,
-       12.8,
-       12.2,
-       11.7,
-       10.9,
-       10.3,
-       10.5,
-       10.9,
-       10.7,
-       10.3,
-       23.1,
-       22,
-       20.6,
-       20,
-       18.3,
-       18.7,
-       17.7,
-       20.6,
-       13.8,
        14.4,
-       27.4,
-       33.4,
-       29.2,
-       29.8,
-       32.9,
-       33.7,
-       36,
-       35.2,
-       34.2,
-       31.9,
-       30.7,
+       11.9,
+       8.6,
+       9.7,
+       9.9,
+       13.2,
+       13.4,
+       13,
+       12.6,
+       12.2,
+       10.7,
+       11.7,
+       11.7,
+       11.9,
+       12.4,
+       11.5,
+       11.5,
+       14,
+       23.3,
+       19.6,
+       20.4,
+       20,
+       17.3,
+       17.3,
+       17.5,
+       19,
+       15.4,
+       15.7,
+       16.7,
+       16.7,
+       28,
+       26.6,
        29.7,
+       26.6,
+       26.4,
+       31.9,
+       30.9,
+       26.5,
+       23.4,
+       27.6,
        29.5,
        30.7,
        28.2,
@@ -2035,55 +2034,55 @@ window.FISHING_DATA = {
        135,
        157,
        148,
-       167,
-       162,
-       193,
-       226,
-       228,
+       133,
+       172,
+       196,
+       224,
+       219,
        222,
-       217,
-       211,
-       207,
+       220,
+       214,
        208,
-       205,
+       211,
+       206,
        181,
-       181,
-       178,
-       181,
+       164,
+       175,
        184,
        184,
-       190,
-       176,
-       175,
-       175,
-       169,
-       167,
-       163,
-       168,
-       170,
+       184,
+       188,
+       182,
+       177,
        173,
-       183,
-       183,
-       181,
-       183,
-       184,
-       175,
-       165,
-       156,
-       145,
-       141,
-       145,
-       167,
-       157,
-       157,
-       153,
-       156,
-       161,
-       158,
-       159,
-       163,
+       172,
+       173,
+       178,
        176,
-       170,
+       173,
+       178,
+       186,
+       182,
+       183,
+       186,
+       180,
+       175,
+       168,
+       153,
+       149,
+       146,
+       148,
+       147,
+       158,
+       154,
+       162,
+       167,
+       166,
+       181,
+       162,
+       151,
+       140,
+       163,
        165,
        153,
        169,
@@ -2205,55 +2204,55 @@ window.FISHING_DATA = {
        1016.6,
        1016.4,
        1016.5,
-       1016.3,
-       1017.9,
-       1017.6,
-       1018.5,
+       1017,
+       1016.1,
+       1017.7,
+       1018.1,
+       1018.4,
        1018,
-       1017.4,
        1017.2,
-       1017.1,
+       1016.9,
        1016.2,
-       1015.5,
-       1015.5,
-       1015.9,
-       1015.8,
-       1015.8,
-       1015.7,
-       1015.8,
-       1015.7,
-       1015.7,
-       1015.7,
-       1015.5,
+       1016.3,
        1015.4,
+       1015.7,
+       1015.8,
+       1015.7,
+       1015.7,
+       1015.5,
+       1015.5,
+       1015.2,
+       1014.6,
+       1014.3,
+       1014,
+       1013.9,
+       1013.8,
+       1014.2,
+       1014.9,
+       1015,
        1015.3,
-       1015.1,
+       1015.6,
        1015.4,
-       1015.8,
-       1015.7,
-       1016.1,
-       1016.1,
-       1016,
-       1014.5,
+       1014.3,
        1013.2,
        1012.5,
        1012,
-       1011,
-       1009.9,
-       1009.5,
-       1009.1,
-       1008.6,
+       1011.2,
+       1010,
+       1009.7,
+       1009.7,
+       1009.6,
        1009,
-       1008.3,
+       1008.5,
        1007.8,
-       1006.7,
-       1006.4,
+       1006.9,
        1006.1,
-       1005.3,
-       1004.4,
-       1003.8,
+       1005.5,
+       1005.7,
+       1004.8,
+       1003.2,
        1003,
-       1002.4,
+       1002.5,
        1002.6,
        1002.3,
        1002.2,
@@ -2380,38 +2379,38 @@ window.FISHING_DATA = {
        0,
        0,
        1,
-       2,
-       2,
-       2,
        1,
-       0,
-       0,
-       0,
        1,
-       3,
+       1,
+       2,
+       0,
+       0,
+       0,
+       63,
        6,
-       87,
-       33,
-       24,
-       21,
-       7,
        4,
+       14,
+       93,
+       34,
+       89,
+       99,
+       38,
+       2,
        1,
        0,
+       1,
        2,
-       0,
-       0,
-       0,
-       2,
-       9,
-       9,
-       16,
-       24,
-       8,
-       54,
-       88,
+       7,
+       76,
        100,
-       88,
+       49,
+       100,
+       100,
+       90,
+       100,
+       23,
+       100,
+       100,
        100,
        100,
        100,
@@ -2545,54 +2544,54 @@ window.FISHING_DATA = {
        54,
        56,
        63,
-       70,
-       72,
-       72,
+       66,
+       69,
+       71,
+       66,
        65,
-       65,
-       64,
        62,
        61,
        60,
        60,
-       63,
+       61,
+       65,
        71,
-       76,
-       80,
-       83,
-       87,
-       81,
-       82,
-       82,
-       83,
-       82,
-       81,
-       80,
-       78,
-       78,
-       81,
-       82,
-       78,
-       77,
        75,
+       79,
+       81,
+       84,
+       79,
+       80,
+       74,
+       73,
+       72,
+       70,
+       67,
+       67,
+       70,
+       75,
+       78,
+       79,
+       81,
+       78,
+       74,
        71,
-       68,
+       67,
+       66,
        62,
        63,
-       64,
-       66,
-       64,
-       50,
-       65,
-       81,
+       58,
+       55,
+       55,
+       72,
+       86,
+       90,
+       89,
        90,
        90,
-       90,
-       90,
-       87,
-       90,
-       92,
-       92,
+       93,
+       91,
+       91,
        89,
        92,
        93,
@@ -2727,43 +2726,43 @@ window.FISHING_DATA = {
        0,
        0,
        0,
+       2,
        0,
        0,
        0,
        3,
        1,
+       3,
+       3,
        1,
-       1,
        0,
        0,
        0,
        0,
        0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1,
        0,
        2,
        3,
+       1,
+       3,
+       3,
+       3,
+       3,
+       1,
+       3,
+       3,
+       3,
+       3,
+       53,
+       53,
        3,
        3,
        3,
        63,
-       65,
+       61,
+       55,
        3,
        3,
-       3,
-       51,
-       3,
-       3,
-       3,
-       51,
-       53,
        51,
        53,
        3,
@@ -2823,7 +2822,7 @@ window.FISHING_DATA = {
        3,
        0,
        3,
-       65,
+       53,
        95
       ]
      }
@@ -2833,10 +2832,6 @@ window.FISHING_DATA = {
       "name": "BAHK2-BARKLEY.Elev-Pool.Inst.1Hour.0.man-rev",
       "units": "ft",
       "values": [
-       [
-        1797084000000,
-        355.74999999999994
-       ],
        [
         1797087600000,
         355.74999999999994
@@ -3700,10 +3695,6 @@ window.FISHING_DATA = {
       "units": "cfs",
       "values": [
        [
-        1797084000000,
-        38099.99999981637
-       ],
-       [
         1797087600000,
         37700.000000056505
        ],
@@ -4565,10 +4556,6 @@ window.FISHING_DATA = {
       "name": "BAHK2-BARKLEY.Flow-In.Ave.1Hour.1Hour.man-rev",
       "units": "cfs",
       "values": [
-       [
-        1797084000000,
-        38099.99999981637
-       ],
        [
         1797087600000,
         37700.000000056505
@@ -5432,10 +5419,6 @@ window.FISHING_DATA = {
       "units": "ft",
       "values": [
        [
-        1797084000000,
-        316.34999999999997
-       ],
-       [
         1797087600000,
         316.4499999999999
        ],
@@ -6297,10 +6280,6 @@ window.FISHING_DATA = {
       "name": "DOVT1-CumberlandR-DoverTN.Elev.Inst.30Minutes.0.dcp-rev",
       "units": "ft",
       "values": [
-       [
-        1797084000000,
-        355.5
-       ],
        [
         1797085800000,
         355.49
@@ -8023,10 +8002,6 @@ window.FISHING_DATA = {
       "name": "DOVT1-CumberlandR-DoverTN.Temp-Water.Inst.30Minutes.0.dcp-rev",
       "units": "F",
       "values": [
-       [
-        1797084000000,
-        48.2
-       ],
        [
         1797085800000,
         48.2
@@ -9900,7 +9875,7 @@ window.FISHING_DATA = {
       "clarity": "Muddy",
       "as_of": "6 AM CST Dec. 21",
       "url": "https://www.explorekentuckylake.com/lake-levels/",
-      "fetched_at": "2026-12-21T07:53-06:00"
+      "fetched_at": "2026-12-21T08:26-06:00"
      },
      "pool_ft": 354.46,
      "pool_time": "2026-12-21T07:30-06:00",
@@ -9927,8 +9902,8 @@ window.FISHING_DATA = {
     "url": "https://www.explorekentuckylake.com/fishing/reports/insiders-cast/",
     "source": "Explore Kentucky Lake fishing reports"
    },
-   "updated_iso": "2026-12-21T07:53:01-06:00",
-   "updated_label": "Mon Dec 21, 2026 7:53 AM CT"
+   "updated_iso": "2026-12-21T08:26:20-06:00",
+   "updated_label": "Mon Dec 21, 2026 8:26 AM CT"
   }
  },
  "rhine": {
@@ -9940,8 +9915,8 @@ window.FISHING_DATA = {
    "lon": -83.2754341,
    "tz": "America/New_York"
   },
-  "updated_iso": "2026-12-21T08:53:07-05:00",
-  "updated_label": "Mon Dec 21, 2026 8:53 AM ET",
+  "updated_iso": "2026-12-21T09:26:25-05:00",
+  "updated_label": "Mon Dec 21, 2026 9:26 AM ET",
   "river": {
    "gauge_id": "02215260",
    "nwps_lid": "ABBG1",
@@ -9949,15 +9924,15 @@ window.FISHING_DATA = {
    "gauge_lat": 31.99666667,
    "gauge_lon": -83.2790278,
    "distance_mi": 2,
-   "stage_ft": 4.42,
-   "stage_time": "2026-12-21T07:45-05:00",
+   "stage_ft": 4.4,
+   "stage_time": "2026-12-21T08:45-05:00",
    "change_24h_ft": -0.39,
    "change_7d_ft": -0.65,
-   "stage_7d_ago_ft": 5.07,
+   "stage_7d_ago_ft": 5.05,
    "trend_24h": "Falling",
    "trend_7d": "Falling",
-   "discharge_cfs": 2840,
-   "discharge_time": "2026-12-21T07:45-05:00",
+   "discharge_cfs": 2830,
+   "discharge_time": "2026-12-21T08:45-05:00",
    "water_temp_f": null,
    "flood": {
     "action": 10,
@@ -9970,8 +9945,8 @@ window.FISHING_DATA = {
   },
   "river_status": {
    "status": "Normal",
-   "status_text": "Below action stage (10.0 ft) by 5.58 ft",
-   "to_flood_ft": 7.58
+   "status_text": "Below action stage (10.0 ft) by 5.60 ft",
+   "to_flood_ft": 7.6
   },
   "rain": {
    "days": [
@@ -9993,7 +9968,7 @@ window.FISHING_DATA = {
    ],
    "total_72h_in": 0,
    "today_so_far_in": 0,
-   "forecast_next_3d_in": 0.91
+   "forecast_next_3d_in": 0.86
   },
   "days": [
    {
@@ -10012,71 +9987,71 @@ window.FISHING_DATA = {
      "sky_worst": "Fog",
      "worst_code": 45,
      "wind_max_kt": 5,
-     "gust_max_kt": 7,
+     "gust_max_kt": 6,
      "wind_dir": "ENE",
-     "wind_text": "ENE 5 kt, gusts 7 kt",
-     "daylight_wind_kt": 4,
-     "daylight_gust_kt": 7,
+     "wind_text": "ENE 5 kt, gusts 6 kt",
+     "daylight_wind_kt": 3,
+     "daylight_gust_kt": 6,
      "daylight_wind_dir": "SW",
-     "daylight_wind_text": "SW 4 kt, gusts 7 kt",
+     "daylight_wind_text": "SW 3 kt, gusts 6 kt",
      "precip_in": 0,
      "pop_max": 0,
-     "cloud_avg": 94,
-     "humidity_avg": 61,
+     "cloud_avg": 80,
+     "humidity_avg": 62,
      "pressure": {
       "morning_inhg": 30.15,
       "midday_inhg": 30.14,
-      "evening_inhg": 30.12,
-      "change_6a_6p_inhg": -0.02,
-      "trend": "Steady",
-      "change_24h_inhg": 0
+      "evening_inhg": 30.11,
+      "change_6a_6p_inhg": -0.04,
+      "trend": "Falling",
+      "change_24h_inhg": -0.03
      },
      "snapshots": [
       {
        "label": "Morning",
-       "temp_f": 32,
-       "feels_f": 27,
+       "temp_f": 33,
+       "feels_f": 28,
        "wind_kt": 3,
-       "gust_kt": 4,
-       "wind_dir": "WSW",
-       "wind_text": "WSW 3 kt, gusts 4 kt",
+       "gust_kt": 3,
+       "wind_dir": "SW",
+       "wind_text": "SW 3 kt, gusts 3 kt",
        "pop": 0,
-       "cloud": 81,
-       "pressure_inhg": 30.18,
+       "cloud": 80,
+       "pressure_inhg": 30.17,
        "sky": "Overcast"
       },
       {
        "label": "Midday",
        "temp_f": 58,
        "feels_f": 53,
-       "wind_kt": 3,
+       "wind_kt": 2,
        "gust_kt": 6,
-       "wind_dir": "WSW",
-       "wind_text": "WSW 3 kt, gusts 6 kt",
+       "wind_dir": "W",
+       "wind_text": "W 2 kt, gusts 6 kt",
        "pop": 0,
-       "cloud": 97,
+       "cloud": 95,
        "pressure_inhg": 30.14,
        "sky": "Overcast"
       },
       {
        "label": "Evening",
-       "temp_f": 60,
+       "temp_f": 59,
        "feels_f": 54,
-       "wind_kt": 4,
+       "wind_kt": 3,
        "gust_kt": 4,
-       "wind_dir": "SW",
-       "wind_text": "SW 4 kt, gusts 4 kt",
+       "wind_dir": "W",
+       "wind_text": "W 3 kt, gusts 4 kt",
        "pop": 0,
-       "cloud": 96,
-       "pressure_inhg": 30.11,
+       "cloud": 67,
+       "pressure_inhg": 30.1,
        "sky": "Overcast"
       }
      ],
      "sunrise": "2026-12-21T07:29-05:00",
      "sunset": "2026-12-21T17:33-05:00",
-     "daylight_wind_mph": 5,
-     "daylight_gust_mph": 8,
-     "daylight_wind_text_ktmph": "SW 4 kt (5 mph), gusts 7 kt (8 mph)"
+     "daylight_wind_mph": 3,
+     "daylight_gust_mph": 7,
+     "daylight_wind_text_ktmph": "SW 3 kt (3 mph), gusts 6 kt (7 mph)"
     },
     "solunar": {
      "phase_name": "Waxing Gibbous",
@@ -10164,14 +10139,15 @@ window.FISHING_DATA = {
      ]
     },
     "hunt": {
-     "score": 81,
+     "score": 84,
      "label": "Good",
      "reasons": [
-      "steady light wind 4 kt",
+      "steady light wind 3 kt",
+      "barometer falling",
       "river normal, bottomlands accessible"
      ]
     },
-    "bottom_line": "Ocmulgee River 4.42 ft and falling (normal), bottomlands accessible. Overcast, 32°F to 64°F, wind SW 4 kt (5 mph), gusts 7 kt (8 mph). Best solunar window 8:59 AM - 10:59 AM (moon underfoot). Comfort good and hunting good."
+    "bottom_line": "Ocmulgee River 4.40 ft and falling (normal), bottomlands accessible. Overcast, 32°F to 64°F, wind SW 3 kt (3 mph), gusts 6 kt (7 mph). Best solunar window 8:59 AM - 10:59 AM (moon underfoot). Comfort good and hunting good."
    },
    {
     "date": "2026-12-22",
@@ -10181,79 +10157,79 @@ window.FISHING_DATA = {
      "date": "Dec 22"
     },
     "weather": {
-     "high_f": 65,
-     "low_f": 33,
-     "feels_high_f": 63,
-     "feels_low_f": 27,
+     "high_f": 67,
+     "low_f": 34,
+     "feels_high_f": 66,
+     "feels_low_f": 29,
      "sky": "Clear",
      "sky_worst": "Overcast",
      "worst_code": 3,
-     "wind_max_kt": 7,
-     "gust_max_kt": 22,
+     "wind_max_kt": 8,
+     "gust_max_kt": 19,
      "wind_dir": "ESE",
-     "wind_text": "ESE 7 kt, gusts 22 kt",
-     "daylight_wind_kt": 6,
-     "daylight_gust_kt": 13,
+     "wind_text": "ESE 8 kt, gusts 19 kt",
+     "daylight_wind_kt": 7,
+     "daylight_gust_kt": 14,
      "daylight_wind_dir": "ESE",
-     "daylight_wind_text": "ESE 6 kt, gusts 13 kt",
+     "daylight_wind_text": "ESE 7 kt, gusts 14 kt",
      "precip_in": 0,
      "pop_max": 36,
      "cloud_avg": 46,
-     "humidity_avg": 74,
+     "humidity_avg": 80,
      "pressure": {
-      "morning_inhg": 30.13,
-      "midday_inhg": 30.14,
-      "evening_inhg": 30.07,
-      "change_6a_6p_inhg": -0.06,
+      "morning_inhg": 30.12,
+      "midday_inhg": 30.12,
+      "evening_inhg": 30.05,
+      "change_6a_6p_inhg": -0.07,
       "trend": "Falling",
       "change_24h_inhg": -0.1
      },
      "snapshots": [
       {
        "label": "Morning",
-       "temp_f": 33,
-       "feels_f": 28,
+       "temp_f": 34,
+       "feels_f": 29,
        "wind_kt": 2,
-       "gust_kt": 4,
-       "wind_dir": "E",
-       "wind_text": "E 2 kt, gusts 4 kt",
+       "gust_kt": 5,
+       "wind_dir": "SE",
+       "wind_text": "SE 2 kt, gusts 5 kt",
        "pop": 0,
-       "cloud": 13,
-       "pressure_inhg": 30.15,
-       "sky": "Clear"
+       "cloud": 20,
+       "pressure_inhg": 30.13,
+       "sky": "Mostly clear"
       },
       {
        "label": "Midday",
        "temp_f": 61,
-       "feels_f": 58,
-       "wind_kt": 6,
-       "gust_kt": 12,
+       "feels_f": 59,
+       "wind_kt": 7,
+       "gust_kt": 14,
        "wind_dir": "ESE",
-       "wind_text": "ESE 6 kt, gusts 12 kt",
+       "wind_text": "ESE 7 kt, gusts 14 kt",
        "pop": 1,
-       "cloud": 33,
-       "pressure_inhg": 30.14,
+       "cloud": 30,
+       "pressure_inhg": 30.12,
        "sky": "Clear"
       },
       {
        "label": "Evening",
-       "temp_f": 61,
-       "feels_f": 60,
+       "temp_f": 64,
+       "feels_f": 64,
        "wind_kt": 5,
        "gust_kt": 12,
-       "wind_dir": "E",
-       "wind_text": "E 5 kt, gusts 12 kt",
+       "wind_dir": "ESE",
+       "wind_text": "ESE 5 kt, gusts 12 kt",
        "pop": 7,
        "cloud": 86,
-       "pressure_inhg": 30.07,
+       "pressure_inhg": 30.04,
        "sky": "Overcast"
       }
      ],
      "sunrise": "2026-12-22T07:30-05:00",
      "sunset": "2026-12-22T17:33-05:00",
-     "daylight_wind_mph": 7,
-     "daylight_gust_mph": 15,
-     "daylight_wind_text_ktmph": "ESE 6 kt (7 mph), gusts 13 kt (15 mph)"
+     "daylight_wind_mph": 8,
+     "daylight_gust_mph": 16,
+     "daylight_wind_text_ktmph": "ESE 7 kt (8 mph), gusts 14 kt (16 mph)"
     },
     "solunar": {
      "phase_name": "Waxing Gibbous",
@@ -10337,19 +10313,19 @@ window.FISHING_DATA = {
      "score": 70,
      "label": "Good",
      "reasons": [
-      "feels like 27°F early"
+      "feels like 29°F early"
      ]
     },
     "hunt": {
      "score": 86,
      "label": "Prime",
      "reasons": [
-      "steady light wind 6 kt",
+      "steady light wind 7 kt",
       "barometer falling",
       "river normal, bottomlands accessible"
      ]
     },
-    "bottom_line": "Ocmulgee River 4.42 ft and falling (normal), bottomlands accessible. Clear, 33°F to 65°F, wind ESE 6 kt (7 mph), gusts 13 kt (15 mph), 36% rain chance. Best solunar window 10:02 AM - 12:02 PM (moon underfoot). Comfort good and hunting prime."
+    "bottom_line": "Ocmulgee River 4.40 ft and falling (normal), bottomlands accessible. Clear, 34°F to 67°F, wind ESE 7 kt (8 mph), gusts 14 kt (16 mph), 36% rain chance. Best solunar window 10:02 AM - 12:02 PM (moon underfoot). Comfort good and hunting prime."
    },
    {
     "date": "2026-12-23",
@@ -10360,7 +10336,7 @@ window.FISHING_DATA = {
     },
     "weather": {
      "high_f": 69,
-     "low_f": 60,
+     "low_f": 59,
      "feels_high_f": 69,
      "feels_low_f": 58,
      "sky": "Light showers, showers later",
@@ -10374,31 +10350,31 @@ window.FISHING_DATA = {
      "daylight_gust_kt": 33,
      "daylight_wind_dir": "SSE",
      "daylight_wind_text": "SSE 14 kt, gusts 33 kt",
-     "precip_in": 0.91,
+     "precip_in": 0.86,
      "pop_max": 98,
      "cloud_avg": 100,
-     "humidity_avg": 93,
+     "humidity_avg": 95,
      "pressure": {
-      "morning_inhg": 29.92,
+      "morning_inhg": 29.94,
       "midday_inhg": 29.87,
       "evening_inhg": 29.76,
-      "change_6a_6p_inhg": -0.16,
+      "change_6a_6p_inhg": -0.18,
       "trend": "Falling",
       "change_24h_inhg": null
      },
      "snapshots": [
       {
        "label": "Morning",
-       "temp_f": 64,
-       "feels_f": 61,
-       "wind_kt": 14,
-       "gust_kt": 32,
+       "temp_f": 63,
+       "feels_f": 62,
+       "wind_kt": 13,
+       "gust_kt": 31,
        "wind_dir": "SE",
-       "wind_text": "SE 14 kt, gusts 32 kt",
+       "wind_text": "SE 13 kt, gusts 31 kt",
        "pop": 93,
        "cloud": 100,
-       "pressure_inhg": 29.92,
-       "sky": "Light drizzle"
+       "pressure_inhg": 29.93,
+       "sky": "Overcast"
       },
       {
        "label": "Midday",
@@ -10501,7 +10477,7 @@ window.FISHING_DATA = {
      "prev_full_moon": "2026-11-24T09:54-05:00",
      "prev_new_moon": "2026-12-08T19:52-05:00"
     },
-    "prev_high_f": 65,
+    "prev_high_f": 67,
     "comfort": {
      "score": 50,
      "label": "Fair",
@@ -10522,7 +10498,7 @@ window.FISHING_DATA = {
       "river normal, bottomlands accessible"
      ]
     },
-    "bottom_line": "Ocmulgee River 4.42 ft and falling (normal), bottomlands accessible. Light showers, showers later, 60°F to 69°F, wind SSE 14 kt (16 mph), gusts 33 kt (38 mph), 98% rain chance. Best solunar window 11:10 AM - 1:10 PM (moon underfoot). Comfort fair and hunting fair."
+    "bottom_line": "Ocmulgee River 4.40 ft and falling (normal), bottomlands accessible. Light showers, showers later, 59°F to 69°F, wind SSE 14 kt (16 mph), gusts 33 kt (38 mph), 98% rain chance. Best solunar window 11:10 AM - 1:10 PM (moon underfoot). Comfort fair and hunting fair."
    }
   ],
   "nws": [
@@ -10602,55 +10578,55 @@ window.FISHING_DATA = {
     "days": {
      "2026-12-21": {
       "morning": {
-       "dir_deg": 277,
-       "dir": "W",
-       "downwind_deg": 97,
-       "downwind": "E",
-       "avg_kt": 2.2,
-       "avg_mph": 2.5,
-       "gust_kt": 6.6,
-       "gust_mph": 7.6,
+       "dir_deg": 250,
+       "dir": "WSW",
+       "downwind_deg": 70,
+       "downwind": "ENE",
+       "avg_kt": 1.7,
+       "avg_mph": 2,
+       "gust_kt": 4.3,
+       "gust_mph": 4.9,
        "hours": 4,
        "hourly": [
         {
          "hour": 7,
-         "dir_deg": 255,
-         "dir": "WSW",
-         "kt": 3.4
+         "dir_deg": 214,
+         "dir": "SW",
+         "kt": 3.2
         },
         {
          "hour": 8,
-         "dir_deg": 275,
+         "dir_deg": 279,
          "dir": "W",
-         "kt": 2.7
+         "kt": 2.3
         },
         {
          "hour": 9,
-         "dir_deg": 279,
-         "dir": "W",
-         "kt": 0.4
+         "dir_deg": 301,
+         "dir": "WNW",
+         "kt": 1
         },
         {
          "hour": 10,
-         "dir_deg": 317,
-         "dir": "NW",
-         "kt": 2.2
+         "dir_deg": 252,
+         "dir": "WSW",
+         "kt": 0.4
         }
        ],
        "status": "Bad",
        "base_status": "Bad",
        "shift": {
-        "max_change_deg": 62,
-        "start_end_change_deg": 62,
+        "max_change_deg": 87,
+        "start_end_change_deg": 38,
         "shift": true,
-        "from": "WSW",
-        "to": "NW",
-        "text": "Shifts WSW → NW"
+        "from": "SW",
+        "to": "WNW",
+        "text": "Shifts SW → WNW"
        },
        "bad_hours": [
-        "WSW",
+        "SW",
         "W",
-        "W"
+        "WSW"
        ],
        "bad_hours_warning": false,
        "window_start": "2026-12-21T11:29:00.000Z",
@@ -10658,53 +10634,55 @@ window.FISHING_DATA = {
        "window_text": "6:29–10:29 AM"
       },
       "evening": {
-       "dir_deg": 276,
+       "dir_deg": 275,
        "dir": "W",
-       "downwind_deg": 96,
+       "downwind_deg": 95,
        "downwind": "E",
-       "avg_kt": 2.9,
-       "avg_mph": 3.4,
-       "gust_kt": 5.2,
-       "gust_mph": 6,
+       "avg_kt": 1.9,
+       "avg_mph": 2.2,
+       "gust_kt": 4.5,
+       "gust_mph": 5.2,
        "hours": 4,
        "hourly": [
         {
          "hour": 15,
-         "dir_deg": 294,
-         "dir": "WNW",
-         "kt": 3.8
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 2.5
         },
         {
          "hour": 16,
-         "dir_deg": 315,
-         "dir": "NW",
-         "kt": 2.6
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 2.1
         },
         {
          "hour": 17,
-         "dir_deg": 310,
-         "dir": "NW",
-         "kt": 1.1
+         "dir_deg": 260,
+         "dir": "W",
+         "kt": 2.5
         },
         {
          "hour": 18,
-         "dir_deg": 223,
-         "dir": "SW",
-         "kt": 4.2
+         "dir_deg": 324,
+         "dir": "NW",
+         "kt": 0.5
         }
        ],
        "status": "Bad",
        "base_status": "Bad",
        "shift": {
-        "max_change_deg": 92,
-        "start_end_change_deg": 71,
+        "max_change_deg": 64,
+        "start_end_change_deg": 45,
         "shift": true,
-        "from": "NW",
-        "to": "SW",
-        "text": "Shifts NW → SW"
+        "from": "W",
+        "to": "NW",
+        "text": "Shifts W → NW"
        },
        "bad_hours": [
-        "SW"
+        "W",
+        "W",
+        "W"
        ],
        "bad_hours_warning": false,
        "window_start": "2026-12-21T19:33:00.000Z",
@@ -10714,53 +10692,53 @@ window.FISHING_DATA = {
      },
      "2026-12-22": {
       "morning": {
-       "dir_deg": 89,
-       "dir": "E",
-       "downwind_deg": 269,
-       "downwind": "W",
-       "avg_kt": 1.7,
-       "avg_mph": 2,
-       "gust_kt": 10.7,
-       "gust_mph": 12.3,
+       "dir_deg": 128,
+       "dir": "SE",
+       "downwind_deg": 308,
+       "downwind": "NW",
+       "avg_kt": 1.8,
+       "avg_mph": 2.1,
+       "gust_kt": 11.7,
+       "gust_mph": 13.5,
        "hours": 4,
        "hourly": [
         {
          "hour": 7,
-         "dir_deg": 106,
+         "dir_deg": 115,
          "dir": "ESE",
-         "kt": 1.6
+         "kt": 1.4
         },
         {
          "hour": 8,
-         "dir_deg": 26,
-         "dir": "NNE",
-         "kt": 2
+         "dir_deg": 99,
+         "dir": "E",
+         "kt": 0.4
         },
         {
          "hour": 9,
-         "dir_deg": 279,
-         "dir": "W",
-         "kt": 0
+         "dir_deg": 215,
+         "dir": "SW",
+         "kt": 0.4
         },
         {
          "hour": 10,
-         "dir_deg": 113,
-         "dir": "ESE",
-         "kt": 3.2
+         "dir_deg": 129,
+         "dir": "SE",
+         "kt": 5
         }
        ],
        "status": "Bad",
        "base_status": "Good",
        "shift": {
-        "max_change_deg": 173,
-        "start_end_change_deg": 7,
+        "max_change_deg": 116,
+        "start_end_change_deg": 14,
         "shift": true,
-        "from": "ESE",
-        "to": "W",
-        "text": "Shifts ESE → W"
+        "from": "E",
+        "to": "SW",
+        "text": "Shifts E → SW"
        },
        "bad_hours": [
-        "W"
+        "SW"
        ],
        "bad_hours_warning": true,
        "window_start": "2026-12-22T11:30:00.000Z",
@@ -10768,46 +10746,46 @@ window.FISHING_DATA = {
        "window_text": "6:30–10:30 AM"
       },
       "evening": {
-       "dir_deg": 109,
+       "dir_deg": 111,
        "dir": "ESE",
-       "downwind_deg": 289,
+       "downwind_deg": 291,
        "downwind": "WNW",
-       "avg_kt": 4.9,
-       "avg_mph": 5.7,
-       "gust_kt": 12.8,
-       "gust_mph": 14.7,
+       "avg_kt": 4.7,
+       "avg_mph": 5.4,
+       "gust_kt": 12.2,
+       "gust_mph": 14,
        "hours": 4,
        "hourly": [
         {
          "hour": 15,
-         "dir_deg": 113,
+         "dir_deg": 110,
          "dir": "ESE",
-         "kt": 6.4
+         "kt": 5.1
         },
         {
          "hour": 16,
-         "dir_deg": 107,
+         "dir_deg": 117,
          "dir": "ESE",
-         "kt": 4.3
+         "kt": 5.1
         },
         {
          "hour": 17,
-         "dir_deg": 112,
+         "dir_deg": 105,
          "dir": "ESE",
-         "kt": 4.2
+         "kt": 3.9
         },
         {
          "hour": 18,
-         "dir_deg": 101,
-         "dir": "E",
-         "kt": 4.9
+         "dir_deg": 109,
+         "dir": "ESE",
+         "kt": 4.5
         }
        ],
        "status": "Good",
        "base_status": "Good",
        "shift": {
         "max_change_deg": 12,
-        "start_end_change_deg": 12,
+        "start_end_change_deg": 1,
         "shift": false
        },
        "bad_hours": [],
@@ -10819,21 +10797,21 @@ window.FISHING_DATA = {
      },
      "2026-12-23": {
       "morning": {
-       "dir_deg": 149,
+       "dir_deg": 150,
        "dir": "SSE",
-       "downwind_deg": 329,
+       "downwind_deg": 330,
        "downwind": "NNW",
-       "avg_kt": 13,
-       "avg_mph": 15,
+       "avg_kt": 12.6,
+       "avg_mph": 14.4,
        "gust_kt": 31.9,
        "gust_mph": 36.7,
        "hours": 4,
        "hourly": [
         {
          "hour": 7,
-         "dir_deg": 142,
+         "dir_deg": 144,
          "dir": "SE",
-         "kt": 13.3
+         "kt": 11.5
         },
         {
          "hour": 8,
@@ -10858,7 +10836,7 @@ window.FISHING_DATA = {
        "base_status": "Caution",
        "shift": {
         "max_change_deg": 21,
-        "start_end_change_deg": 20,
+        "start_end_change_deg": 18,
         "shift": false
        },
        "bad_hours": [],
@@ -10945,50 +10923,50 @@ window.FISHING_DATA = {
     "days": {
      "2026-12-21": {
       "morning": {
-       "dir_deg": 277,
-       "dir": "W",
-       "downwind_deg": 97,
-       "downwind": "E",
-       "avg_kt": 2.2,
-       "avg_mph": 2.5,
-       "gust_kt": 6.6,
-       "gust_mph": 7.6,
+       "dir_deg": 250,
+       "dir": "WSW",
+       "downwind_deg": 70,
+       "downwind": "ENE",
+       "avg_kt": 1.7,
+       "avg_mph": 2,
+       "gust_kt": 4.3,
+       "gust_mph": 4.9,
        "hours": 4,
        "hourly": [
         {
          "hour": 7,
-         "dir_deg": 255,
-         "dir": "WSW",
-         "kt": 3.4
+         "dir_deg": 214,
+         "dir": "SW",
+         "kt": 3.2
         },
         {
          "hour": 8,
-         "dir_deg": 275,
+         "dir_deg": 279,
          "dir": "W",
-         "kt": 2.7
+         "kt": 2.3
         },
         {
          "hour": 9,
-         "dir_deg": 279,
-         "dir": "W",
-         "kt": 0.4
+         "dir_deg": 301,
+         "dir": "WNW",
+         "kt": 1
         },
         {
          "hour": 10,
-         "dir_deg": 317,
-         "dir": "NW",
-         "kt": 2.2
+         "dir_deg": 252,
+         "dir": "WSW",
+         "kt": 0.4
         }
        ],
        "status": "Good",
        "base_status": "Good",
        "shift": {
-        "max_change_deg": 62,
-        "start_end_change_deg": 62,
+        "max_change_deg": 87,
+        "start_end_change_deg": 38,
         "shift": true,
-        "from": "WSW",
-        "to": "NW",
-        "text": "Shifts WSW → NW"
+        "from": "SW",
+        "to": "WNW",
+        "text": "Shifts SW → WNW"
        },
        "bad_hours": [],
        "bad_hours_warning": false,
@@ -10997,50 +10975,50 @@ window.FISHING_DATA = {
        "window_text": "6:29–10:29 AM"
       },
       "evening": {
-       "dir_deg": 276,
+       "dir_deg": 275,
        "dir": "W",
-       "downwind_deg": 96,
+       "downwind_deg": 95,
        "downwind": "E",
-       "avg_kt": 2.9,
-       "avg_mph": 3.4,
-       "gust_kt": 5.2,
-       "gust_mph": 6,
+       "avg_kt": 1.9,
+       "avg_mph": 2.2,
+       "gust_kt": 4.5,
+       "gust_mph": 5.2,
        "hours": 4,
        "hourly": [
         {
          "hour": 15,
-         "dir_deg": 294,
-         "dir": "WNW",
-         "kt": 3.8
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 2.5
         },
         {
          "hour": 16,
-         "dir_deg": 315,
-         "dir": "NW",
-         "kt": 2.6
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 2.1
         },
         {
          "hour": 17,
-         "dir_deg": 310,
-         "dir": "NW",
-         "kt": 1.1
+         "dir_deg": 260,
+         "dir": "W",
+         "kt": 2.5
         },
         {
          "hour": 18,
-         "dir_deg": 223,
-         "dir": "SW",
-         "kt": 4.2
+         "dir_deg": 324,
+         "dir": "NW",
+         "kt": 0.5
         }
        ],
        "status": "Good",
        "base_status": "Good",
        "shift": {
-        "max_change_deg": 92,
-        "start_end_change_deg": 71,
+        "max_change_deg": 64,
+        "start_end_change_deg": 45,
         "shift": true,
-        "from": "NW",
-        "to": "SW",
-        "text": "Shifts NW → SW"
+        "from": "W",
+        "to": "NW",
+        "text": "Shifts W → NW"
        },
        "bad_hours": [],
        "bad_hours_warning": false,
@@ -11051,54 +11029,55 @@ window.FISHING_DATA = {
      },
      "2026-12-22": {
       "morning": {
-       "dir_deg": 89,
-       "dir": "E",
-       "downwind_deg": 269,
-       "downwind": "W",
-       "avg_kt": 1.7,
-       "avg_mph": 2,
-       "gust_kt": 10.7,
-       "gust_mph": 12.3,
+       "dir_deg": 128,
+       "dir": "SE",
+       "downwind_deg": 308,
+       "downwind": "NW",
+       "avg_kt": 1.8,
+       "avg_mph": 2.1,
+       "gust_kt": 11.7,
+       "gust_mph": 13.5,
        "hours": 4,
        "hourly": [
         {
          "hour": 7,
-         "dir_deg": 106,
+         "dir_deg": 115,
          "dir": "ESE",
-         "kt": 1.6
+         "kt": 1.4
         },
         {
          "hour": 8,
-         "dir_deg": 26,
-         "dir": "NNE",
-         "kt": 2
+         "dir_deg": 99,
+         "dir": "E",
+         "kt": 0.4
         },
         {
          "hour": 9,
-         "dir_deg": 279,
-         "dir": "W",
-         "kt": 0
+         "dir_deg": 215,
+         "dir": "SW",
+         "kt": 0.4
         },
         {
          "hour": 10,
-         "dir_deg": 113,
-         "dir": "ESE",
-         "kt": 3.2
+         "dir_deg": 129,
+         "dir": "SE",
+         "kt": 5
         }
        ],
        "status": "Bad",
        "base_status": "Bad",
        "shift": {
-        "max_change_deg": 173,
-        "start_end_change_deg": 7,
+        "max_change_deg": 116,
+        "start_end_change_deg": 14,
         "shift": true,
-        "from": "ESE",
-        "to": "W",
-        "text": "Shifts ESE → W"
+        "from": "E",
+        "to": "SW",
+        "text": "Shifts E → SW"
        },
        "bad_hours": [
         "ESE",
-        "ESE"
+        "E",
+        "SE"
        ],
        "bad_hours_warning": false,
        "window_start": "2026-12-22T11:30:00.000Z",
@@ -11106,53 +11085,53 @@ window.FISHING_DATA = {
        "window_text": "6:30–10:30 AM"
       },
       "evening": {
-       "dir_deg": 109,
+       "dir_deg": 111,
        "dir": "ESE",
-       "downwind_deg": 289,
+       "downwind_deg": 291,
        "downwind": "WNW",
-       "avg_kt": 4.9,
-       "avg_mph": 5.7,
-       "gust_kt": 12.8,
-       "gust_mph": 14.7,
+       "avg_kt": 4.7,
+       "avg_mph": 5.4,
+       "gust_kt": 12.2,
+       "gust_mph": 14,
        "hours": 4,
        "hourly": [
         {
          "hour": 15,
-         "dir_deg": 113,
+         "dir_deg": 110,
          "dir": "ESE",
-         "kt": 6.4
+         "kt": 5.1
         },
         {
          "hour": 16,
-         "dir_deg": 107,
+         "dir_deg": 117,
          "dir": "ESE",
-         "kt": 4.3
+         "kt": 5.1
         },
         {
          "hour": 17,
-         "dir_deg": 112,
+         "dir_deg": 105,
          "dir": "ESE",
-         "kt": 4.2
+         "kt": 3.9
         },
         {
          "hour": 18,
-         "dir_deg": 101,
-         "dir": "E",
-         "kt": 4.9
+         "dir_deg": 109,
+         "dir": "ESE",
+         "kt": 4.5
         }
        ],
        "status": "Bad",
        "base_status": "Bad",
        "shift": {
         "max_change_deg": 12,
-        "start_end_change_deg": 12,
+        "start_end_change_deg": 1,
         "shift": false
        },
        "bad_hours": [
         "ESE",
         "ESE",
         "ESE",
-        "E"
+        "ESE"
        ],
        "bad_hours_warning": false,
        "window_start": "2026-12-22T19:33:00.000Z",
@@ -11162,21 +11141,21 @@ window.FISHING_DATA = {
      },
      "2026-12-23": {
       "morning": {
-       "dir_deg": 149,
+       "dir_deg": 150,
        "dir": "SSE",
-       "downwind_deg": 329,
+       "downwind_deg": 330,
        "downwind": "NNW",
-       "avg_kt": 13,
-       "avg_mph": 15,
+       "avg_kt": 12.6,
+       "avg_mph": 14.4,
        "gust_kt": 31.9,
        "gust_mph": 36.7,
        "hours": 4,
        "hourly": [
         {
          "hour": 7,
-         "dir_deg": 142,
+         "dir_deg": 144,
          "dir": "SE",
-         "kt": 13.3
+         "kt": 11.5
         },
         {
          "hour": 8,
@@ -11201,7 +11180,7 @@ window.FISHING_DATA = {
        "base_status": "Caution",
        "shift": {
         "max_change_deg": 21,
-        "start_end_change_deg": 20,
+        "start_end_change_deg": 18,
         "shift": false
        },
        "bad_hours": [
@@ -11288,50 +11267,50 @@ window.FISHING_DATA = {
     "days": {
      "2026-12-21": {
       "morning": {
-       "dir_deg": 277,
-       "dir": "W",
-       "downwind_deg": 97,
-       "downwind": "E",
-       "avg_kt": 2.2,
-       "avg_mph": 2.5,
-       "gust_kt": 6.6,
-       "gust_mph": 7.6,
+       "dir_deg": 250,
+       "dir": "WSW",
+       "downwind_deg": 70,
+       "downwind": "ENE",
+       "avg_kt": 1.7,
+       "avg_mph": 2,
+       "gust_kt": 4.3,
+       "gust_mph": 4.9,
        "hours": 4,
        "hourly": [
         {
          "hour": 7,
-         "dir_deg": 255,
-         "dir": "WSW",
-         "kt": 3.4
+         "dir_deg": 214,
+         "dir": "SW",
+         "kt": 3.2
         },
         {
          "hour": 8,
-         "dir_deg": 275,
+         "dir_deg": 279,
          "dir": "W",
-         "kt": 2.7
+         "kt": 2.3
         },
         {
          "hour": 9,
-         "dir_deg": 279,
-         "dir": "W",
-         "kt": 0.4
+         "dir_deg": 301,
+         "dir": "WNW",
+         "kt": 1
         },
         {
          "hour": 10,
-         "dir_deg": 317,
-         "dir": "NW",
-         "kt": 2.2
+         "dir_deg": 252,
+         "dir": "WSW",
+         "kt": 0.4
         }
        ],
        "status": "Good",
        "base_status": "Good",
        "shift": {
-        "max_change_deg": 62,
-        "start_end_change_deg": 62,
+        "max_change_deg": 87,
+        "start_end_change_deg": 38,
         "shift": true,
-        "from": "WSW",
-        "to": "NW",
-        "text": "Shifts WSW → NW"
+        "from": "SW",
+        "to": "WNW",
+        "text": "Shifts SW → WNW"
        },
        "bad_hours": [],
        "bad_hours_warning": false,
@@ -11340,50 +11319,50 @@ window.FISHING_DATA = {
        "window_text": "6:29–10:29 AM"
       },
       "evening": {
-       "dir_deg": 276,
+       "dir_deg": 275,
        "dir": "W",
-       "downwind_deg": 96,
+       "downwind_deg": 95,
        "downwind": "E",
-       "avg_kt": 2.9,
-       "avg_mph": 3.4,
-       "gust_kt": 5.2,
-       "gust_mph": 6,
+       "avg_kt": 1.9,
+       "avg_mph": 2.2,
+       "gust_kt": 4.5,
+       "gust_mph": 5.2,
        "hours": 4,
        "hourly": [
         {
          "hour": 15,
-         "dir_deg": 294,
-         "dir": "WNW",
-         "kt": 3.8
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 2.5
         },
         {
          "hour": 16,
-         "dir_deg": 315,
-         "dir": "NW",
-         "kt": 2.6
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 2.1
         },
         {
          "hour": 17,
-         "dir_deg": 310,
-         "dir": "NW",
-         "kt": 1.1
+         "dir_deg": 260,
+         "dir": "W",
+         "kt": 2.5
         },
         {
          "hour": 18,
-         "dir_deg": 223,
-         "dir": "SW",
-         "kt": 4.2
+         "dir_deg": 324,
+         "dir": "NW",
+         "kt": 0.5
         }
        ],
        "status": "Good",
        "base_status": "Good",
        "shift": {
-        "max_change_deg": 92,
-        "start_end_change_deg": 71,
+        "max_change_deg": 64,
+        "start_end_change_deg": 45,
         "shift": true,
-        "from": "NW",
-        "to": "SW",
-        "text": "Shifts NW → SW"
+        "from": "W",
+        "to": "NW",
+        "text": "Shifts W → NW"
        },
        "bad_hours": [],
        "bad_hours_warning": false,
@@ -11394,104 +11373,105 @@ window.FISHING_DATA = {
      },
      "2026-12-22": {
       "morning": {
-       "dir_deg": 89,
-       "dir": "E",
-       "downwind_deg": 269,
-       "downwind": "W",
-       "avg_kt": 1.7,
-       "avg_mph": 2,
-       "gust_kt": 10.7,
-       "gust_mph": 12.3,
+       "dir_deg": 128,
+       "dir": "SE",
+       "downwind_deg": 308,
+       "downwind": "NW",
+       "avg_kt": 1.8,
+       "avg_mph": 2.1,
+       "gust_kt": 11.7,
+       "gust_mph": 13.5,
        "hours": 4,
        "hourly": [
         {
          "hour": 7,
-         "dir_deg": 106,
+         "dir_deg": 115,
          "dir": "ESE",
-         "kt": 1.6
+         "kt": 1.4
         },
         {
          "hour": 8,
-         "dir_deg": 26,
-         "dir": "NNE",
-         "kt": 2
+         "dir_deg": 99,
+         "dir": "E",
+         "kt": 0.4
         },
         {
          "hour": 9,
-         "dir_deg": 279,
-         "dir": "W",
-         "kt": 0
+         "dir_deg": 215,
+         "dir": "SW",
+         "kt": 0.4
         },
         {
          "hour": 10,
-         "dir_deg": 113,
-         "dir": "ESE",
-         "kt": 3.2
+         "dir_deg": 129,
+         "dir": "SE",
+         "kt": 5
         }
        ],
        "status": "Bad",
-       "base_status": "Caution",
+       "base_status": "Bad",
        "shift": {
-        "max_change_deg": 173,
-        "start_end_change_deg": 7,
+        "max_change_deg": 116,
+        "start_end_change_deg": 14,
         "shift": true,
-        "from": "ESE",
-        "to": "W",
-        "text": "Shifts ESE → W"
+        "from": "E",
+        "to": "SW",
+        "text": "Shifts E → SW"
        },
        "bad_hours": [
         "ESE",
-        "ESE"
+        "SE"
        ],
-       "bad_hours_warning": true,
+       "bad_hours_warning": false,
        "window_start": "2026-12-22T11:30:00.000Z",
        "window_end": "2026-12-22T15:30:00.000Z",
        "window_text": "6:30–10:30 AM"
       },
       "evening": {
-       "dir_deg": 109,
+       "dir_deg": 111,
        "dir": "ESE",
-       "downwind_deg": 289,
+       "downwind_deg": 291,
        "downwind": "WNW",
-       "avg_kt": 4.9,
-       "avg_mph": 5.7,
-       "gust_kt": 12.8,
-       "gust_mph": 14.7,
+       "avg_kt": 4.7,
+       "avg_mph": 5.4,
+       "gust_kt": 12.2,
+       "gust_mph": 14,
        "hours": 4,
        "hourly": [
         {
          "hour": 15,
-         "dir_deg": 113,
+         "dir_deg": 110,
          "dir": "ESE",
-         "kt": 6.4
+         "kt": 5.1
         },
         {
          "hour": 16,
-         "dir_deg": 107,
+         "dir_deg": 117,
          "dir": "ESE",
-         "kt": 4.3
+         "kt": 5.1
         },
         {
          "hour": 17,
-         "dir_deg": 112,
+         "dir_deg": 105,
          "dir": "ESE",
-         "kt": 4.2
+         "kt": 3.9
         },
         {
          "hour": 18,
-         "dir_deg": 101,
-         "dir": "E",
-         "kt": 4.9
+         "dir_deg": 109,
+         "dir": "ESE",
+         "kt": 4.5
         }
        ],
        "status": "Bad",
        "base_status": "Bad",
        "shift": {
         "max_change_deg": 12,
-        "start_end_change_deg": 12,
+        "start_end_change_deg": 1,
         "shift": false
        },
        "bad_hours": [
+        "ESE",
         "ESE",
         "ESE",
         "ESE"
@@ -11504,21 +11484,21 @@ window.FISHING_DATA = {
      },
      "2026-12-23": {
       "morning": {
-       "dir_deg": 149,
+       "dir_deg": 150,
        "dir": "SSE",
-       "downwind_deg": 329,
+       "downwind_deg": 330,
        "downwind": "NNW",
-       "avg_kt": 13,
-       "avg_mph": 15,
+       "avg_kt": 12.6,
+       "avg_mph": 14.4,
        "gust_kt": 31.9,
        "gust_mph": 36.7,
        "hours": 4,
        "hourly": [
         {
          "hour": 7,
-         "dir_deg": 142,
+         "dir_deg": 144,
          "dir": "SE",
-         "kt": 13.3
+         "kt": 11.5
         },
         {
          "hour": 8,
@@ -11543,7 +11523,7 @@ window.FISHING_DATA = {
        "base_status": "Bad",
        "shift": {
         "max_change_deg": 21,
-        "start_end_change_deg": 20,
+        "start_end_change_deg": 18,
         "shift": false
        },
        "bad_hours": [
@@ -11644,50 +11624,50 @@ window.FISHING_DATA = {
     "days": {
      "2026-12-21": {
       "morning": {
-       "dir_deg": 277,
-       "dir": "W",
-       "downwind_deg": 97,
-       "downwind": "E",
-       "avg_kt": 2.2,
-       "avg_mph": 2.5,
-       "gust_kt": 6.6,
-       "gust_mph": 7.6,
+       "dir_deg": 250,
+       "dir": "WSW",
+       "downwind_deg": 70,
+       "downwind": "ENE",
+       "avg_kt": 1.7,
+       "avg_mph": 2,
+       "gust_kt": 4.3,
+       "gust_mph": 4.9,
        "hours": 4,
        "hourly": [
         {
          "hour": 7,
-         "dir_deg": 255,
-         "dir": "WSW",
-         "kt": 3.4
+         "dir_deg": 214,
+         "dir": "SW",
+         "kt": 3.2
         },
         {
          "hour": 8,
-         "dir_deg": 275,
+         "dir_deg": 279,
          "dir": "W",
-         "kt": 2.7
+         "kt": 2.3
         },
         {
          "hour": 9,
-         "dir_deg": 279,
-         "dir": "W",
-         "kt": 0.4
+         "dir_deg": 301,
+         "dir": "WNW",
+         "kt": 1
         },
         {
          "hour": 10,
-         "dir_deg": 317,
-         "dir": "NW",
-         "kt": 2.2
+         "dir_deg": 252,
+         "dir": "WSW",
+         "kt": 0.4
         }
        ],
        "status": "Good",
        "base_status": "Good",
        "shift": {
-        "max_change_deg": 62,
-        "start_end_change_deg": 62,
+        "max_change_deg": 87,
+        "start_end_change_deg": 38,
         "shift": true,
-        "from": "WSW",
-        "to": "NW",
-        "text": "Shifts WSW → NW"
+        "from": "SW",
+        "to": "WNW",
+        "text": "Shifts SW → WNW"
        },
        "bad_hours": [],
        "bad_hours_warning": false,
@@ -11696,50 +11676,50 @@ window.FISHING_DATA = {
        "window_text": "6:29–10:29 AM"
       },
       "evening": {
-       "dir_deg": 276,
+       "dir_deg": 275,
        "dir": "W",
-       "downwind_deg": 96,
+       "downwind_deg": 95,
        "downwind": "E",
-       "avg_kt": 2.9,
-       "avg_mph": 3.4,
-       "gust_kt": 5.2,
-       "gust_mph": 6,
+       "avg_kt": 1.9,
+       "avg_mph": 2.2,
+       "gust_kt": 4.5,
+       "gust_mph": 5.2,
        "hours": 4,
        "hourly": [
         {
          "hour": 15,
-         "dir_deg": 294,
-         "dir": "WNW",
-         "kt": 3.8
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 2.5
         },
         {
          "hour": 16,
-         "dir_deg": 315,
-         "dir": "NW",
-         "kt": 2.6
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 2.1
         },
         {
          "hour": 17,
-         "dir_deg": 310,
-         "dir": "NW",
-         "kt": 1.1
+         "dir_deg": 260,
+         "dir": "W",
+         "kt": 2.5
         },
         {
          "hour": 18,
-         "dir_deg": 223,
-         "dir": "SW",
-         "kt": 4.2
+         "dir_deg": 324,
+         "dir": "NW",
+         "kt": 0.5
         }
        ],
        "status": "Good",
        "base_status": "Good",
        "shift": {
-        "max_change_deg": 92,
-        "start_end_change_deg": 71,
+        "max_change_deg": 64,
+        "start_end_change_deg": 45,
         "shift": true,
-        "from": "NW",
-        "to": "SW",
-        "text": "Shifts NW → SW"
+        "from": "W",
+        "to": "NW",
+        "text": "Shifts W → NW"
        },
        "bad_hours": [],
        "bad_hours_warning": false,
@@ -11750,54 +11730,55 @@ window.FISHING_DATA = {
      },
      "2026-12-22": {
       "morning": {
-       "dir_deg": 89,
-       "dir": "E",
-       "downwind_deg": 269,
-       "downwind": "W",
-       "avg_kt": 1.7,
-       "avg_mph": 2,
-       "gust_kt": 10.7,
-       "gust_mph": 12.3,
+       "dir_deg": 128,
+       "dir": "SE",
+       "downwind_deg": 308,
+       "downwind": "NW",
+       "avg_kt": 1.8,
+       "avg_mph": 2.1,
+       "gust_kt": 11.7,
+       "gust_mph": 13.5,
        "hours": 4,
        "hourly": [
         {
          "hour": 7,
-         "dir_deg": 106,
+         "dir_deg": 115,
          "dir": "ESE",
-         "kt": 1.6
+         "kt": 1.4
         },
         {
          "hour": 8,
-         "dir_deg": 26,
-         "dir": "NNE",
-         "kt": 2
+         "dir_deg": 99,
+         "dir": "E",
+         "kt": 0.4
         },
         {
          "hour": 9,
-         "dir_deg": 279,
-         "dir": "W",
-         "kt": 0
+         "dir_deg": 215,
+         "dir": "SW",
+         "kt": 0.4
         },
         {
          "hour": 10,
-         "dir_deg": 113,
-         "dir": "ESE",
-         "kt": 3.2
+         "dir_deg": 129,
+         "dir": "SE",
+         "kt": 5
         }
        ],
        "status": "Bad",
        "base_status": "Bad",
        "shift": {
-        "max_change_deg": 173,
-        "start_end_change_deg": 7,
+        "max_change_deg": 116,
+        "start_end_change_deg": 14,
         "shift": true,
-        "from": "ESE",
-        "to": "W",
-        "text": "Shifts ESE → W"
+        "from": "E",
+        "to": "SW",
+        "text": "Shifts E → SW"
        },
        "bad_hours": [
         "ESE",
-        "ESE"
+        "E",
+        "SE"
        ],
        "bad_hours_warning": false,
        "window_start": "2026-12-22T11:30:00.000Z",
@@ -11805,53 +11786,53 @@ window.FISHING_DATA = {
        "window_text": "6:30–10:30 AM"
       },
       "evening": {
-       "dir_deg": 109,
+       "dir_deg": 111,
        "dir": "ESE",
-       "downwind_deg": 289,
+       "downwind_deg": 291,
        "downwind": "WNW",
-       "avg_kt": 4.9,
-       "avg_mph": 5.7,
-       "gust_kt": 12.8,
-       "gust_mph": 14.7,
+       "avg_kt": 4.7,
+       "avg_mph": 5.4,
+       "gust_kt": 12.2,
+       "gust_mph": 14,
        "hours": 4,
        "hourly": [
         {
          "hour": 15,
-         "dir_deg": 113,
+         "dir_deg": 110,
          "dir": "ESE",
-         "kt": 6.4
+         "kt": 5.1
         },
         {
          "hour": 16,
-         "dir_deg": 107,
+         "dir_deg": 117,
          "dir": "ESE",
-         "kt": 4.3
+         "kt": 5.1
         },
         {
          "hour": 17,
-         "dir_deg": 112,
+         "dir_deg": 105,
          "dir": "ESE",
-         "kt": 4.2
+         "kt": 3.9
         },
         {
          "hour": 18,
-         "dir_deg": 101,
-         "dir": "E",
-         "kt": 4.9
+         "dir_deg": 109,
+         "dir": "ESE",
+         "kt": 4.5
         }
        ],
        "status": "Bad",
        "base_status": "Bad",
        "shift": {
         "max_change_deg": 12,
-        "start_end_change_deg": 12,
+        "start_end_change_deg": 1,
         "shift": false
        },
        "bad_hours": [
         "ESE",
         "ESE",
         "ESE",
-        "E"
+        "ESE"
        ],
        "bad_hours_warning": false,
        "window_start": "2026-12-22T19:33:00.000Z",
@@ -11861,21 +11842,21 @@ window.FISHING_DATA = {
      },
      "2026-12-23": {
       "morning": {
-       "dir_deg": 149,
+       "dir_deg": 150,
        "dir": "SSE",
-       "downwind_deg": 329,
+       "downwind_deg": 330,
        "downwind": "NNW",
-       "avg_kt": 13,
-       "avg_mph": 15,
+       "avg_kt": 12.6,
+       "avg_mph": 14.4,
        "gust_kt": 31.9,
        "gust_mph": 36.7,
        "hours": 4,
        "hourly": [
         {
          "hour": 7,
-         "dir_deg": 142,
+         "dir_deg": 144,
          "dir": "SE",
-         "kt": 13.3
+         "kt": 11.5
         },
         {
          "hour": 8,
@@ -11900,7 +11881,7 @@ window.FISHING_DATA = {
        "base_status": "Bad",
        "shift": {
         "max_change_deg": 21,
-        "start_end_change_deg": 20,
+        "start_end_change_deg": 18,
         "shift": false
        },
        "bad_hours": [
@@ -11995,50 +11976,50 @@ window.FISHING_DATA = {
     "days": {
      "2026-12-21": {
       "morning": {
-       "dir_deg": 277,
-       "dir": "W",
-       "downwind_deg": 97,
-       "downwind": "E",
-       "avg_kt": 2.2,
-       "avg_mph": 2.5,
-       "gust_kt": 6.6,
-       "gust_mph": 7.6,
+       "dir_deg": 250,
+       "dir": "WSW",
+       "downwind_deg": 70,
+       "downwind": "ENE",
+       "avg_kt": 1.7,
+       "avg_mph": 2,
+       "gust_kt": 4.3,
+       "gust_mph": 4.9,
        "hours": 4,
        "hourly": [
         {
          "hour": 7,
-         "dir_deg": 255,
-         "dir": "WSW",
-         "kt": 3.4
+         "dir_deg": 214,
+         "dir": "SW",
+         "kt": 3.2
         },
         {
          "hour": 8,
-         "dir_deg": 275,
+         "dir_deg": 279,
          "dir": "W",
-         "kt": 2.7
+         "kt": 2.3
         },
         {
          "hour": 9,
-         "dir_deg": 279,
-         "dir": "W",
-         "kt": 0.4
+         "dir_deg": 301,
+         "dir": "WNW",
+         "kt": 1
         },
         {
          "hour": 10,
-         "dir_deg": 317,
-         "dir": "NW",
-         "kt": 2.2
+         "dir_deg": 252,
+         "dir": "WSW",
+         "kt": 0.4
         }
        ],
        "status": "Neutral",
        "base_status": "Neutral",
        "shift": {
-        "max_change_deg": 62,
-        "start_end_change_deg": 62,
+        "max_change_deg": 87,
+        "start_end_change_deg": 38,
         "shift": true,
-        "from": "WSW",
-        "to": "NW",
-        "text": "Shifts WSW → NW"
+        "from": "SW",
+        "to": "WNW",
+        "text": "Shifts SW → WNW"
        },
        "bad_hours": [],
        "bad_hours_warning": false,
@@ -12047,50 +12028,50 @@ window.FISHING_DATA = {
        "window_text": "6:29–10:29 AM"
       },
       "evening": {
-       "dir_deg": 276,
+       "dir_deg": 275,
        "dir": "W",
-       "downwind_deg": 96,
+       "downwind_deg": 95,
        "downwind": "E",
-       "avg_kt": 2.9,
-       "avg_mph": 3.4,
-       "gust_kt": 5.2,
-       "gust_mph": 6,
+       "avg_kt": 1.9,
+       "avg_mph": 2.2,
+       "gust_kt": 4.5,
+       "gust_mph": 5.2,
        "hours": 4,
        "hourly": [
         {
          "hour": 15,
-         "dir_deg": 294,
-         "dir": "WNW",
-         "kt": 3.8
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 2.5
         },
         {
          "hour": 16,
-         "dir_deg": 315,
-         "dir": "NW",
-         "kt": 2.6
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 2.1
         },
         {
          "hour": 17,
-         "dir_deg": 310,
-         "dir": "NW",
-         "kt": 1.1
+         "dir_deg": 260,
+         "dir": "W",
+         "kt": 2.5
         },
         {
          "hour": 18,
-         "dir_deg": 223,
-         "dir": "SW",
-         "kt": 4.2
+         "dir_deg": 324,
+         "dir": "NW",
+         "kt": 0.5
         }
        ],
        "status": "Neutral",
        "base_status": "Neutral",
        "shift": {
-        "max_change_deg": 92,
-        "start_end_change_deg": 71,
+        "max_change_deg": 64,
+        "start_end_change_deg": 45,
         "shift": true,
-        "from": "NW",
-        "to": "SW",
-        "text": "Shifts NW → SW"
+        "from": "W",
+        "to": "NW",
+        "text": "Shifts W → NW"
        },
        "bad_hours": [],
        "bad_hours_warning": false,
@@ -12101,50 +12082,50 @@ window.FISHING_DATA = {
      },
      "2026-12-22": {
       "morning": {
-       "dir_deg": 89,
-       "dir": "E",
-       "downwind_deg": 269,
-       "downwind": "W",
-       "avg_kt": 1.7,
-       "avg_mph": 2,
-       "gust_kt": 10.7,
-       "gust_mph": 12.3,
+       "dir_deg": 128,
+       "dir": "SE",
+       "downwind_deg": 308,
+       "downwind": "NW",
+       "avg_kt": 1.8,
+       "avg_mph": 2.1,
+       "gust_kt": 11.7,
+       "gust_mph": 13.5,
        "hours": 4,
        "hourly": [
         {
          "hour": 7,
-         "dir_deg": 106,
+         "dir_deg": 115,
          "dir": "ESE",
-         "kt": 1.6
+         "kt": 1.4
         },
         {
          "hour": 8,
-         "dir_deg": 26,
-         "dir": "NNE",
-         "kt": 2
+         "dir_deg": 99,
+         "dir": "E",
+         "kt": 0.4
         },
         {
          "hour": 9,
-         "dir_deg": 279,
-         "dir": "W",
-         "kt": 0
+         "dir_deg": 215,
+         "dir": "SW",
+         "kt": 0.4
         },
         {
          "hour": 10,
-         "dir_deg": 113,
-         "dir": "ESE",
-         "kt": 3.2
+         "dir_deg": 129,
+         "dir": "SE",
+         "kt": 5
         }
        ],
        "status": "Neutral",
        "base_status": "Neutral",
        "shift": {
-        "max_change_deg": 173,
-        "start_end_change_deg": 7,
+        "max_change_deg": 116,
+        "start_end_change_deg": 14,
         "shift": true,
-        "from": "ESE",
-        "to": "W",
-        "text": "Shifts ESE → W"
+        "from": "E",
+        "to": "SW",
+        "text": "Shifts E → SW"
        },
        "bad_hours": [],
        "bad_hours_warning": false,
@@ -12153,46 +12134,46 @@ window.FISHING_DATA = {
        "window_text": "6:30–10:30 AM"
       },
       "evening": {
-       "dir_deg": 109,
+       "dir_deg": 111,
        "dir": "ESE",
-       "downwind_deg": 289,
+       "downwind_deg": 291,
        "downwind": "WNW",
-       "avg_kt": 4.9,
-       "avg_mph": 5.7,
-       "gust_kt": 12.8,
-       "gust_mph": 14.7,
+       "avg_kt": 4.7,
+       "avg_mph": 5.4,
+       "gust_kt": 12.2,
+       "gust_mph": 14,
        "hours": 4,
        "hourly": [
         {
          "hour": 15,
-         "dir_deg": 113,
+         "dir_deg": 110,
          "dir": "ESE",
-         "kt": 6.4
+         "kt": 5.1
         },
         {
          "hour": 16,
-         "dir_deg": 107,
+         "dir_deg": 117,
          "dir": "ESE",
-         "kt": 4.3
+         "kt": 5.1
         },
         {
          "hour": 17,
-         "dir_deg": 112,
+         "dir_deg": 105,
          "dir": "ESE",
-         "kt": 4.2
+         "kt": 3.9
         },
         {
          "hour": 18,
-         "dir_deg": 101,
-         "dir": "E",
-         "kt": 4.9
+         "dir_deg": 109,
+         "dir": "ESE",
+         "kt": 4.5
         }
        ],
        "status": "Neutral",
        "base_status": "Neutral",
        "shift": {
         "max_change_deg": 12,
-        "start_end_change_deg": 12,
+        "start_end_change_deg": 1,
         "shift": false
        },
        "bad_hours": [],
@@ -12204,21 +12185,21 @@ window.FISHING_DATA = {
      },
      "2026-12-23": {
       "morning": {
-       "dir_deg": 149,
+       "dir_deg": 150,
        "dir": "SSE",
-       "downwind_deg": 329,
+       "downwind_deg": 330,
        "downwind": "NNW",
-       "avg_kt": 13,
-       "avg_mph": 15,
+       "avg_kt": 12.6,
+       "avg_mph": 14.4,
        "gust_kt": 31.9,
        "gust_mph": 36.7,
        "hours": 4,
        "hourly": [
         {
          "hour": 7,
-         "dir_deg": 142,
+         "dir_deg": 144,
          "dir": "SE",
-         "kt": 13.3
+         "kt": 11.5
         },
         {
          "hour": 8,
@@ -12243,7 +12224,679 @@ window.FISHING_DATA = {
        "base_status": "Neutral",
        "shift": {
         "max_change_deg": 21,
-        "start_end_change_deg": 20,
+        "start_end_change_deg": 18,
+        "shift": false
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-23T11:30:00.000Z",
+       "window_end": "2026-12-23T15:30:00.000Z",
+       "window_text": "6:30–10:30 AM"
+      },
+      "evening": {
+       "dir_deg": 167,
+       "dir": "SSE",
+       "downwind_deg": 347,
+       "downwind": "NNW",
+       "avg_kt": 12.8,
+       "avg_mph": 14.7,
+       "gust_kt": 32.7,
+       "gust_mph": 37.6,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 15,
+         "dir_deg": 173,
+         "dir": "S",
+         "kt": 12.7
+        },
+        {
+         "hour": 16,
+         "dir_deg": 157,
+         "dir": "SSE",
+         "kt": 12
+        },
+        {
+         "hour": 17,
+         "dir_deg": 168,
+         "dir": "SSE",
+         "kt": 13.7
+        },
+        {
+         "hour": 18,
+         "dir_deg": 169,
+         "dir": "S",
+         "kt": 12.7
+        }
+       ],
+       "status": "Neutral",
+       "base_status": "Neutral",
+       "shift": {
+        "max_change_deg": 16,
+        "start_end_change_deg": 4,
+        "shift": false
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-23T19:34:00.000Z",
+       "window_end": "2026-12-23T23:34:00.000Z",
+       "window_text": "2:34–6:34 PM"
+      }
+     }
+    }
+   },
+   {
+    "id": "bret-stand",
+    "name": "Bret's Stand",
+    "labelPos": "right",
+    "lat": 31.9709107,
+    "lon": -83.2708524,
+    "mapsUrl": "https://maps.app.goo.gl/1N76wzwvRhkDzBtv9",
+    "note": "Lanes NNE & SW · Avoid NE, ENE, S, SSW",
+    "shortNote": "Lanes NNE & SW",
+    "avoidText": "Avoid NE, ENE, S, SSW",
+    "fieldDir": "NNE",
+    "facingDeg": 10,
+    "facingDegs": [
+     10,
+     225
+    ],
+    "badWinds": [
+     "NE",
+     "ENE",
+     "S",
+     "SSW"
+    ],
+    "cautionWinds": [
+     "NNE",
+     "E",
+     "SW"
+    ],
+    "days": {
+     "2026-12-21": {
+      "morning": {
+       "dir_deg": 250,
+       "dir": "WSW",
+       "downwind_deg": 70,
+       "downwind": "ENE",
+       "avg_kt": 1.7,
+       "avg_mph": 2,
+       "gust_kt": 4.3,
+       "gust_mph": 4.9,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 7,
+         "dir_deg": 214,
+         "dir": "SW",
+         "kt": 3.2
+        },
+        {
+         "hour": 8,
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 2.3
+        },
+        {
+         "hour": 9,
+         "dir_deg": 301,
+         "dir": "WNW",
+         "kt": 1
+        },
+        {
+         "hour": 10,
+         "dir_deg": 252,
+         "dir": "WSW",
+         "kt": 0.4
+        }
+       ],
+       "status": "Good",
+       "base_status": "Good",
+       "shift": {
+        "max_change_deg": 87,
+        "start_end_change_deg": 38,
+        "shift": true,
+        "from": "SW",
+        "to": "WNW",
+        "text": "Shifts SW → WNW"
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-21T11:29:00.000Z",
+       "window_end": "2026-12-21T15:29:00.000Z",
+       "window_text": "6:29–10:29 AM"
+      },
+      "evening": {
+       "dir_deg": 275,
+       "dir": "W",
+       "downwind_deg": 95,
+       "downwind": "E",
+       "avg_kt": 1.9,
+       "avg_mph": 2.2,
+       "gust_kt": 4.5,
+       "gust_mph": 5.2,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 15,
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 2.5
+        },
+        {
+         "hour": 16,
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 2.1
+        },
+        {
+         "hour": 17,
+         "dir_deg": 260,
+         "dir": "W",
+         "kt": 2.5
+        },
+        {
+         "hour": 18,
+         "dir_deg": 324,
+         "dir": "NW",
+         "kt": 0.5
+        }
+       ],
+       "status": "Good",
+       "base_status": "Good",
+       "shift": {
+        "max_change_deg": 64,
+        "start_end_change_deg": 45,
+        "shift": true,
+        "from": "W",
+        "to": "NW",
+        "text": "Shifts W → NW"
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-21T19:33:00.000Z",
+       "window_end": "2026-12-21T23:33:00.000Z",
+       "window_text": "2:33–6:33 PM"
+      }
+     },
+     "2026-12-22": {
+      "morning": {
+       "dir_deg": 128,
+       "dir": "SE",
+       "downwind_deg": 308,
+       "downwind": "NW",
+       "avg_kt": 1.8,
+       "avg_mph": 2.1,
+       "gust_kt": 11.7,
+       "gust_mph": 13.5,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 7,
+         "dir_deg": 115,
+         "dir": "ESE",
+         "kt": 1.4
+        },
+        {
+         "hour": 8,
+         "dir_deg": 99,
+         "dir": "E",
+         "kt": 0.4
+        },
+        {
+         "hour": 9,
+         "dir_deg": 215,
+         "dir": "SW",
+         "kt": 0.4
+        },
+        {
+         "hour": 10,
+         "dir_deg": 129,
+         "dir": "SE",
+         "kt": 5
+        }
+       ],
+       "status": "Good",
+       "base_status": "Good",
+       "shift": {
+        "max_change_deg": 116,
+        "start_end_change_deg": 14,
+        "shift": true,
+        "from": "E",
+        "to": "SW",
+        "text": "Shifts E → SW"
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-22T11:30:00.000Z",
+       "window_end": "2026-12-22T15:30:00.000Z",
+       "window_text": "6:30–10:30 AM"
+      },
+      "evening": {
+       "dir_deg": 111,
+       "dir": "ESE",
+       "downwind_deg": 291,
+       "downwind": "WNW",
+       "avg_kt": 4.7,
+       "avg_mph": 5.4,
+       "gust_kt": 12.2,
+       "gust_mph": 14,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 15,
+         "dir_deg": 110,
+         "dir": "ESE",
+         "kt": 5.1
+        },
+        {
+         "hour": 16,
+         "dir_deg": 117,
+         "dir": "ESE",
+         "kt": 5.1
+        },
+        {
+         "hour": 17,
+         "dir_deg": 105,
+         "dir": "ESE",
+         "kt": 3.9
+        },
+        {
+         "hour": 18,
+         "dir_deg": 109,
+         "dir": "ESE",
+         "kt": 4.5
+        }
+       ],
+       "status": "Good",
+       "base_status": "Good",
+       "shift": {
+        "max_change_deg": 12,
+        "start_end_change_deg": 1,
+        "shift": false
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-22T19:33:00.000Z",
+       "window_end": "2026-12-22T23:33:00.000Z",
+       "window_text": "2:33–6:33 PM"
+      }
+     },
+     "2026-12-23": {
+      "morning": {
+       "dir_deg": 150,
+       "dir": "SSE",
+       "downwind_deg": 330,
+       "downwind": "NNW",
+       "avg_kt": 12.6,
+       "avg_mph": 14.4,
+       "gust_kt": 31.9,
+       "gust_mph": 36.7,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 7,
+         "dir_deg": 144,
+         "dir": "SE",
+         "kt": 11.5
+        },
+        {
+         "hour": 8,
+         "dir_deg": 141,
+         "dir": "SE",
+         "kt": 13.3
+        },
+        {
+         "hour": 9,
+         "dir_deg": 151,
+         "dir": "SSE",
+         "kt": 12.3
+        },
+        {
+         "hour": 10,
+         "dir_deg": 162,
+         "dir": "SSE",
+         "kt": 13.1
+        }
+       ],
+       "status": "Good",
+       "base_status": "Good",
+       "shift": {
+        "max_change_deg": 21,
+        "start_end_change_deg": 18,
+        "shift": false
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-23T11:30:00.000Z",
+       "window_end": "2026-12-23T15:30:00.000Z",
+       "window_text": "6:30–10:30 AM"
+      },
+      "evening": {
+       "dir_deg": 167,
+       "dir": "SSE",
+       "downwind_deg": 347,
+       "downwind": "NNW",
+       "avg_kt": 12.8,
+       "avg_mph": 14.7,
+       "gust_kt": 32.7,
+       "gust_mph": 37.6,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 15,
+         "dir_deg": 173,
+         "dir": "S",
+         "kt": 12.7
+        },
+        {
+         "hour": 16,
+         "dir_deg": 157,
+         "dir": "SSE",
+         "kt": 12
+        },
+        {
+         "hour": 17,
+         "dir_deg": 168,
+         "dir": "SSE",
+         "kt": 13.7
+        },
+        {
+         "hour": 18,
+         "dir_deg": 169,
+         "dir": "S",
+         "kt": 12.7
+        }
+       ],
+       "status": "Bad",
+       "base_status": "Good",
+       "shift": {
+        "max_change_deg": 16,
+        "start_end_change_deg": 4,
+        "shift": false
+       },
+       "bad_hours": [
+        "S",
+        "S"
+       ],
+       "bad_hours_warning": true,
+       "window_start": "2026-12-23T19:34:00.000Z",
+       "window_end": "2026-12-23T23:34:00.000Z",
+       "window_text": "2:34–6:34 PM"
+      }
+     }
+    }
+   },
+   {
+    "id": "tin-can",
+    "name": "Tin Can",
+    "labelPos": "above",
+    "lat": 31.96511,
+    "lon": -83.270265,
+    "mapsUrl": "https://maps.app.goo.gl/GSTqhwrXSoKZpaLn9",
+    "note": "Woods lanes ENE, SSE & SW · Multi",
+    "shortNote": "Woods lanes ENE, SSE & SW · Multi",
+    "fieldDir": "ENE",
+    "facingDeg": 155,
+    "facingDegs": [
+     60,
+     155,
+     225
+    ],
+    "badWinds": [],
+    "cautionWinds": [],
+    "days": {
+     "2026-12-21": {
+      "morning": {
+       "dir_deg": 250,
+       "dir": "WSW",
+       "downwind_deg": 70,
+       "downwind": "ENE",
+       "avg_kt": 1.7,
+       "avg_mph": 2,
+       "gust_kt": 4.3,
+       "gust_mph": 4.9,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 7,
+         "dir_deg": 214,
+         "dir": "SW",
+         "kt": 3.2
+        },
+        {
+         "hour": 8,
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 2.3
+        },
+        {
+         "hour": 9,
+         "dir_deg": 301,
+         "dir": "WNW",
+         "kt": 1
+        },
+        {
+         "hour": 10,
+         "dir_deg": 252,
+         "dir": "WSW",
+         "kt": 0.4
+        }
+       ],
+       "status": "Neutral",
+       "base_status": "Neutral",
+       "shift": {
+        "max_change_deg": 87,
+        "start_end_change_deg": 38,
+        "shift": true,
+        "from": "SW",
+        "to": "WNW",
+        "text": "Shifts SW → WNW"
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-21T11:29:00.000Z",
+       "window_end": "2026-12-21T15:29:00.000Z",
+       "window_text": "6:29–10:29 AM"
+      },
+      "evening": {
+       "dir_deg": 275,
+       "dir": "W",
+       "downwind_deg": 95,
+       "downwind": "E",
+       "avg_kt": 1.9,
+       "avg_mph": 2.2,
+       "gust_kt": 4.5,
+       "gust_mph": 5.2,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 15,
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 2.5
+        },
+        {
+         "hour": 16,
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 2.1
+        },
+        {
+         "hour": 17,
+         "dir_deg": 260,
+         "dir": "W",
+         "kt": 2.5
+        },
+        {
+         "hour": 18,
+         "dir_deg": 324,
+         "dir": "NW",
+         "kt": 0.5
+        }
+       ],
+       "status": "Neutral",
+       "base_status": "Neutral",
+       "shift": {
+        "max_change_deg": 64,
+        "start_end_change_deg": 45,
+        "shift": true,
+        "from": "W",
+        "to": "NW",
+        "text": "Shifts W → NW"
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-21T19:33:00.000Z",
+       "window_end": "2026-12-21T23:33:00.000Z",
+       "window_text": "2:33–6:33 PM"
+      }
+     },
+     "2026-12-22": {
+      "morning": {
+       "dir_deg": 128,
+       "dir": "SE",
+       "downwind_deg": 308,
+       "downwind": "NW",
+       "avg_kt": 1.8,
+       "avg_mph": 2.1,
+       "gust_kt": 11.7,
+       "gust_mph": 13.5,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 7,
+         "dir_deg": 115,
+         "dir": "ESE",
+         "kt": 1.4
+        },
+        {
+         "hour": 8,
+         "dir_deg": 99,
+         "dir": "E",
+         "kt": 0.4
+        },
+        {
+         "hour": 9,
+         "dir_deg": 215,
+         "dir": "SW",
+         "kt": 0.4
+        },
+        {
+         "hour": 10,
+         "dir_deg": 129,
+         "dir": "SE",
+         "kt": 5
+        }
+       ],
+       "status": "Neutral",
+       "base_status": "Neutral",
+       "shift": {
+        "max_change_deg": 116,
+        "start_end_change_deg": 14,
+        "shift": true,
+        "from": "E",
+        "to": "SW",
+        "text": "Shifts E → SW"
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-22T11:30:00.000Z",
+       "window_end": "2026-12-22T15:30:00.000Z",
+       "window_text": "6:30–10:30 AM"
+      },
+      "evening": {
+       "dir_deg": 111,
+       "dir": "ESE",
+       "downwind_deg": 291,
+       "downwind": "WNW",
+       "avg_kt": 4.7,
+       "avg_mph": 5.4,
+       "gust_kt": 12.2,
+       "gust_mph": 14,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 15,
+         "dir_deg": 110,
+         "dir": "ESE",
+         "kt": 5.1
+        },
+        {
+         "hour": 16,
+         "dir_deg": 117,
+         "dir": "ESE",
+         "kt": 5.1
+        },
+        {
+         "hour": 17,
+         "dir_deg": 105,
+         "dir": "ESE",
+         "kt": 3.9
+        },
+        {
+         "hour": 18,
+         "dir_deg": 109,
+         "dir": "ESE",
+         "kt": 4.5
+        }
+       ],
+       "status": "Neutral",
+       "base_status": "Neutral",
+       "shift": {
+        "max_change_deg": 12,
+        "start_end_change_deg": 1,
+        "shift": false
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-22T19:33:00.000Z",
+       "window_end": "2026-12-22T23:33:00.000Z",
+       "window_text": "2:33–6:33 PM"
+      }
+     },
+     "2026-12-23": {
+      "morning": {
+       "dir_deg": 150,
+       "dir": "SSE",
+       "downwind_deg": 330,
+       "downwind": "NNW",
+       "avg_kt": 12.6,
+       "avg_mph": 14.4,
+       "gust_kt": 31.9,
+       "gust_mph": 36.7,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 7,
+         "dir_deg": 144,
+         "dir": "SE",
+         "kt": 11.5
+        },
+        {
+         "hour": 8,
+         "dir_deg": 141,
+         "dir": "SE",
+         "kt": 13.3
+        },
+        {
+         "hour": 9,
+         "dir_deg": 151,
+         "dir": "SSE",
+         "kt": 12.3
+        },
+        {
+         "hour": 10,
+         "dir_deg": 162,
+         "dir": "SSE",
+         "kt": 13.1
+        }
+       ],
+       "status": "Neutral",
+       "base_status": "Neutral",
+       "shift": {
+        "max_change_deg": 21,
+        "start_end_change_deg": 18,
         "shift": false
        },
        "bad_hours": [],
@@ -12328,7 +12981,7 @@ window.FISHING_DATA = {
     "open_meteo": {
      "latitude": 31.961187,
      "longitude": -83.2618,
-     "generationtime_ms": 0.48339366912841797,
+     "generationtime_ms": 0.4985332489013672,
      "utc_offset_seconds": -18000,
      "timezone": "America/New_York",
      "timezone_abbreviation": "GMT-5",
@@ -12622,55 +13275,55 @@ window.FISHING_DATA = {
        33.4,
        33.8,
        33.3,
-       32,
-       31.8,
+       32.2,
+       32.5,
        37.2,
-       47.2,
-       54,
-       58.7,
-       61.9,
-       63.6,
-       64.3,
-       63.5,
-       60.4,
-       55.1,
-       51,
+       46.3,
+       53.4,
+       58.1,
+       61.2,
+       62.9,
+       63.8,
+       63.3,
+       60.3,
+       54.7,
+       49.2,
        46.4,
-       44.2,
-       42.6,
-       41.2,
-       39.2,
-       38.3,
-       36.9,
-       35.7,
-       34.8,
-       34.1,
+       43.9,
+       42.4,
+       41.5,
+       39.8,
+       38.5,
+       37.2,
+       36,
+       35.4,
+       34.7,
+       33.8,
        33.5,
-       32.9,
-       32.7,
-       39.5,
-       50.9,
-       57.2,
-       60.9,
-       64.1,
-       64.2,
-       65.3,
-       63.5,
-       61.5,
-       59.2,
+       33.6,
+       40.9,
+       50.2,
+       56.7,
+       61.8,
+       64,
+       66.4,
+       66,
+       66.6,
+       64,
+       61.7,
+       61.2,
+       60.7,
+       60,
+       58.9,
        58.8,
-       58,
-       57.9,
-       57.7,
-       58,
-       59.5,
-       60.6,
-       62,
-       62.3,
+       59.2,
+       59.8,
+       60.7,
+       61.4,
+       61.9,
        62.5,
-       63.1,
-       63.2,
-       63.6,
+       62.9,
+       63.3,
        64.1,
        64.8,
        65.4,
@@ -12792,55 +13445,55 @@ window.FISHING_DATA = {
        29.2,
        27.9,
        28.7,
-       26.1,
        26.4,
-       33.3,
-       42.3,
-       48.2,
-       53.1,
-       56.6,
-       57.7,
-       58.2,
-       58,
-       55.5,
-       48.3,
-       45.5,
-       41.8,
-       40.1,
-       37.6,
-       35,
-       34.5,
-       32.3,
-       31.9,
-       31.2,
-       30.1,
-       29.6,
-       27.9,
-       27.6,
        27.4,
-       36.1,
-       46.8,
-       53.4,
-       58.1,
-       62.1,
-       62,
-       62.8,
-       62.3,
-       60.1,
-       57.3,
-       57.3,
-       56.6,
-       55.7,
-       56.2,
+       33.6,
+       42.7,
+       48.6,
+       53,
        56.3,
-       58.1,
-       59.3,
-       59.8,
-       59.9,
-       59.7,
-       60,
+       57.2,
+       58.2,
+       57.9,
+       54.7,
+       49.7,
+       43.2,
+       41.7,
+       39.1,
+       37.6,
+       36,
+       33.6,
+       33,
+       32.9,
+       31.1,
+       30.6,
+       29.6,
+       28.7,
+       28.5,
+       29.3,
+       37.6,
+       47.1,
+       55.2,
        60.4,
-       61.1,
+       62.3,
+       65.3,
+       65.3,
+       66.1,
+       64.1,
+       61.5,
+       60.5,
+       59.3,
+       59.4,
+       58.2,
+       58.1,
+       58,
+       58.8,
+       60.1,
+       61.5,
+       61.7,
+       61.9,
+       62,
+       61.7,
        61.9,
        63.4,
        63.9,
@@ -13172,15 +13825,15 @@ window.FISHING_DATA = {
        0,
        0,
        0,
-       0.001,
-       0.004,
-       0.015,
-       0.004,
-       0.004,
-       0.004,
-       0.008,
-       0.012,
-       0.012,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0.002,
+       0.006,
+       0.009,
        0.004,
        0.02,
        0.067,
@@ -13302,55 +13955,55 @@ window.FISHING_DATA = {
        0.6,
        4.7,
        1.1,
-       3.4,
-       2.7,
-       0.4,
-       2.2,
-       2.9,
        3.2,
-       3.3,
-       3.5,
+       2.3,
+       1,
+       0.4,
+       1.4,
+       2.4,
+       2.3,
+       3,
+       2.5,
+       2.1,
+       2.5,
+       0.5,
+       4.4,
+       1.4,
+       1.8,
+       1.4,
+       2,
        3.8,
-       2.6,
-       1.1,
-       4.2,
+       3.1,
+       0.3,
+       1.5,
+       1.2,
        1.8,
        1.6,
-       1,
-       2.6,
-       3.4,
-       0.6,
-       3.5,
-       1.5,
+       1.4,
        0.4,
-       0.8,
-       0,
-       2.2,
-       1.6,
-       2,
-       0,
-       3.2,
-       4.3,
-       4.3,
+       0.4,
+       5,
+       3.8,
        5.5,
-       5.8,
-       6.4,
-       4.3,
-       4.2,
-       4.9,
-       4.1,
+       6.5,
+       6.1,
+       5.1,
+       5.1,
+       3.9,
        4.5,
-       6.9,
-       6,
-       6.8,
-       7.2,
+       6.1,
        7.8,
-       10,
-       10.9,
-       12.2,
-       13.5,
-       13.6,
-       13.3,
+       5.7,
+       5.8,
+       5.7,
+       7,
+       7.5,
+       7.4,
+       6.6,
+       7.8,
+       8.7,
+       9.9,
+       11.5,
        13.3,
        12.3,
        13.1,
@@ -13473,54 +14126,54 @@ window.FISHING_DATA = {
        4.7,
        1.2,
        3.3,
-       3.5,
-       2.9,
-       6.6,
-       6.4,
-       6.2,
-       5.8,
-       6,
-       5.2,
        3.3,
-       2.1,
-       4.3,
-       1.7,
-       1.6,
-       1,
        2.7,
+       4.3,
+       4.7,
+       5.8,
+       4.7,
+       6,
+       4.5,
+       3.3,
        3.9,
        0.6,
-       4.5,
-       2.9,
+       4.9,
+       2.1,
+       2.5,
        1.6,
-       1.2,
-       2.3,
-       3.5,
-       4.1,
-       4.1,
+       2.1,
+       4.3,
+       3.9,
+       1.7,
+       1.4,
+       2.5,
+       3.1,
+       3.9,
        4.5,
-       10.7,
-       10.7,
+       5.1,
+       5.2,
+       11.7,
        9.7,
-       11.7,
-       12.4,
        12.8,
+       14,
+       13,
+       12.2,
+       11.3,
+       10.5,
        11.5,
-       11.7,
-       10.7,
-       10.1,
-       14.2,
-       15.7,
-       14.2,
-       21.8,
-       23.4,
-       25.9,
-       27.8,
-       28.6,
-       29.9,
-       30.9,
-       31.7,
-       31.9,
+       13.2,
+       15.9,
+       17.3,
+       19.2,
+       18.3,
+       15.2,
+       22,
+       21,
+       18.1,
+       19.6,
+       22.2,
+       25.1,
+       28.2,
        30.7,
        30.1,
        31.9,
@@ -13642,55 +14295,55 @@ window.FISHING_DATA = {
        9,
        69,
        324,
-       255,
-       275,
+       214,
        279,
-       317,
-       307,
-       236,
-       258,
-       273,
-       294,
-       315,
-       310,
-       223,
-       183,
-       99,
-       99,
-       180,
-       202,
-       350,
-       183,
-       149,
+       301,
+       252,
        279,
+       265,
+       259,
+       247,
+       279,
+       279,
+       260,
        324,
-       279,
-       84,
-       106,
-       26,
-       279,
-       113,
-       129,
-       104,
+       166,
+       234,
+       337,
+       205,
+       178,
+       177,
+       185,
+       144,
+       346,
+       117,
+       105,
+       144,
        115,
-       114,
-       113,
-       107,
-       112,
-       101,
-       107,
        99,
-       115,
-       114,
-       113,
-       119,
+       215,
        129,
-       137,
-       134,
-       137,
-       136,
+       114,
+       122,
+       116,
+       121,
+       110,
+       117,
+       105,
+       109,
+       108,
+       106,
+       115,
+       101,
+       125,
+       129,
+       123,
+       140,
        146,
-       142,
+       145,
+       148,
+       147,
+       144,
        141,
        151,
        162,
@@ -13812,55 +14465,55 @@ window.FISHING_DATA = {
        1020.2,
        1020.2,
        1020.9,
-       1022.1,
-       1022.1,
-       1022.4,
-       1022.1,
+       1021.6,
+       1022.5,
+       1021.2,
        1021.1,
-       1020.5,
-       1020.2,
+       1021,
+       1020.7,
+       1019.7,
+       1019.2,
+       1019.2,
+       1019.2,
        1019.3,
+       1019.5,
        1019.6,
-       1019.1,
-       1019.6,
-       1020.1,
-       1020.1,
        1020.2,
-       1020.4,
-       1020.6,
-       1020.7,
-       1020.9,
-       1020.6,
-       1020.4,
+       1020.5,
        1020.3,
+       1020.1,
        1019.9,
-       1020,
+       1019.5,
+       1019.6,
+       1019.6,
+       1019.5,
+       1019.3,
+       1019.9,
        1020.3,
-       1020.9,
-       1020.9,
-       1021.5,
-       1021.8,
-       1021.9,
-       1020.7,
-       1019.8,
-       1019.4,
-       1019,
-       1018.6,
-       1018.2,
-       1018.3,
-       1018.6,
+       1020.5,
+       1021,
+       1021.2,
+       1021.2,
+       1020.1,
+       1019.3,
        1018.7,
-       1018.7,
-       1018.6,
-       1018.3,
-       1017.5,
-       1016.8,
+       1018.1,
+       1017.9,
+       1017.2,
+       1017.6,
+       1017.9,
+       1017.9,
+       1017.8,
+       1017.3,
+       1017.3,
+       1016.6,
        1015.9,
-       1015.4,
-       1014.6,
-       1013.4,
-       1013.3,
-       1013.2,
+       1015.5,
+       1015.2,
+       1014.7,
+       1014.2,
+       1014,
+       1013.5,
        1012.8,
        1013,
        1012.9,
@@ -13982,18 +14635,17 @@ window.FISHING_DATA = {
        100,
        100,
        42,
+       97,
+       100,
+       100,
+       43,
+       100,
+       85,
+       100,
+       79,
        100,
        100,
        100,
-       100,
-       92,
-       100,
-       100,
-       100,
-       100,
-       100,
-       100,
-       87,
        0,
        0,
        0,
@@ -14001,30 +14653,31 @@ window.FISHING_DATA = {
        0,
        0,
        0,
+       0,
+       2,
+       2,
        1,
        3,
-       3,
-       3,
-       4,
-       9,
-       27,
-       3,
+       19,
+       28,
        14,
-       24,
-       7,
-       69,
-       81,
+       15,
+       22,
+       22,
+       15,
+       54,
+       53,
+       100,
+       58,
        100,
        100,
        100,
-       57,
        100,
        100,
        100,
        100,
-       59,
        100,
-       99,
+       100,
        100,
        100,
        100,
@@ -14152,55 +14805,55 @@ window.FISHING_DATA = {
        92,
        98,
        90,
-       87,
-       92,
-       85,
-       55,
-       37,
+       88,
+       96,
+       95,
+       63,
+       41,
        31,
-       28,
        27,
        26,
-       27,
-       30,
+       26,
+       26,
+       29,
        32,
-       37,
-       57,
-       66,
-       66,
-       56,
-       63,
-       67,
-       74,
-       76,
-       77,
-       77,
-       78,
-       79,
-       86,
-       82,
-       64,
-       59,
+       51,
+       53,
        61,
-       63,
-       64,
        62,
-       68,
-       71,
+       56,
+       64,
+       73,
        76,
        78,
+       77,
+       79,
        81,
+       83,
+       85,
+       83,
+       90,
+       82,
+       75,
+       72,
+       69,
+       69,
+       69,
+       76,
+       82,
        86,
-       90,
-       91,
-       90,
-       90,
-       87,
        88,
-       90,
-       90,
+       89,
+       92,
+       91,
+       92,
        93,
+       94,
+       95,
+       95,
        93,
+       94,
+       94,
        93,
        93,
        93,
@@ -14323,37 +14976,9 @@ window.FISHING_DATA = {
        45,
        1,
        3,
+       45,
        3,
-       3,
-       3,
-       3,
-       3,
-       3,
-       3,
-       3,
-       3,
-       3,
-       3,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
        1,
-       0,
-       0,
-       1,
-       0,
-       2,
-       3,
        3,
        3,
        3,
@@ -14361,16 +14986,44 @@ window.FISHING_DATA = {
        3,
        3,
        3,
-       3,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
        1,
+       0,
+       0,
+       1,
+       1,
+       0,
+       2,
+       2,
+       3,
+       2,
        3,
        3,
-       51,
-       51,
-       51,
-       51,
-       51,
-       51,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
        51,
        53,
        80,
@@ -14549,15 +15202,15 @@ window.FISHING_DATA = {
      "gauge_lat": 31.99666667,
      "gauge_lon": -83.2790278,
      "distance_mi": 2,
-     "stage_ft": 4.42,
-     "stage_time": "2026-12-21T07:45-05:00",
+     "stage_ft": 4.4,
+     "stage_time": "2026-12-21T08:45-05:00",
      "change_24h_ft": -0.39,
      "change_7d_ft": -0.65,
-     "stage_7d_ago_ft": 5.07,
+     "stage_7d_ago_ft": 5.05,
      "trend_24h": "Falling",
      "trend_7d": "Falling",
-     "discharge_cfs": 2840,
-     "discharge_time": "2026-12-21T07:45-05:00",
+     "discharge_cfs": 2830,
+     "discharge_time": "2026-12-21T08:45-05:00",
      "water_temp_f": null,
      "flood": {
       "action": 10,
@@ -14570,8 +15223,13885 @@ window.FISHING_DATA = {
     },
     "notes": []
    },
-   "updated_iso": "2026-12-21T08:53:07-05:00",
-   "updated_label": "Mon Dec 21, 2026 8:53 AM ET"
+   "updated_iso": "2026-12-21T09:26:25-05:00",
+   "updated_label": "Mon Dec 21, 2026 9:26 AM ET"
+  }
+ },
+ "cheatham": {
+  "location": {
+   "name": "Cheatham Dam, TN",
+   "water": "Cumberland River",
+   "place": "Cheatham Lock and Dam, Cumberland River mile 148.7, Ashland City, TN",
+   "lat": 36.3203039,
+   "lon": -87.2220163,
+   "coords_source": "Google Maps place 'Cheatham Lock and Dam'",
+   "tz": "America/Chicago"
+  },
+  "ramps": {
+   "up": {
+    "name": "Lock A Boat Ramp",
+    "side": "Upriver - Lock A (Pool)",
+    "where": "Lock A Recreation Area (Lock A Campground / Fambroughs Landing), north bank of Cheatham Lake, upriver of Cheatham Dam",
+    "lat": 36.31514,
+    "lon": -87.18655,
+    "coords_source": "cheatham.uslakes.info boat ramp listing: Fambroughs Landing/Cheatham Dam Campground, alternate name Lock A Campground, GPS 36.31514, -87.18655, one concrete one-lane ramp",
+    "maps": "https://www.google.com/maps/search/?api=1&query=36.31514%2C-87.18655"
+   },
+   "down": {
+    "name": "Cheatham Dam Boat Ramp",
+    "side": "Downriver - North Side (Tailwater)",
+    "where": "Cheatham Damsite Tailwater Access, north (right) bank below Cheatham Dam",
+    "lat": 36.32597,
+    "lon": -87.22761,
+    "coords_source": "onWater listing 'Cheatham Dam boat ramp' 36.32597, -87.22761 (OpenStreetMap slipway 36.32606, -87.22792)",
+    "maps": "https://www.google.com/maps/search/?api=1&query=36.32597%2C-87.22761"
+   },
+   "alt_up": {
+    "name": "Cheatham Dam Ramp (Right Bank Recreation Area)",
+    "where": "North bank, just upriver of the dam, 2 lanes",
+    "lat": 36.31695,
+    "lon": -87.20575,
+    "maps": "https://www.google.com/maps/search/?api=1&query=36.31695%2C-87.20575"
+   }
+  },
+  "updated_iso": "2026-12-21T08:26:44-06:00",
+  "updated_label": "Mon Dec 21, 2026 8:26 AM CT",
+  "dam": {
+   "pool_ft": 385.19,
+   "pool_time": "2026-12-21T06:00-06:00",
+   "pool_change_24h_ft": -0.01,
+   "pool_change_7d_ft": 0.44,
+   "tailwater_ft": 356.81,
+   "tailwater_time": "2026-12-21T06:00-06:00",
+   "tailwater_change_24h_ft": -0.34,
+   "tailwater_24h_min_ft": 355.48,
+   "tailwater_24h_max_ft": 359.49,
+   "discharge_cfs": 14000,
+   "discharge_time": "2026-12-21T06:00-06:00",
+   "discharge_24h_avg_cfs": 12933,
+   "turbine_cfs": 14000,
+   "turbine_time": "2026-12-21T06:00-06:00",
+   "turbine_24h_avg_cfs": 12933,
+   "spillway_cfs": 0,
+   "spillway_time": "2026-12-21T06:00-06:00",
+   "spillway_24h_avg_cfs": 0,
+   "inflow_cfs": 10332,
+   "inflow_time": "2026-12-21T06:00-06:00",
+   "inflow_24h_avg_cfs": 12895,
+   "head_ft": 28.38,
+   "trend_24h": "Steady",
+   "gauges": {
+    "ashland": {
+     "site": "03431790",
+     "site_name": "Cumberland River at Ashland City, TN",
+     "lat": 36.27055556,
+     "lon": -87.0761111,
+     "distance_mi": 8.8,
+     "gage_height_ft": 17.37,
+     "gage_height_time": "2026-12-21T08:00-06:00",
+     "gage_change_24h_ft": -0.17
+    },
+    "bordeaux": {
+     "site": "03431514",
+     "site_name": "Cumberland River Near Bordeaux, TN",
+     "lat": 36.1889717,
+     "lon": -86.8283959,
+     "distance_mi": 23.7,
+     "water_temp_f": 49.8,
+     "water_temp_time": "2026-12-21T07:45-06:00",
+     "water_temp_change_24h_f": -0.4,
+     "gage_height_ft": 16.42,
+     "gage_height_time": "2026-12-21T07:45-06:00",
+     "gage_change_24h_ft": -0.06,
+     "elevation_ft": 385.44
+    },
+    "below": {
+     "site": "03435000",
+     "site_name": "Cumberland River Below Cheatham Dam, TN",
+     "lat": 36.32290298,
+     "lon": -87.2282645,
+     "distance_mi": 0.4
+    }
+   },
+   "water_temp_f": 49.8,
+   "water_temp_time": "2026-12-21T07:45-06:00",
+   "water_temp_change_24h_f": -0.4,
+   "water_temp_source": "USGS 03431514 Cumberland River near Bordeaux, TN (upriver)",
+   "water_temp_distance_mi": 23.7,
+   "dam_temp_note": "The USACE Cheatham tailwater temperature sensor last reported in October 2025.",
+   "preschedule": [
+    {
+     "date": "2026-12-21",
+     "label": "21Dec2026",
+     "hours": [
+      {
+       "hour": "0100",
+       "mw": 12
+      },
+      {
+       "hour": "0200",
+       "mw": 12
+      },
+      {
+       "hour": "0300",
+       "mw": 12
+      },
+      {
+       "hour": "0400",
+       "mw": 24
+      },
+      {
+       "hour": "0500",
+       "mw": 24
+      },
+      {
+       "hour": "0600",
+       "mw": 24
+      },
+      {
+       "hour": "0700",
+       "mw": 36
+      },
+      {
+       "hour": "0800",
+       "mw": 36
+      },
+      {
+       "hour": "0900",
+       "mw": 36
+      },
+      {
+       "hour": "1000",
+       "mw": 36
+      },
+      {
+       "hour": "1100",
+       "mw": 36
+      },
+      {
+       "hour": "1200",
+       "mw": 24
+      },
+      {
+       "hour": "1300",
+       "mw": 12
+      },
+      {
+       "hour": "1400",
+       "mw": 12
+      },
+      {
+       "hour": "1500",
+       "mw": 12
+      },
+      {
+       "hour": "1600",
+       "mw": 12
+      },
+      {
+       "hour": "1700",
+       "mw": 24
+      },
+      {
+       "hour": "1800",
+       "mw": 24
+      },
+      {
+       "hour": "1900",
+       "mw": 24
+      },
+      {
+       "hour": "2000",
+       "mw": 24
+      },
+      {
+       "hour": "2100",
+       "mw": 24
+      },
+      {
+       "hour": "2200",
+       "mw": 24
+      },
+      {
+       "hour": "2300",
+       "mw": 12
+      },
+      {
+       "hour": "2400",
+       "mw": 12
+      }
+     ],
+     "total_mw": 528
+    },
+    {
+     "date": "2026-12-22",
+     "label": "22Dec2026",
+     "hours": [
+      {
+       "hour": "0100",
+       "mw": 12
+      },
+      {
+       "hour": "0200",
+       "mw": 12
+      },
+      {
+       "hour": "0300",
+       "mw": 12
+      },
+      {
+       "hour": "0400",
+       "mw": 12
+      },
+      {
+       "hour": "0500",
+       "mw": 24
+      },
+      {
+       "hour": "0600",
+       "mw": 24
+      },
+      {
+       "hour": "0700",
+       "mw": 36
+      },
+      {
+       "hour": "0800",
+       "mw": 36
+      },
+      {
+       "hour": "0900",
+       "mw": 36
+      },
+      {
+       "hour": "1000",
+       "mw": 36
+      },
+      {
+       "hour": "1100",
+       "mw": 36
+      },
+      {
+       "hour": "1200",
+       "mw": 24
+      },
+      {
+       "hour": "1300",
+       "mw": 12
+      },
+      {
+       "hour": "1400",
+       "mw": 12
+      },
+      {
+       "hour": "1500",
+       "mw": 12
+      },
+      {
+       "hour": "1600",
+       "mw": 12
+      },
+      {
+       "hour": "1700",
+       "mw": 12
+      },
+      {
+       "hour": "1800",
+       "mw": 24
+      },
+      {
+       "hour": "1900",
+       "mw": 24
+      },
+      {
+       "hour": "2000",
+       "mw": 24
+      },
+      {
+       "hour": "2100",
+       "mw": 24
+      },
+      {
+       "hour": "2200",
+       "mw": 24
+      },
+      {
+       "hour": "2300",
+       "mw": 24
+      },
+      {
+       "hour": "2400",
+       "mw": 24
+      }
+     ],
+     "total_mw": 528
+    }
+   ],
+   "preschedule_url": "https://www.lrn-wc.usace.army.mil/preschedule.shtml"
+  },
+  "pool_status": {
+   "status": "Normal",
+   "text": "+0.19 ft vs full pool 385.0 ft (winter pool 384.0 ft)"
+  },
+  "flow_level": {
+   "level": "Moderate",
+   "text": "About two to three units of generation, steady current below the dam"
+  },
+  "clarity": {
+   "risk": "Likely clear to light stain",
+   "why": [
+    "0.00 in of rain near the dam in the past 72 hrs.",
+    "Estimate only: no live clarity or turbidity sensor is published at Cheatham Dam."
+   ]
+  },
+  "ramp_decision": {
+   "up": {
+    "callouts": [
+     "Pool at normal level (385.19 ft), ramp usable.",
+     "Pool side: current is slower than the tailwater. Generation pulls water toward the dam."
+    ],
+    "status": "Good"
+   },
+   "down": {
+    "callouts": [
+     "Tailwater 356.81 ft (-0.34 ft in 24 hrs).",
+     "Discharge 14,000 cfs: About two to three units of generation, steady current below the dam.",
+     "No spillway release: all discharge is passing through the turbines.",
+     "Scheduled flow increases today at 3 AM (7,024 to 14,049 cfs), 6 AM (14,049 to 21,073 cfs), 5 PM (7,024 to 14,049 cfs). Current picks up below the dam then."
+    ],
+    "status": "Good"
+   },
+   "pick": "either",
+   "why": "Both ramps look usable. Pick by where you plan to fish: Lock A for the pool above the dam, North Side for the tailwater below it."
+  },
+  "schedule": [
+   {
+    "date": "2026-12-21",
+    "hours": [
+     {
+      "end_hour": 1,
+      "range": "12-1 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 1
+     },
+     {
+      "end_hour": 2,
+      "range": "1-2 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 1
+     },
+     {
+      "end_hour": 3,
+      "range": "2-3 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 1
+     },
+     {
+      "end_hour": 4,
+      "range": "3-4 AM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "end_hour": 5,
+      "range": "4-5 AM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "end_hour": 6,
+      "range": "5-6 AM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "end_hour": 7,
+      "range": "6-7 AM",
+      "flow_cfs": 21073,
+      "spill_cfs": 0,
+      "mw": 36,
+      "units": 3
+     },
+     {
+      "end_hour": 8,
+      "range": "7-8 AM",
+      "flow_cfs": 21073,
+      "spill_cfs": 0,
+      "mw": 36,
+      "units": 3
+     },
+     {
+      "end_hour": 9,
+      "range": "8-9 AM",
+      "flow_cfs": 21073,
+      "spill_cfs": 0,
+      "mw": 36,
+      "units": 3
+     },
+     {
+      "end_hour": 10,
+      "range": "9-10 AM",
+      "flow_cfs": 21073,
+      "spill_cfs": 0,
+      "mw": 36,
+      "units": 3
+     },
+     {
+      "end_hour": 11,
+      "range": "10-11 AM",
+      "flow_cfs": 21073,
+      "spill_cfs": 0,
+      "mw": 36,
+      "units": 3
+     },
+     {
+      "end_hour": 12,
+      "range": "11 AM-12 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "end_hour": 13,
+      "range": "12-1 PM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 1
+     },
+     {
+      "end_hour": 14,
+      "range": "1-2 PM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 1
+     },
+     {
+      "end_hour": 15,
+      "range": "2-3 PM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 1
+     },
+     {
+      "end_hour": 16,
+      "range": "3-4 PM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 1
+     },
+     {
+      "end_hour": 17,
+      "range": "4-5 PM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 1
+     },
+     {
+      "end_hour": 18,
+      "range": "5-6 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "end_hour": 19,
+      "range": "6-7 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "end_hour": 20,
+      "range": "7-8 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "end_hour": 21,
+      "range": "8-9 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "end_hour": 22,
+      "range": "9-10 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "end_hour": 23,
+      "range": "10-11 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 2
+     },
+     {
+      "end_hour": 24,
+      "range": "11 PM-12 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 1
+     }
+    ],
+    "blocks": [
+     {
+      "start_hour": 0,
+      "end_hour": 3,
+      "range": "12-3 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 1
+     },
+     {
+      "start_hour": 3,
+      "end_hour": 6,
+      "range": "3-6 AM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "start_hour": 6,
+      "end_hour": 11,
+      "range": "6-11 AM",
+      "flow_cfs": 21073,
+      "spill_cfs": 0,
+      "mw": 36,
+      "units": 3
+     },
+     {
+      "start_hour": 11,
+      "end_hour": 12,
+      "range": "11 AM-12 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "start_hour": 12,
+      "end_hour": 17,
+      "range": "12-5 PM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 1
+     },
+     {
+      "start_hour": 17,
+      "end_hour": 23,
+      "range": "5-11 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 2
+     },
+     {
+      "start_hour": 23,
+      "end_hour": 24,
+      "range": "11 PM-12 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 1
+     }
+    ],
+    "changes": [
+     {
+      "at": "3 AM",
+      "from_cfs": 7024,
+      "to_cfs": 14049,
+      "up": true
+     },
+     {
+      "at": "6 AM",
+      "from_cfs": 14049,
+      "to_cfs": 21073,
+      "up": true
+     },
+     {
+      "at": "11 AM",
+      "from_cfs": 21073,
+      "to_cfs": 14049,
+      "up": false
+     },
+     {
+      "at": "12 PM",
+      "from_cfs": 14049,
+      "to_cfs": 7024,
+      "up": false
+     },
+     {
+      "at": "5 PM",
+      "from_cfs": 7024,
+      "to_cfs": 14049,
+      "up": true
+     },
+     {
+      "at": "11 PM",
+      "from_cfs": 14049,
+      "to_cfs": 7024,
+      "up": false
+     }
+    ],
+    "min_cfs": 7024,
+    "max_cfs": 21073,
+    "daylight_min_cfs": 7024,
+    "daylight_max_cfs": 21073,
+    "spill_max_cfs": 0,
+    "mw_total": 528
+   },
+   {
+    "date": "2026-12-22",
+    "hours": [
+     {
+      "end_hour": 1,
+      "range": "12-1 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 1
+     },
+     {
+      "end_hour": 2,
+      "range": "1-2 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 1
+     },
+     {
+      "end_hour": 3,
+      "range": "2-3 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 1
+     },
+     {
+      "end_hour": 4,
+      "range": "3-4 AM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 2
+     },
+     {
+      "end_hour": 5,
+      "range": "4-5 AM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "end_hour": 6,
+      "range": "5-6 AM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "end_hour": 7,
+      "range": "6-7 AM",
+      "flow_cfs": 21073,
+      "spill_cfs": 0,
+      "mw": 36,
+      "units": 3
+     },
+     {
+      "end_hour": 8,
+      "range": "7-8 AM",
+      "flow_cfs": 21073,
+      "spill_cfs": 0,
+      "mw": 36,
+      "units": 3
+     },
+     {
+      "end_hour": 9,
+      "range": "8-9 AM",
+      "flow_cfs": 21073,
+      "spill_cfs": 0,
+      "mw": 36,
+      "units": 3
+     },
+     {
+      "end_hour": 10,
+      "range": "9-10 AM",
+      "flow_cfs": 21073,
+      "spill_cfs": 0,
+      "mw": 36,
+      "units": 3
+     },
+     {
+      "end_hour": 11,
+      "range": "10-11 AM",
+      "flow_cfs": 21073,
+      "spill_cfs": 0,
+      "mw": 36,
+      "units": 3
+     },
+     {
+      "end_hour": 12,
+      "range": "11 AM-12 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "end_hour": 13,
+      "range": "12-1 PM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 1
+     },
+     {
+      "end_hour": 14,
+      "range": "1-2 PM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 1
+     },
+     {
+      "end_hour": 15,
+      "range": "2-3 PM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 1
+     },
+     {
+      "end_hour": 16,
+      "range": "3-4 PM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 1
+     },
+     {
+      "end_hour": 17,
+      "range": "4-5 PM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 1
+     },
+     {
+      "end_hour": 18,
+      "range": "5-6 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "end_hour": 19,
+      "range": "6-7 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "end_hour": 20,
+      "range": "7-8 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "end_hour": 21,
+      "range": "8-9 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "end_hour": 22,
+      "range": "9-10 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "end_hour": 23,
+      "range": "10-11 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "end_hour": 24,
+      "range": "11 PM-12 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 1
+     }
+    ],
+    "blocks": [
+     {
+      "start_hour": 0,
+      "end_hour": 3,
+      "range": "12-3 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 1
+     },
+     {
+      "start_hour": 3,
+      "end_hour": 6,
+      "range": "3-6 AM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 2
+     },
+     {
+      "start_hour": 6,
+      "end_hour": 11,
+      "range": "6-11 AM",
+      "flow_cfs": 21073,
+      "spill_cfs": 0,
+      "mw": 36,
+      "units": 3
+     },
+     {
+      "start_hour": 11,
+      "end_hour": 12,
+      "range": "11 AM-12 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "start_hour": 12,
+      "end_hour": 17,
+      "range": "12-5 PM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 12,
+      "units": 1
+     },
+     {
+      "start_hour": 17,
+      "end_hour": 23,
+      "range": "5-11 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 2
+     },
+     {
+      "start_hour": 23,
+      "end_hour": 24,
+      "range": "11 PM-12 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": 24,
+      "units": 1
+     }
+    ],
+    "changes": [
+     {
+      "at": "3 AM",
+      "from_cfs": 7024,
+      "to_cfs": 14049,
+      "up": true
+     },
+     {
+      "at": "6 AM",
+      "from_cfs": 14049,
+      "to_cfs": 21073,
+      "up": true
+     },
+     {
+      "at": "11 AM",
+      "from_cfs": 21073,
+      "to_cfs": 14049,
+      "up": false
+     },
+     {
+      "at": "12 PM",
+      "from_cfs": 14049,
+      "to_cfs": 7024,
+      "up": false
+     },
+     {
+      "at": "5 PM",
+      "from_cfs": 7024,
+      "to_cfs": 14049,
+      "up": true
+     },
+     {
+      "at": "11 PM",
+      "from_cfs": 14049,
+      "to_cfs": 7024,
+      "up": false
+     }
+    ],
+    "min_cfs": 7024,
+    "max_cfs": 21073,
+    "daylight_min_cfs": 7024,
+    "daylight_max_cfs": 21073,
+    "spill_max_cfs": 0,
+    "mw_total": 528
+   },
+   {
+    "date": "2026-12-23",
+    "hours": [
+     {
+      "end_hour": 1,
+      "range": "12-1 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 1
+     },
+     {
+      "end_hour": 2,
+      "range": "1-2 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 1
+     },
+     {
+      "end_hour": 3,
+      "range": "2-3 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 1
+     },
+     {
+      "end_hour": 4,
+      "range": "3-4 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 1
+     },
+     {
+      "end_hour": 5,
+      "range": "4-5 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 1
+     },
+     {
+      "end_hour": 6,
+      "range": "5-6 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 1
+     },
+     {
+      "end_hour": 7,
+      "range": "6-7 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 1
+     },
+     {
+      "end_hour": 8,
+      "range": "7-8 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 1
+     },
+     {
+      "end_hour": 9,
+      "range": "8-9 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 1
+     },
+     {
+      "end_hour": 10,
+      "range": "9-10 AM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 2
+     },
+     {
+      "end_hour": 11,
+      "range": "10-11 AM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 2
+     },
+     {
+      "end_hour": 12,
+      "range": "11 AM-12 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 2
+     },
+     {
+      "end_hour": 13,
+      "range": "12-1 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 2
+     },
+     {
+      "end_hour": 14,
+      "range": "1-2 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 2
+     },
+     {
+      "end_hour": 15,
+      "range": "2-3 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 2
+     },
+     {
+      "end_hour": 16,
+      "range": "3-4 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 2
+     },
+     {
+      "end_hour": 17,
+      "range": "4-5 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 2
+     },
+     {
+      "end_hour": 18,
+      "range": "5-6 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 2
+     },
+     {
+      "end_hour": 19,
+      "range": "6-7 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 2
+     },
+     {
+      "end_hour": 20,
+      "range": "7-8 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 2
+     },
+     {
+      "end_hour": 21,
+      "range": "8-9 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 2
+     },
+     {
+      "end_hour": 22,
+      "range": "9-10 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 2
+     },
+     {
+      "end_hour": 23,
+      "range": "10-11 PM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 2
+     },
+     {
+      "end_hour": 24,
+      "range": "11 PM-12 AM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 2
+     }
+    ],
+    "blocks": [
+     {
+      "start_hour": 0,
+      "end_hour": 9,
+      "range": "12-9 AM",
+      "flow_cfs": 7024,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 1
+     },
+     {
+      "start_hour": 9,
+      "end_hour": 24,
+      "range": "9 AM-12 AM",
+      "flow_cfs": 14049,
+      "spill_cfs": 0,
+      "mw": null,
+      "units": 2
+     }
+    ],
+    "changes": [
+     {
+      "at": "9 AM",
+      "from_cfs": 7024,
+      "to_cfs": 14049,
+      "up": true
+     }
+    ],
+    "min_cfs": 7024,
+    "max_cfs": 14049,
+    "daylight_min_cfs": 7024,
+    "daylight_max_cfs": 14049,
+    "spill_max_cfs": 0,
+    "mw_total": 0
+   }
+  ],
+  "rain": {
+   "days": [
+    {
+     "date": "2026-12-18",
+     "label": "Fri Dec 18",
+     "precip_in": 0
+    },
+    {
+     "date": "2026-12-19",
+     "label": "Sat Dec 19",
+     "precip_in": 0
+    },
+    {
+     "date": "2026-12-20",
+     "label": "Sun Dec 20",
+     "precip_in": 0
+    }
+   ],
+   "total_72h_in": 0,
+   "today_so_far_in": 0,
+   "forecast_next_3d_in": 0.9
+  },
+  "days": [
+   {
+    "date": "2026-12-21",
+    "label": {
+     "weekday": "Monday",
+     "short": "Mon Dec 21",
+     "date": "Dec 21"
+    },
+    "weather": {
+     "high_f": 62,
+     "low_f": 37,
+     "feels_high_f": 56,
+     "feels_low_f": 30,
+     "sky": "Clear",
+     "sky_worst": "Clear",
+     "worst_code": 0,
+     "wind_max_kt": 7,
+     "gust_max_kt": 14,
+     "wind_dir": "E",
+     "wind_text": "E 7 kt, gusts 14 kt",
+     "daylight_wind_kt": 7,
+     "daylight_gust_kt": 14,
+     "daylight_wind_dir": "E",
+     "daylight_wind_text": "E 7 kt, gusts 14 kt",
+     "precip_in": 0,
+     "pop_max": 0,
+     "cloud_avg": 0,
+     "humidity_avg": 59,
+     "pressure": {
+      "morning_inhg": 30.06,
+      "midday_inhg": 30.04,
+      "evening_inhg": 30.01,
+      "change_6a_6p_inhg": -0.04,
+      "trend": "Falling",
+      "change_24h_inhg": -0.04
+     },
+     "snapshots": [
+      {
+       "label": "Morning",
+       "temp_f": 38,
+       "feels_f": 32,
+       "wind_kt": 7,
+       "gust_kt": 11,
+       "wind_dir": "E",
+       "wind_text": "E 7 kt, gusts 11 kt",
+       "pop": 0,
+       "cloud": 0,
+       "pressure_inhg": 30.04,
+       "sky": "Clear"
+      },
+      {
+       "label": "Midday",
+       "temp_f": 59,
+       "feels_f": 53,
+       "wind_kt": 6,
+       "gust_kt": 9,
+       "wind_dir": "SW",
+       "wind_text": "SW 6 kt, gusts 9 kt",
+       "pop": 0,
+       "cloud": 0,
+       "pressure_inhg": 30.04,
+       "sky": "Clear"
+      },
+      {
+       "label": "Evening",
+       "temp_f": 54,
+       "feels_f": 49,
+       "wind_kt": 4,
+       "gust_kt": 10,
+       "wind_dir": "SSW",
+       "wind_text": "SSW 4 kt, gusts 10 kt",
+       "pop": 0,
+       "cloud": 0,
+       "pressure_inhg": 30.01,
+       "sky": "Clear"
+      }
+     ],
+     "sunrise": "2026-12-21T06:56-06:00",
+     "sunset": "2026-12-21T16:37-06:00"
+    },
+    "solunar": {
+     "phase_name": "Waxing Gibbous",
+     "illum_pct": 92,
+     "phase_note": "Full moon Wed 12/23 7:28 PM",
+     "moonrise": "2026-12-21T14:09-06:00",
+     "moonset": "2026-12-21T04:16-06:00",
+     "moonrise_label": "2:09 PM",
+     "moonset_label": "4:16 AM",
+     "sunrise_label": "6:56 AM",
+     "sunset_label": "4:37 PM",
+     "first_light_label": "6:27 AM",
+     "last_light_label": "5:06 PM",
+     "majors": [
+      {
+       "type": "Major",
+       "cause": "Moon underfoot",
+       "center": "2026-12-21T09:15-06:00",
+       "start": "2026-12-21T14:15:00.000Z",
+       "end": "2026-12-21T16:15:00.000Z",
+       "label": "8:15 AM - 10:15 AM",
+       "center_label": "9:15 AM"
+      },
+      {
+       "type": "Major",
+       "cause": "Moon overhead",
+       "center": "2026-12-21T21:46-06:00",
+       "start": "2026-12-22T02:46:00.000Z",
+       "end": "2026-12-22T04:46:00.000Z",
+       "label": "8:46 PM - 10:46 PM",
+       "center_label": "9:46 PM"
+      }
+     ],
+     "minors": [
+      {
+       "type": "Minor",
+       "cause": "Moonset",
+       "center": "2026-12-21T04:16-06:00",
+       "start": "2026-12-21T09:46:00.000Z",
+       "end": "2026-12-21T10:46:00.000Z",
+       "label": "3:46 AM - 4:46 AM",
+       "center_label": "4:16 AM"
+      },
+      {
+       "type": "Minor",
+       "cause": "Moonrise",
+       "center": "2026-12-21T14:09-06:00",
+       "start": "2026-12-21T19:39:00.000Z",
+       "end": "2026-12-21T20:39:00.000Z",
+       "label": "1:39 PM - 2:39 PM",
+       "center_label": "2:09 PM"
+      }
+     ],
+     "score": 68,
+     "rating": "Good",
+     "best": {
+      "label": "8:15 AM - 10:15 AM",
+      "cause": "Moon underfoot",
+      "overlaps_low_light": false
+     }
+    },
+    "astro": {
+     "date": "2026-12-21",
+     "sunrise": "2026-12-21T06:56-06:00",
+     "sunset": "2026-12-21T16:37-06:00",
+     "first_light": "2026-12-21T06:27-06:00",
+     "last_light": "2026-12-21T17:06-06:00",
+     "moonrise": "2026-12-21T14:09-06:00",
+     "moonset": "2026-12-21T04:16-06:00",
+     "moon_overhead": "2026-12-21T21:46-06:00",
+     "moon_underfoot": "2026-12-21T09:15-06:00",
+     "illum_pct": 92,
+     "phase_angle": 147.36,
+     "next_full_moon": "2026-12-23T19:28-06:00",
+     "next_new_moon": "2027-01-07T14:25-06:00",
+     "prev_full_moon": null,
+     "prev_new_moon": null
+    },
+    "schedule": {
+     "date": "2026-12-21",
+     "hours": [
+      {
+       "end_hour": 1,
+       "range": "12-1 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 1
+      },
+      {
+       "end_hour": 2,
+       "range": "1-2 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 1
+      },
+      {
+       "end_hour": 3,
+       "range": "2-3 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 1
+      },
+      {
+       "end_hour": 4,
+       "range": "3-4 AM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "end_hour": 5,
+       "range": "4-5 AM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "end_hour": 6,
+       "range": "5-6 AM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "end_hour": 7,
+       "range": "6-7 AM",
+       "flow_cfs": 21073,
+       "spill_cfs": 0,
+       "mw": 36,
+       "units": 3
+      },
+      {
+       "end_hour": 8,
+       "range": "7-8 AM",
+       "flow_cfs": 21073,
+       "spill_cfs": 0,
+       "mw": 36,
+       "units": 3
+      },
+      {
+       "end_hour": 9,
+       "range": "8-9 AM",
+       "flow_cfs": 21073,
+       "spill_cfs": 0,
+       "mw": 36,
+       "units": 3
+      },
+      {
+       "end_hour": 10,
+       "range": "9-10 AM",
+       "flow_cfs": 21073,
+       "spill_cfs": 0,
+       "mw": 36,
+       "units": 3
+      },
+      {
+       "end_hour": 11,
+       "range": "10-11 AM",
+       "flow_cfs": 21073,
+       "spill_cfs": 0,
+       "mw": 36,
+       "units": 3
+      },
+      {
+       "end_hour": 12,
+       "range": "11 AM-12 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "end_hour": 13,
+       "range": "12-1 PM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 1
+      },
+      {
+       "end_hour": 14,
+       "range": "1-2 PM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 1
+      },
+      {
+       "end_hour": 15,
+       "range": "2-3 PM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 1
+      },
+      {
+       "end_hour": 16,
+       "range": "3-4 PM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 1
+      },
+      {
+       "end_hour": 17,
+       "range": "4-5 PM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 1
+      },
+      {
+       "end_hour": 18,
+       "range": "5-6 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "end_hour": 19,
+       "range": "6-7 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "end_hour": 20,
+       "range": "7-8 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "end_hour": 21,
+       "range": "8-9 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "end_hour": 22,
+       "range": "9-10 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "end_hour": 23,
+       "range": "10-11 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 2
+      },
+      {
+       "end_hour": 24,
+       "range": "11 PM-12 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 1
+      }
+     ],
+     "blocks": [
+      {
+       "start_hour": 0,
+       "end_hour": 3,
+       "range": "12-3 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 1
+      },
+      {
+       "start_hour": 3,
+       "end_hour": 6,
+       "range": "3-6 AM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "start_hour": 6,
+       "end_hour": 11,
+       "range": "6-11 AM",
+       "flow_cfs": 21073,
+       "spill_cfs": 0,
+       "mw": 36,
+       "units": 3
+      },
+      {
+       "start_hour": 11,
+       "end_hour": 12,
+       "range": "11 AM-12 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "start_hour": 12,
+       "end_hour": 17,
+       "range": "12-5 PM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 1
+      },
+      {
+       "start_hour": 17,
+       "end_hour": 23,
+       "range": "5-11 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 2
+      },
+      {
+       "start_hour": 23,
+       "end_hour": 24,
+       "range": "11 PM-12 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 1
+      }
+     ],
+     "changes": [
+      {
+       "at": "3 AM",
+       "from_cfs": 7024,
+       "to_cfs": 14049,
+       "up": true
+      },
+      {
+       "at": "6 AM",
+       "from_cfs": 14049,
+       "to_cfs": 21073,
+       "up": true
+      },
+      {
+       "at": "11 AM",
+       "from_cfs": 21073,
+       "to_cfs": 14049,
+       "up": false
+      },
+      {
+       "at": "12 PM",
+       "from_cfs": 14049,
+       "to_cfs": 7024,
+       "up": false
+      },
+      {
+       "at": "5 PM",
+       "from_cfs": 7024,
+       "to_cfs": 14049,
+       "up": true
+      },
+      {
+       "at": "11 PM",
+       "from_cfs": 14049,
+       "to_cfs": 7024,
+       "up": false
+      }
+     ],
+     "min_cfs": 7024,
+     "max_cfs": 21073,
+     "daylight_min_cfs": 7024,
+     "daylight_max_cfs": 21073,
+     "spill_max_cfs": 0,
+     "mw_total": 528
+    },
+    "comfort": {
+     "score": 75,
+     "label": "Good",
+     "reasons": [
+      "feels like 30°F early"
+     ]
+    },
+    "fish": {
+     "score": 96,
+     "label": "Prime",
+     "reasons": [
+      "generation current moving (14,000 cfs)",
+      "scheduled generation changes in daylight",
+      "pool near normal",
+      "barometer falling slowly",
+      "water 50°F suits winter stripers and whites"
+     ]
+    },
+    "bottom_line": "Pool 385.19 ft, tailwater 356.81 ft, discharge 14,000 cfs (moderate flow). Scheduled release 7,024 to 21,073 cfs. Wind E 7 kt, gusts 14 kt in daylight. Best solunar window 8:15 AM - 10:15 AM (moon underfoot). Both ramps usable."
+   },
+   {
+    "date": "2026-12-22",
+    "label": {
+     "weekday": "Tuesday",
+     "short": "Tue Dec 22",
+     "date": "Dec 22"
+    },
+    "weather": {
+     "high_f": 65,
+     "low_f": 39,
+     "feels_high_f": 58,
+     "feels_low_f": 33,
+     "sky": "Clear, light rain later",
+     "sky_worst": "Light rain",
+     "worst_code": 61,
+     "wind_max_kt": 12,
+     "gust_max_kt": 28,
+     "wind_dir": "SSE",
+     "wind_text": "SSE 12 kt, gusts 28 kt",
+     "daylight_wind_kt": 11,
+     "daylight_gust_kt": 21,
+     "daylight_wind_dir": "SSE",
+     "daylight_wind_text": "SSE 11 kt, gusts 21 kt",
+     "precip_in": 0.1,
+     "pop_max": 75,
+     "cloud_avg": 13,
+     "humidity_avg": 63,
+     "pressure": {
+      "morning_inhg": 29.99,
+      "midday_inhg": 29.95,
+      "evening_inhg": 29.85,
+      "change_6a_6p_inhg": -0.14,
+      "trend": "Falling",
+      "change_24h_inhg": -0.23
+     },
+     "snapshots": [
+      {
+       "label": "Morning",
+       "temp_f": 41,
+       "feels_f": 35,
+       "wind_kt": 5,
+       "gust_kt": 9,
+       "wind_dir": "ESE",
+       "wind_text": "ESE 5 kt, gusts 9 kt",
+       "pop": 0,
+       "cloud": 0,
+       "pressure_inhg": 30,
+       "sky": "Clear"
+      },
+      {
+       "label": "Midday",
+       "temp_f": 62,
+       "feels_f": 57,
+       "wind_kt": 11,
+       "gust_kt": 19,
+       "wind_dir": "SSE",
+       "wind_text": "SSE 11 kt, gusts 19 kt",
+       "pop": 0,
+       "cloud": 4,
+       "pressure_inhg": 29.95,
+       "sky": "Clear"
+      },
+      {
+       "label": "Evening",
+       "temp_f": 58,
+       "feels_f": 52,
+       "wind_kt": 7,
+       "gust_kt": 19,
+       "wind_dir": "SSE",
+       "wind_text": "SSE 7 kt, gusts 19 kt",
+       "pop": 10,
+       "cloud": 52,
+       "pressure_inhg": 29.85,
+       "sky": "Clear"
+      }
+     ],
+     "sunrise": "2026-12-22T06:57-06:00",
+     "sunset": "2026-12-22T16:38-06:00"
+    },
+    "solunar": {
+     "phase_name": "Waxing Gibbous",
+     "illum_pct": 97,
+     "phase_note": "Full moon Wed 12/23 7:28 PM",
+     "moonrise": "2026-12-22T15:04-06:00",
+     "moonset": "2026-12-22T05:31-06:00",
+     "moonrise_label": "3:04 PM",
+     "moonset_label": "5:31 AM",
+     "sunrise_label": "6:57 AM",
+     "sunset_label": "4:38 PM",
+     "first_light_label": "6:28 AM",
+     "last_light_label": "5:06 PM",
+     "majors": [
+      {
+       "type": "Major",
+       "cause": "Moon underfoot",
+       "center": "2026-12-22T10:19-06:00",
+       "start": "2026-12-22T15:19:00.000Z",
+       "end": "2026-12-22T17:19:00.000Z",
+       "label": "9:19 AM - 11:19 AM",
+       "center_label": "10:19 AM"
+      },
+      {
+       "type": "Major",
+       "cause": "Moon overhead",
+       "center": "2026-12-22T22:52-06:00",
+       "start": "2026-12-23T03:52:00.000Z",
+       "end": "2026-12-23T05:52:00.000Z",
+       "label": "9:52 PM - 11:52 PM",
+       "center_label": "10:52 PM"
+      }
+     ],
+     "minors": [
+      {
+       "type": "Minor",
+       "cause": "Moonset",
+       "center": "2026-12-22T05:31-06:00",
+       "start": "2026-12-22T11:01:00.000Z",
+       "end": "2026-12-22T12:01:00.000Z",
+       "label": "5:01 AM - 6:01 AM",
+       "center_label": "5:31 AM"
+      },
+      {
+       "type": "Minor",
+       "cause": "Moonrise",
+       "center": "2026-12-22T15:04-06:00",
+       "start": "2026-12-22T20:34:00.000Z",
+       "end": "2026-12-22T21:34:00.000Z",
+       "label": "2:34 PM - 3:34 PM",
+       "center_label": "3:04 PM"
+      }
+     ],
+     "score": 73,
+     "rating": "Good",
+     "best": {
+      "label": "9:19 AM - 11:19 AM",
+      "cause": "Moon underfoot",
+      "overlaps_low_light": false
+     }
+    },
+    "astro": {
+     "date": "2026-12-22",
+     "sunrise": "2026-12-22T06:57-06:00",
+     "sunset": "2026-12-22T16:38-06:00",
+     "first_light": "2026-12-22T06:28-06:00",
+     "last_light": "2026-12-22T17:06-06:00",
+     "moonrise": "2026-12-22T15:04-06:00",
+     "moonset": "2026-12-22T05:31-06:00",
+     "moon_overhead": "2026-12-22T22:52-06:00",
+     "moon_underfoot": "2026-12-22T10:19-06:00",
+     "illum_pct": 97.2,
+     "phase_angle": 161.33,
+     "next_full_moon": "2026-12-23T19:28-06:00",
+     "next_new_moon": "2027-01-07T14:25-06:00",
+     "prev_full_moon": null,
+     "prev_new_moon": null
+    },
+    "schedule": {
+     "date": "2026-12-22",
+     "hours": [
+      {
+       "end_hour": 1,
+       "range": "12-1 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 1
+      },
+      {
+       "end_hour": 2,
+       "range": "1-2 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 1
+      },
+      {
+       "end_hour": 3,
+       "range": "2-3 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 1
+      },
+      {
+       "end_hour": 4,
+       "range": "3-4 AM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 2
+      },
+      {
+       "end_hour": 5,
+       "range": "4-5 AM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "end_hour": 6,
+       "range": "5-6 AM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "end_hour": 7,
+       "range": "6-7 AM",
+       "flow_cfs": 21073,
+       "spill_cfs": 0,
+       "mw": 36,
+       "units": 3
+      },
+      {
+       "end_hour": 8,
+       "range": "7-8 AM",
+       "flow_cfs": 21073,
+       "spill_cfs": 0,
+       "mw": 36,
+       "units": 3
+      },
+      {
+       "end_hour": 9,
+       "range": "8-9 AM",
+       "flow_cfs": 21073,
+       "spill_cfs": 0,
+       "mw": 36,
+       "units": 3
+      },
+      {
+       "end_hour": 10,
+       "range": "9-10 AM",
+       "flow_cfs": 21073,
+       "spill_cfs": 0,
+       "mw": 36,
+       "units": 3
+      },
+      {
+       "end_hour": 11,
+       "range": "10-11 AM",
+       "flow_cfs": 21073,
+       "spill_cfs": 0,
+       "mw": 36,
+       "units": 3
+      },
+      {
+       "end_hour": 12,
+       "range": "11 AM-12 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "end_hour": 13,
+       "range": "12-1 PM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 1
+      },
+      {
+       "end_hour": 14,
+       "range": "1-2 PM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 1
+      },
+      {
+       "end_hour": 15,
+       "range": "2-3 PM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 1
+      },
+      {
+       "end_hour": 16,
+       "range": "3-4 PM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 1
+      },
+      {
+       "end_hour": 17,
+       "range": "4-5 PM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 1
+      },
+      {
+       "end_hour": 18,
+       "range": "5-6 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "end_hour": 19,
+       "range": "6-7 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "end_hour": 20,
+       "range": "7-8 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "end_hour": 21,
+       "range": "8-9 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "end_hour": 22,
+       "range": "9-10 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "end_hour": 23,
+       "range": "10-11 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "end_hour": 24,
+       "range": "11 PM-12 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 1
+      }
+     ],
+     "blocks": [
+      {
+       "start_hour": 0,
+       "end_hour": 3,
+       "range": "12-3 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 1
+      },
+      {
+       "start_hour": 3,
+       "end_hour": 6,
+       "range": "3-6 AM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 2
+      },
+      {
+       "start_hour": 6,
+       "end_hour": 11,
+       "range": "6-11 AM",
+       "flow_cfs": 21073,
+       "spill_cfs": 0,
+       "mw": 36,
+       "units": 3
+      },
+      {
+       "start_hour": 11,
+       "end_hour": 12,
+       "range": "11 AM-12 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "start_hour": 12,
+       "end_hour": 17,
+       "range": "12-5 PM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 12,
+       "units": 1
+      },
+      {
+       "start_hour": 17,
+       "end_hour": 23,
+       "range": "5-11 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 2
+      },
+      {
+       "start_hour": 23,
+       "end_hour": 24,
+       "range": "11 PM-12 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": 24,
+       "units": 1
+      }
+     ],
+     "changes": [
+      {
+       "at": "3 AM",
+       "from_cfs": 7024,
+       "to_cfs": 14049,
+       "up": true
+      },
+      {
+       "at": "6 AM",
+       "from_cfs": 14049,
+       "to_cfs": 21073,
+       "up": true
+      },
+      {
+       "at": "11 AM",
+       "from_cfs": 21073,
+       "to_cfs": 14049,
+       "up": false
+      },
+      {
+       "at": "12 PM",
+       "from_cfs": 14049,
+       "to_cfs": 7024,
+       "up": false
+      },
+      {
+       "at": "5 PM",
+       "from_cfs": 7024,
+       "to_cfs": 14049,
+       "up": true
+      },
+      {
+       "at": "11 PM",
+       "from_cfs": 14049,
+       "to_cfs": 7024,
+       "up": false
+      }
+     ],
+     "min_cfs": 7024,
+     "max_cfs": 21073,
+     "daylight_min_cfs": 7024,
+     "daylight_max_cfs": 21073,
+     "spill_max_cfs": 0,
+     "mw_total": 528
+    },
+    "comfort": {
+     "score": 53,
+     "label": "Bundle Up",
+     "reasons": [
+      "cold start, feels like 33°F",
+      "breeze 11 kt",
+      "75% rain chance"
+     ]
+    },
+    "fish": {
+     "score": 97,
+     "label": "Prime",
+     "reasons": [
+      "generation current moving (14,000 cfs)",
+      "scheduled generation changes in daylight",
+      "pool near normal",
+      "barometer falling slowly",
+      "water 50°F suits winter stripers and whites"
+     ]
+    },
+    "bottom_line": "Pool 385.19 ft, tailwater 356.81 ft, discharge 14,000 cfs (moderate flow). Scheduled release 7,024 to 21,073 cfs. Wind SSE 11 kt, gusts 21 kt in daylight. Best solunar window 9:19 AM - 11:19 AM (moon underfoot). Both ramps usable."
+   },
+   {
+    "date": "2026-12-23",
+    "label": {
+     "weekday": "Wednesday",
+     "short": "Wed Dec 23",
+     "date": "Dec 23"
+    },
+    "weather": {
+     "high_f": 65,
+     "low_f": 46,
+     "feels_high_f": 62,
+     "feels_low_f": 36,
+     "sky": "Light drizzle, light showers later",
+     "sky_worst": "Light showers",
+     "worst_code": 80,
+     "wind_max_kt": 15,
+     "gust_max_kt": 32,
+     "wind_dir": "SW",
+     "wind_text": "SW 15 kt, gusts 32 kt",
+     "daylight_wind_kt": 14,
+     "daylight_gust_kt": 31,
+     "daylight_wind_dir": "S",
+     "daylight_wind_text": "S 14 kt, gusts 31 kt",
+     "precip_in": 0.8,
+     "pop_max": 91,
+     "cloud_avg": 97,
+     "humidity_avg": 86,
+     "pressure": {
+      "morning_inhg": 29.67,
+      "midday_inhg": 29.57,
+      "evening_inhg": 29.49,
+      "change_6a_6p_inhg": -0.18,
+      "trend": "Falling",
+      "change_24h_inhg": null
+     },
+     "snapshots": [
+      {
+       "label": "Morning",
+       "temp_f": 59,
+       "feels_f": 55,
+       "wind_kt": 12,
+       "gust_kt": 30,
+       "wind_dir": "SSE",
+       "wind_text": "SSE 12 kt, gusts 30 kt",
+       "pop": 90,
+       "cloud": 100,
+       "pressure_inhg": 29.65,
+       "sky": "Light drizzle"
+      },
+      {
+       "label": "Midday",
+       "temp_f": 63,
+       "feels_f": 60,
+       "wind_kt": 14,
+       "gust_kt": 29,
+       "wind_dir": "S",
+       "wind_text": "S 14 kt, gusts 29 kt",
+       "pop": 91,
+       "cloud": 100,
+       "pressure_inhg": 29.57,
+       "sky": "Light drizzle"
+      },
+      {
+       "label": "Evening",
+       "temp_f": 64,
+       "feels_f": 61,
+       "wind_kt": 13,
+       "gust_kt": 29,
+       "wind_dir": "S",
+       "wind_text": "S 13 kt, gusts 29 kt",
+       "pop": 91,
+       "cloud": 88,
+       "pressure_inhg": 29.47,
+       "sky": "Light drizzle"
+      }
+     ],
+     "sunrise": "2026-12-23T06:57-06:00",
+     "sunset": "2026-12-23T16:38-06:00"
+    },
+    "solunar": {
+     "phase_name": "Full Moon",
+     "illum_pct": 100,
+     "phase_note": "Full moon Wed 12/23 7:28 PM",
+     "moonrise": "2026-12-23T16:10-06:00",
+     "moonset": "2026-12-23T06:43-06:00",
+     "moonrise_label": "4:10 PM",
+     "moonset_label": "6:43 AM",
+     "sunrise_label": "6:57 AM",
+     "sunset_label": "4:38 PM",
+     "first_light_label": "6:28 AM",
+     "last_light_label": "5:07 PM",
+     "majors": [
+      {
+       "type": "Major",
+       "cause": "Moon underfoot",
+       "center": "2026-12-23T11:26-06:00",
+       "start": "2026-12-23T16:26:00.000Z",
+       "end": "2026-12-23T18:26:00.000Z",
+       "label": "10:26 AM - 12:26 PM",
+       "center_label": "11:26 AM"
+      }
+     ],
+     "minors": [
+      {
+       "type": "Minor",
+       "cause": "Moonset",
+       "center": "2026-12-23T06:43-06:00",
+       "start": "2026-12-23T12:13:00.000Z",
+       "end": "2026-12-23T13:13:00.000Z",
+       "label": "6:13 AM - 7:13 AM",
+       "center_label": "6:43 AM"
+      },
+      {
+       "type": "Minor",
+       "cause": "Moonrise",
+       "center": "2026-12-23T16:10-06:00",
+       "start": "2026-12-23T21:40:00.000Z",
+       "end": "2026-12-23T22:40:00.000Z",
+       "label": "3:40 PM - 4:40 PM",
+       "center_label": "4:10 PM"
+      }
+     ],
+     "score": 76,
+     "rating": "Good",
+     "best": {
+      "label": "10:26 AM - 12:26 PM",
+      "cause": "Moon underfoot",
+      "overlaps_low_light": false
+     }
+    },
+    "astro": {
+     "date": "2026-12-23",
+     "sunrise": "2026-12-23T06:57-06:00",
+     "sunset": "2026-12-23T16:38-06:00",
+     "first_light": "2026-12-23T06:28-06:00",
+     "last_light": "2026-12-23T17:07-06:00",
+     "moonrise": "2026-12-23T16:10-06:00",
+     "moonset": "2026-12-23T06:43-06:00",
+     "moon_overhead": null,
+     "moon_underfoot": "2026-12-23T11:26-06:00",
+     "illum_pct": 99.7,
+     "phase_angle": 175.54,
+     "next_full_moon": "2026-12-23T19:28-06:00",
+     "next_new_moon": "2027-01-07T14:25-06:00",
+     "prev_full_moon": null,
+     "prev_new_moon": null
+    },
+    "schedule": {
+     "date": "2026-12-23",
+     "hours": [
+      {
+       "end_hour": 1,
+       "range": "12-1 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 1
+      },
+      {
+       "end_hour": 2,
+       "range": "1-2 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 1
+      },
+      {
+       "end_hour": 3,
+       "range": "2-3 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 1
+      },
+      {
+       "end_hour": 4,
+       "range": "3-4 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 1
+      },
+      {
+       "end_hour": 5,
+       "range": "4-5 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 1
+      },
+      {
+       "end_hour": 6,
+       "range": "5-6 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 1
+      },
+      {
+       "end_hour": 7,
+       "range": "6-7 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 1
+      },
+      {
+       "end_hour": 8,
+       "range": "7-8 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 1
+      },
+      {
+       "end_hour": 9,
+       "range": "8-9 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 1
+      },
+      {
+       "end_hour": 10,
+       "range": "9-10 AM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 2
+      },
+      {
+       "end_hour": 11,
+       "range": "10-11 AM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 2
+      },
+      {
+       "end_hour": 12,
+       "range": "11 AM-12 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 2
+      },
+      {
+       "end_hour": 13,
+       "range": "12-1 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 2
+      },
+      {
+       "end_hour": 14,
+       "range": "1-2 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 2
+      },
+      {
+       "end_hour": 15,
+       "range": "2-3 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 2
+      },
+      {
+       "end_hour": 16,
+       "range": "3-4 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 2
+      },
+      {
+       "end_hour": 17,
+       "range": "4-5 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 2
+      },
+      {
+       "end_hour": 18,
+       "range": "5-6 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 2
+      },
+      {
+       "end_hour": 19,
+       "range": "6-7 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 2
+      },
+      {
+       "end_hour": 20,
+       "range": "7-8 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 2
+      },
+      {
+       "end_hour": 21,
+       "range": "8-9 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 2
+      },
+      {
+       "end_hour": 22,
+       "range": "9-10 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 2
+      },
+      {
+       "end_hour": 23,
+       "range": "10-11 PM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 2
+      },
+      {
+       "end_hour": 24,
+       "range": "11 PM-12 AM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 2
+      }
+     ],
+     "blocks": [
+      {
+       "start_hour": 0,
+       "end_hour": 9,
+       "range": "12-9 AM",
+       "flow_cfs": 7024,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 1
+      },
+      {
+       "start_hour": 9,
+       "end_hour": 24,
+       "range": "9 AM-12 AM",
+       "flow_cfs": 14049,
+       "spill_cfs": 0,
+       "mw": null,
+       "units": 2
+      }
+     ],
+     "changes": [
+      {
+       "at": "9 AM",
+       "from_cfs": 7024,
+       "to_cfs": 14049,
+       "up": true
+      }
+     ],
+     "min_cfs": 7024,
+     "max_cfs": 14049,
+     "daylight_min_cfs": 7024,
+     "daylight_max_cfs": 14049,
+     "spill_max_cfs": 0,
+     "mw_total": 0
+    },
+    "comfort": {
+     "score": 38,
+     "label": "Rough",
+     "reasons": [
+      "cold start, feels like 36°F",
+      "breeze 14 kt",
+      "gusts 31 kt",
+      "91% rain chance"
+     ]
+    },
+    "fish": {
+     "score": 76,
+     "label": "Good",
+     "reasons": [
+      "generation current moving (14,000 cfs)",
+      "scheduled generation changes in daylight",
+      "pool near normal",
+      "barometer falling fast",
+      "water 50°F suits winter stripers and whites",
+      "gusts 31 kt",
+      "heavy rain"
+     ]
+    },
+    "bottom_line": "Pool 385.19 ft, tailwater 356.81 ft, discharge 14,000 cfs (moderate flow). Scheduled release 7,024 to 14,049 cfs. Wind S 14 kt, gusts 31 kt in daylight. Best solunar window 10:26 AM - 12:26 PM (moon underfoot). Both ramps usable."
+   }
+  ],
+  "nws": [
+   {
+    "name": "Today",
+    "start": "2026-12-21T08:00:00-06:00",
+    "temp_f": 63,
+    "wind": "SSW 5 mph",
+    "short": "Sunny",
+    "pop": 0
+   },
+   {
+    "name": "Tonight",
+    "start": "2026-12-21T18:00:00-06:00",
+    "temp_f": 42,
+    "wind": "SSE 5 mph",
+    "short": "Clear",
+    "pop": 0
+   },
+   {
+    "name": "Tuesday",
+    "start": "2026-12-22T06:00:00-06:00",
+    "temp_f": 64,
+    "wind": "SSE 5 to 10 mph",
+    "short": "Sunny",
+    "pop": 6
+   },
+   {
+    "name": "Tuesday Night",
+    "start": "2026-12-22T18:00:00-06:00",
+    "temp_f": 53,
+    "wind": "SSE 10 to 15 mph",
+    "short": "Rain Showers",
+    "pop": 100
+   },
+   {
+    "name": "Wednesday",
+    "start": "2026-12-23T06:00:00-06:00",
+    "temp_f": 69,
+    "wind": "S 15 mph",
+    "short": "Rain Showers",
+    "pop": 98
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2026-12-23T18:00:00-06:00",
+    "temp_f": 28,
+    "wind": "SW 10 to 15 mph",
+    "short": "Chance Rain Showers then Mostly Cloudy",
+    "pop": 32
+   }
+  ],
+  "notes": [],
+  "tz": "America/Chicago",
+  "benchmarks": {
+   "full_pool_ft": 385,
+   "winter_pool_ft": 384
+  },
+  "inputs": {
+   "raw": {
+    "location": {
+     "name": "Cheatham Dam, TN",
+     "water": "Cumberland River",
+     "place": "Cheatham Lock and Dam, Cumberland River mile 148.7, Ashland City, TN",
+     "lat": 36.3203039,
+     "lon": -87.2220163,
+     "coords_source": "Google Maps place 'Cheatham Lock and Dam'",
+     "tz": "America/Chicago"
+    },
+    "ramps": {
+     "up": {
+      "name": "Lock A Boat Ramp",
+      "side": "Upriver - Lock A (Pool)",
+      "where": "Lock A Recreation Area (Lock A Campground / Fambroughs Landing), north bank of Cheatham Lake, upriver of Cheatham Dam",
+      "lat": 36.31514,
+      "lon": -87.18655,
+      "coords_source": "cheatham.uslakes.info boat ramp listing: Fambroughs Landing/Cheatham Dam Campground, alternate name Lock A Campground, GPS 36.31514, -87.18655, one concrete one-lane ramp",
+      "maps": "https://www.google.com/maps/search/?api=1&query=36.31514%2C-87.18655"
+     },
+     "down": {
+      "name": "Cheatham Dam Boat Ramp",
+      "side": "Downriver - North Side (Tailwater)",
+      "where": "Cheatham Damsite Tailwater Access, north (right) bank below Cheatham Dam",
+      "lat": 36.32597,
+      "lon": -87.22761,
+      "coords_source": "onWater listing 'Cheatham Dam boat ramp' 36.32597, -87.22761 (OpenStreetMap slipway 36.32606, -87.22792)",
+      "maps": "https://www.google.com/maps/search/?api=1&query=36.32597%2C-87.22761"
+     },
+     "alt_up": {
+      "name": "Cheatham Dam Ramp (Right Bank Recreation Area)",
+      "where": "North bank, just upriver of the dam, 2 lanes",
+      "lat": 36.31695,
+      "lon": -87.20575,
+      "maps": "https://www.google.com/maps/search/?api=1&query=36.31695%2C-87.20575"
+     }
+    },
+    "open_meteo": {
+     "latitude": 36.308155,
+     "longitude": -87.21455,
+     "generationtime_ms": 0.4901885986328125,
+     "utc_offset_seconds": -21600,
+     "timezone": "America/Chicago",
+     "timezone_abbreviation": "GMT-6",
+     "elevation": 111,
+     "hourly_units": {
+      "time": "iso8601",
+      "temperature_2m": "°F",
+      "apparent_temperature": "°F",
+      "precipitation_probability": "%",
+      "precipitation": "inch",
+      "wind_speed_10m": "kn",
+      "wind_gusts_10m": "kn",
+      "wind_direction_10m": "°",
+      "pressure_msl": "hPa",
+      "cloud_cover": "%",
+      "relative_humidity_2m": "%",
+      "weather_code": "wmo code"
+     },
+     "hourly": {
+      "time": [
+       "2026-12-17T00:00",
+       "2026-12-17T01:00",
+       "2026-12-17T02:00",
+       "2026-12-17T03:00",
+       "2026-12-17T04:00",
+       "2026-12-17T05:00",
+       "2026-12-17T06:00",
+       "2026-12-17T07:00",
+       "2026-12-17T08:00",
+       "2026-12-17T09:00",
+       "2026-12-17T10:00",
+       "2026-12-17T11:00",
+       "2026-12-17T12:00",
+       "2026-12-17T13:00",
+       "2026-12-17T14:00",
+       "2026-12-17T15:00",
+       "2026-12-17T16:00",
+       "2026-12-17T17:00",
+       "2026-12-17T18:00",
+       "2026-12-17T19:00",
+       "2026-12-17T20:00",
+       "2026-12-17T21:00",
+       "2026-12-17T22:00",
+       "2026-12-17T23:00",
+       "2026-12-18T00:00",
+       "2026-12-18T01:00",
+       "2026-12-18T02:00",
+       "2026-12-18T03:00",
+       "2026-12-18T04:00",
+       "2026-12-18T05:00",
+       "2026-12-18T06:00",
+       "2026-12-18T07:00",
+       "2026-12-18T08:00",
+       "2026-12-18T09:00",
+       "2026-12-18T10:00",
+       "2026-12-18T11:00",
+       "2026-12-18T12:00",
+       "2026-12-18T13:00",
+       "2026-12-18T14:00",
+       "2026-12-18T15:00",
+       "2026-12-18T16:00",
+       "2026-12-18T17:00",
+       "2026-12-18T18:00",
+       "2026-12-18T19:00",
+       "2026-12-18T20:00",
+       "2026-12-18T21:00",
+       "2026-12-18T22:00",
+       "2026-12-18T23:00",
+       "2026-12-19T00:00",
+       "2026-12-19T01:00",
+       "2026-12-19T02:00",
+       "2026-12-19T03:00",
+       "2026-12-19T04:00",
+       "2026-12-19T05:00",
+       "2026-12-19T06:00",
+       "2026-12-19T07:00",
+       "2026-12-19T08:00",
+       "2026-12-19T09:00",
+       "2026-12-19T10:00",
+       "2026-12-19T11:00",
+       "2026-12-19T12:00",
+       "2026-12-19T13:00",
+       "2026-12-19T14:00",
+       "2026-12-19T15:00",
+       "2026-12-19T16:00",
+       "2026-12-19T17:00",
+       "2026-12-19T18:00",
+       "2026-12-19T19:00",
+       "2026-12-19T20:00",
+       "2026-12-19T21:00",
+       "2026-12-19T22:00",
+       "2026-12-19T23:00",
+       "2026-12-20T00:00",
+       "2026-12-20T01:00",
+       "2026-12-20T02:00",
+       "2026-12-20T03:00",
+       "2026-12-20T04:00",
+       "2026-12-20T05:00",
+       "2026-12-20T06:00",
+       "2026-12-20T07:00",
+       "2026-12-20T08:00",
+       "2026-12-20T09:00",
+       "2026-12-20T10:00",
+       "2026-12-20T11:00",
+       "2026-12-20T12:00",
+       "2026-12-20T13:00",
+       "2026-12-20T14:00",
+       "2026-12-20T15:00",
+       "2026-12-20T16:00",
+       "2026-12-20T17:00",
+       "2026-12-20T18:00",
+       "2026-12-20T19:00",
+       "2026-12-20T20:00",
+       "2026-12-20T21:00",
+       "2026-12-20T22:00",
+       "2026-12-20T23:00",
+       "2026-12-21T00:00",
+       "2026-12-21T01:00",
+       "2026-12-21T02:00",
+       "2026-12-21T03:00",
+       "2026-12-21T04:00",
+       "2026-12-21T05:00",
+       "2026-12-21T06:00",
+       "2026-12-21T07:00",
+       "2026-12-21T08:00",
+       "2026-12-21T09:00",
+       "2026-12-21T10:00",
+       "2026-12-21T11:00",
+       "2026-12-21T12:00",
+       "2026-12-21T13:00",
+       "2026-12-21T14:00",
+       "2026-12-21T15:00",
+       "2026-12-21T16:00",
+       "2026-12-21T17:00",
+       "2026-12-21T18:00",
+       "2026-12-21T19:00",
+       "2026-12-21T20:00",
+       "2026-12-21T21:00",
+       "2026-12-21T22:00",
+       "2026-12-21T23:00",
+       "2026-12-22T00:00",
+       "2026-12-22T01:00",
+       "2026-12-22T02:00",
+       "2026-12-22T03:00",
+       "2026-12-22T04:00",
+       "2026-12-22T05:00",
+       "2026-12-22T06:00",
+       "2026-12-22T07:00",
+       "2026-12-22T08:00",
+       "2026-12-22T09:00",
+       "2026-12-22T10:00",
+       "2026-12-22T11:00",
+       "2026-12-22T12:00",
+       "2026-12-22T13:00",
+       "2026-12-22T14:00",
+       "2026-12-22T15:00",
+       "2026-12-22T16:00",
+       "2026-12-22T17:00",
+       "2026-12-22T18:00",
+       "2026-12-22T19:00",
+       "2026-12-22T20:00",
+       "2026-12-22T21:00",
+       "2026-12-22T22:00",
+       "2026-12-22T23:00",
+       "2026-12-23T00:00",
+       "2026-12-23T01:00",
+       "2026-12-23T02:00",
+       "2026-12-23T03:00",
+       "2026-12-23T04:00",
+       "2026-12-23T05:00",
+       "2026-12-23T06:00",
+       "2026-12-23T07:00",
+       "2026-12-23T08:00",
+       "2026-12-23T09:00",
+       "2026-12-23T10:00",
+       "2026-12-23T11:00",
+       "2026-12-23T12:00",
+       "2026-12-23T13:00",
+       "2026-12-23T14:00",
+       "2026-12-23T15:00",
+       "2026-12-23T16:00",
+       "2026-12-23T17:00",
+       "2026-12-23T18:00",
+       "2026-12-23T19:00",
+       "2026-12-23T20:00",
+       "2026-12-23T21:00",
+       "2026-12-23T22:00",
+       "2026-12-23T23:00"
+      ],
+      "temperature_2m": [
+       37.7,
+       37.5,
+       37.5,
+       38.6,
+       40.1,
+       41,
+       41.2,
+       41.4,
+       42.8,
+       45.6,
+       47.4,
+       50.4,
+       49.9,
+       51.4,
+       51.6,
+       49.4,
+       46.9,
+       45.8,
+       44.5,
+       42.4,
+       40.6,
+       38.9,
+       37.4,
+       36.2,
+       36.2,
+       33.7,
+       32,
+       31.6,
+       30.6,
+       29.7,
+       29.5,
+       27.6,
+       30.9,
+       35.9,
+       40.2,
+       43.2,
+       44.7,
+       45.4,
+       45.3,
+       44.5,
+       43.1,
+       41.7,
+       41.6,
+       39,
+       38.8,
+       37.9,
+       37.5,
+       36.4,
+       37.4,
+       34.6,
+       33.2,
+       32,
+       31.6,
+       31.7,
+       31,
+       30.1,
+       31.9,
+       37.7,
+       41.3,
+       44.3,
+       46.4,
+       48.2,
+       49.5,
+       49.7,
+       48,
+       44.7,
+       41.2,
+       39.2,
+       37.3,
+       35.9,
+       34.7,
+       34.1,
+       33.4,
+       33.4,
+       32.6,
+       32.4,
+       32,
+       32,
+       32.3,
+       32.7,
+       35.4,
+       42.1,
+       49.9,
+       53.7,
+       55.6,
+       57.2,
+       58,
+       58.3,
+       56.6,
+       52.4,
+       49.9,
+       47.5,
+       46.3,
+       45.7,
+       45.5,
+       44.4,
+       43,
+       41.6,
+       40.5,
+       39.4,
+       38.8,
+       38.9,
+       37.8,
+       37,
+       40.5,
+       48.4,
+       53,
+       56.3,
+       59,
+       60.8,
+       61.5,
+       61.3,
+       58.7,
+       53.3,
+       49.8,
+       47.7,
+       46.1,
+       45,
+       44.1,
+       42.9,
+       42.1,
+       41.5,
+       41,
+       40.5,
+       40.3,
+       40.1,
+       39.6,
+       39.1,
+       43,
+       51.1,
+       57,
+       59.9,
+       62.2,
+       64.2,
+       64.6,
+       64.3,
+       61.2,
+       57.5,
+       54.5,
+       55.3,
+       56.7,
+       56.7,
+       54.3,
+       55.7,
+       56.6,
+       56.8,
+       57,
+       56.9,
+       57,
+       57.9,
+       58.5,
+       58.1,
+       59.2,
+       60.6,
+       61.5,
+       62.9,
+       62.9,
+       63.6,
+       64.9,
+       63.8,
+       64.3,
+       63.7,
+       62.7,
+       61.1,
+       56,
+       52.2,
+       48.6,
+       45.8
+      ],
+      "apparent_temperature": [
+       31,
+       30.7,
+       30.8,
+       32.8,
+       31.2,
+       34.9,
+       34.8,
+       36.3,
+       37.3,
+       39.5,
+       41.3,
+       44.2,
+       43.8,
+       45,
+       45.4,
+       42.5,
+       39.6,
+       39.3,
+       38.4,
+       35.3,
+       34.1,
+       33.2,
+       32.3,
+       30.7,
+       31.3,
+       28.4,
+       26.1,
+       25.8,
+       25.2,
+       24.5,
+       24.7,
+       21.8,
+       25.5,
+       31.9,
+       35.9,
+       38.7,
+       39.7,
+       39.8,
+       39.6,
+       38.1,
+       37.3,
+       36.4,
+       36.4,
+       32.9,
+       32.9,
+       32.4,
+       32.1,
+       32,
+       31.8,
+       28.6,
+       27,
+       26.3,
+       26.5,
+       26.2,
+       25.5,
+       25.2,
+       26.9,
+       33.9,
+       36.2,
+       38.6,
+       41.1,
+       43.1,
+       43.2,
+       43.1,
+       41.3,
+       38.5,
+       35.3,
+       33.8,
+       31.7,
+       30.4,
+       28.9,
+       28.7,
+       27.8,
+       27.5,
+       26.8,
+       26.6,
+       26,
+       26.2,
+       26.2,
+       26.4,
+       29.9,
+       36.3,
+       42.9,
+       45.6,
+       47.3,
+       49.5,
+       50.6,
+       50.5,
+       49.2,
+       46.3,
+       44.7,
+       41.6,
+       40.4,
+       39.5,
+       39.1,
+       38.9,
+       36.4,
+       35,
+       34.6,
+       33.1,
+       32.6,
+       33.2,
+       30.2,
+       31,
+       35.1,
+       42.5,
+       47.3,
+       50.7,
+       54,
+       55.7,
+       56.4,
+       56.2,
+       54.5,
+       48.4,
+       45.4,
+       42.6,
+       41,
+       39.6,
+       38.4,
+       37.3,
+       36.6,
+       35.6,
+       34.8,
+       34.2,
+       33.9,
+       33.5,
+       33.1,
+       32.8,
+       37.7,
+       45.9,
+       52.3,
+       54.9,
+       57.4,
+       58.3,
+       58.1,
+       58,
+       55.6,
+       51.4,
+       48.6,
+       48.7,
+       49.4,
+       49.4,
+       49.5,
+       50.9,
+       51.4,
+       51.5,
+       53.1,
+       56.2,
+       54.3,
+       53.1,
+       55,
+       54.7,
+       55.4,
+       56.8,
+       57.9,
+       59.3,
+       59.9,
+       60.8,
+       61.4,
+       61.2,
+       61.5,
+       60.7,
+       59.9,
+       53.8,
+       49.1,
+       44.1,
+       39.6,
+       36.2
+      ],
+      "precipitation_probability": [
+       0,
+       1,
+       1,
+       4,
+       27,
+       59,
+       62,
+       21,
+       17,
+       3,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       3,
+       5,
+       7,
+       10,
+       75,
+       75,
+       75,
+       75,
+       75,
+       75,
+       90,
+       90,
+       90,
+       90,
+       90,
+       90,
+       69,
+       69,
+       69,
+       69,
+       69,
+       69,
+       91,
+       91,
+       91,
+       91,
+       91,
+       91,
+       41,
+       41,
+       41,
+       41,
+       41
+      ],
+      "precipitation": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0.016,
+       0.071,
+       0.016,
+       0,
+       0.043,
+       0.016,
+       0.142,
+       0.405,
+       0.016,
+       0.012,
+       0.004,
+       0,
+       0,
+       0.004,
+       0.004,
+       0.012,
+       0.004,
+       0,
+       0.055,
+       0.02,
+       0.012,
+       0.031,
+       0.02,
+       0,
+       0,
+       0,
+       0
+      ],
+      "wind_speed_10m": [
+       4.5,
+       4.9,
+       5,
+       3.7,
+       10.2,
+       6.2,
+       7.6,
+       4.9,
+       6.2,
+       8,
+       8.3,
+       8.3,
+       7.4,
+       7.8,
+       6.8,
+       7.4,
+       8.5,
+       7.8,
+       6.8,
+       7.4,
+       5.5,
+       3.8,
+       2.5,
+       2.5,
+       1.4,
+       1.2,
+       2.4,
+       2.1,
+       1.6,
+       1.3,
+       0.2,
+       1.8,
+       2.2,
+       0.8,
+       1.8,
+       2,
+       2.1,
+       2.9,
+       2.7,
+       4.5,
+       3.3,
+       2.5,
+       2.2,
+       3.3,
+       3.1,
+       2.7,
+       2.5,
+       0.6,
+       2.6,
+       3.1,
+       3.8,
+       2.6,
+       1.6,
+       2.5,
+       2.6,
+       1,
+       2.1,
+       0.4,
+       2.3,
+       3,
+       2.2,
+       1.7,
+       3.2,
+       3.7,
+       3.9,
+       2.9,
+       2.6,
+       1.6,
+       2.2,
+       1.8,
+       2.8,
+       1.8,
+       1.8,
+       2.3,
+       2.3,
+       2.5,
+       3,
+       2.6,
+       3.3,
+       3.5,
+       2.8,
+       4.1,
+       5.9,
+       8.1,
+       8.5,
+       8,
+       7.5,
+       7.9,
+       7.1,
+       4.2,
+       2.4,
+       2.7,
+       2.8,
+       3.4,
+       3.7,
+       1.8,
+       4.1,
+       4.1,
+       2.5,
+       3.6,
+       3.4,
+       2.5,
+       6.8,
+       3.6,
+       3.3,
+       4.7,
+       4.7,
+       5.2,
+       5,
+       5.8,
+       5.9,
+       5.9,
+       4,
+       4.4,
+       3.3,
+       4.7,
+       4.5,
+       4.3,
+       4.5,
+       4.1,
+       3.7,
+       4.3,
+       4.5,
+       4.7,
+       4.5,
+       4.9,
+       4.9,
+       4.7,
+       4,
+       6.5,
+       7.2,
+       8.9,
+       9.4,
+       10.5,
+       10.5,
+       9,
+       6.6,
+       6.5,
+       6.2,
+       8.1,
+       9.4,
+       10.7,
+       9.9,
+       11.7,
+       12.9,
+       13.5,
+       10.9,
+       4.9,
+       9.2,
+       13.4,
+       11.2,
+       10.8,
+       12.3,
+       12.7,
+       13.2,
+       13.8,
+       13.1,
+       13.1,
+       14.4,
+       13.3,
+       13.4,
+       13.2,
+       12.6,
+       15.1,
+       12.6,
+       12.6,
+       13,
+       13.1
+      ],
+      "wind_gusts_10m": [
+       11.7,
+       11.7,
+       12.2,
+       12.8,
+       21.8,
+       21.2,
+       19.8,
+       16.9,
+       16.3,
+       20,
+       20,
+       15.9,
+       16.9,
+       15.7,
+       16.5,
+       16.7,
+       19.2,
+       16.3,
+       17.3,
+       14.4,
+       14,
+       10.3,
+       12.2,
+       6.2,
+       3.5,
+       4.1,
+       2.3,
+       2.7,
+       1.6,
+       1.4,
+       1,
+       1.9,
+       2.7,
+       1.7,
+       2.7,
+       5.8,
+       4.9,
+       5.4,
+       4.1,
+       6,
+       4.7,
+       4.9,
+       4.7,
+       4.5,
+       3.7,
+       4.7,
+       2.7,
+       1.7,
+       3.7,
+       3.1,
+       4.5,
+       5.8,
+       3.7,
+       6.6,
+       6.6,
+       1,
+       2.1,
+       1.4,
+       5.8,
+       5.6,
+       4.9,
+       4.7,
+       5.4,
+       5.4,
+       6,
+       4.7,
+       5.1,
+       6.6,
+       6.6,
+       7.4,
+       6.6,
+       7.2,
+       5.1,
+       5.8,
+       7.8,
+       7.6,
+       6.4,
+       7.6,
+       6.4,
+       7.4,
+       5.8,
+       11.3,
+       17.1,
+       16.5,
+       13.8,
+       12.8,
+       12.6,
+       14.2,
+       13.4,
+       10.9,
+       9.1,
+       9.1,
+       8.7,
+       10.9,
+       12.4,
+       9.7,
+       8.6,
+       9.1,
+       7.6,
+       8.4,
+       9.7,
+       8.4,
+       6.8,
+       6,
+       10.5,
+       14.2,
+       11.1,
+       8.9,
+       8,
+       8.7,
+       9.5,
+       10.3,
+       10.3,
+       8.4,
+       6.2,
+       8.2,
+       11.9,
+       11.7,
+       11.1,
+       10.5,
+       10.3,
+       8.9,
+       8.6,
+       8.7,
+       8.6,
+       9.1,
+       8.4,
+       8.7,
+       8.6,
+       20.6,
+       19,
+       18.9,
+       18.5,
+       17.3,
+       18.9,
+       17.9,
+       18.9,
+       12.6,
+       13.8,
+       15,
+       19.4,
+       27.2,
+       26.8,
+       27.8,
+       31.9,
+       32.3,
+       24.7,
+       15.2,
+       17.6,
+       27.8,
+       26.6,
+       29.7,
+       30.1,
+       29,
+       30.9,
+       29.2,
+       26.8,
+       27.4,
+       27.6,
+       28.2,
+       28.6,
+       27.8,
+       25.3,
+       29.9,
+       26.2,
+       25.9,
+       27,
+       27
+      ],
+      "wind_direction_10m": [
+       152,
+       133,
+       138,
+       122,
+       138,
+       201,
+       164,
+       180,
+       183,
+       212,
+       229,
+       249,
+       263,
+       262,
+       283,
+       275,
+       294,
+       295,
+       304,
+       310,
+       319,
+       307,
+       315,
+       344,
+       260,
+       295,
+       221,
+       186,
+       194,
+       33,
+       186,
+       258,
+       202,
+       141,
+       115,
+       102,
+       55,
+       3,
+       358,
+       6,
+       360,
+       348,
+       314,
+       248,
+       118,
+       96,
+       334,
+       96,
+       312,
+       221,
+       265,
+       294,
+       269,
+       276,
+       318,
+       223,
+       228,
+       213,
+       211,
+       245,
+       224,
+       222,
+       211,
+       189,
+       204,
+       215,
+       222,
+       194,
+       176,
+       174,
+       136,
+       168,
+       84,
+       116,
+       162,
+       135,
+       120,
+       132,
+       117,
+       135,
+       130,
+       178,
+       214,
+       232,
+       231,
+       224,
+       211,
+       202,
+       207,
+       200,
+       196,
+       165,
+       147,
+       170,
+       189,
+       168,
+       206,
+       186,
+       135,
+       146,
+       155,
+       115,
+       95,
+       150,
+       169,
+       221,
+       235,
+       228,
+       225,
+       216,
+       214,
+       204,
+       200,
+       199,
+       183,
+       162,
+       179,
+       160,
+       152,
+       141,
+       135,
+       123,
+       127,
+       126,
+       122,
+       120,
+       113,
+       113,
+       132,
+       176,
+       180,
+       171,
+       168,
+       167,
+       170,
+       168,
+       149,
+       138,
+       135,
+       142,
+       140,
+       153,
+       161,
+       160,
+       156,
+       156,
+       164,
+       191,
+       141,
+       151,
+       164,
+       141,
+       153,
+       165,
+       171,
+       169,
+       169,
+       172,
+       177,
+       165,
+       177,
+       181,
+       207,
+       224,
+       238,
+       243,
+       242,
+       241
+      ],
+      "pressure_msl": [
+       1020.7,
+       1020,
+       1019.8,
+       1019.1,
+       1018,
+       1017.5,
+       1016.9,
+       1017.2,
+       1017.2,
+       1017.7,
+       1018.5,
+       1018.5,
+       1018.5,
+       1018.5,
+       1019,
+       1019.3,
+       1020.7,
+       1021.5,
+       1022.3,
+       1022.9,
+       1023.9,
+       1023.6,
+       1023.8,
+       1023.2,
+       1022.6,
+       1022.3,
+       1022.6,
+       1022.9,
+       1022.7,
+       1022.6,
+       1022.5,
+       1023.3,
+       1023.6,
+       1023.3,
+       1023.6,
+       1023,
+       1021.7,
+       1021.1,
+       1020.4,
+       1020.2,
+       1020.3,
+       1020,
+       1020.2,
+       1021,
+       1021.2,
+       1020.8,
+       1020.8,
+       1020.9,
+       1020.7,
+       1020.7,
+       1021.4,
+       1021.5,
+       1021.1,
+       1020.7,
+       1021.7,
+       1022.2,
+       1022.8,
+       1022.5,
+       1022.9,
+       1023.4,
+       1022.3,
+       1021.1,
+       1019.9,
+       1019,
+       1018.7,
+       1018.8,
+       1019.1,
+       1019.2,
+       1019,
+       1019.1,
+       1019.3,
+       1019.5,
+       1019.1,
+       1018.9,
+       1018.7,
+       1018.7,
+       1018.8,
+       1019,
+       1018.9,
+       1019,
+       1019.2,
+       1019.9,
+       1019.9,
+       1019.4,
+       1018,
+       1017.2,
+       1016.1,
+       1015.8,
+       1015.7,
+       1015.8,
+       1015.3,
+       1016.4,
+       1017.1,
+       1017.2,
+       1017,
+       1017.2,
+       1016.7,
+       1016.4,
+       1017,
+       1017,
+       1017.3,
+       1017.2,
+       1017.8,
+       1017.2,
+       1017.7,
+       1018.5,
+       1018.8,
+       1017.8,
+       1017.3,
+       1017.1,
+       1016.7,
+       1016.6,
+       1015.8,
+       1016.4,
+       1016.4,
+       1016.4,
+       1016.6,
+       1016.6,
+       1016.3,
+       1015.9,
+       1015.5,
+       1015.4,
+       1015.2,
+       1014.9,
+       1014.7,
+       1015,
+       1015.6,
+       1015.9,
+       1016.2,
+       1016.5,
+       1016.4,
+       1015.4,
+       1014.2,
+       1013.6,
+       1013,
+       1012.3,
+       1011.3,
+       1011,
+       1011,
+       1010.7,
+       1010.3,
+       1009.7,
+       1009.5,
+       1008.6,
+       1007.8,
+       1007.6,
+       1007.2,
+       1007.4,
+       1006.1,
+       1004.7,
+       1004.8,
+       1004.1,
+       1003.9,
+       1003.9,
+       1003.9,
+       1003,
+       1001.2,
+       1000.2,
+       999,
+       998.7,
+       998.3,
+       998,
+       998.7,
+       1000.3,
+       1001.4,
+       1002.4,
+       1003.5,
+       1004.7
+      ],
+      "cloud_cover": [
+       0,
+       0,
+       14,
+       100,
+       99,
+       100,
+       100,
+       84,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       26,
+       99,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       0,
+       23,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       3,
+       3,
+       7,
+       3,
+       11,
+       35,
+       34,
+       22,
+       98,
+       57,
+       100,
+       98,
+       96,
+       99,
+       100,
+       100,
+       93,
+       29,
+       100,
+       1,
+       0,
+       19,
+       38,
+       9,
+       23,
+       17,
+       2,
+       3,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       2,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       3,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       5,
+       5,
+       4,
+       2,
+       0,
+       0,
+       100,
+       16,
+       40,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       64,
+       100,
+       100,
+       0,
+       0,
+       0,
+       0
+      ],
+      "relative_humidity_2m": [
+       65,
+       67,
+       69,
+       73,
+       72,
+       85,
+       89,
+       88,
+       88,
+       83,
+       79,
+       71,
+       68,
+       62,
+       59,
+       57,
+       66,
+       75,
+       79,
+       73,
+       71,
+       77,
+       78,
+       74,
+       77,
+       74,
+       78,
+       76,
+       83,
+       88,
+       85,
+       84,
+       92,
+       91,
+       79,
+       68,
+       58,
+       54,
+       52,
+       56,
+       59,
+       63,
+       63,
+       62,
+       65,
+       71,
+       73,
+       78,
+       72,
+       74,
+       82,
+       87,
+       89,
+       91,
+       93,
+       91,
+       97,
+       84,
+       66,
+       55,
+       52,
+       46,
+       39,
+       38,
+       40,
+       44,
+       55,
+       61,
+       67,
+       68,
+       73,
+       74,
+       73,
+       70,
+       76,
+       79,
+       80,
+       80,
+       82,
+       78,
+       81,
+       67,
+       46,
+       39,
+       37,
+       39,
+       38,
+       35,
+       37,
+       43,
+       47,
+       44,
+       47,
+       48,
+       48,
+       50,
+       52,
+       54,
+       55,
+       59,
+       61,
+       63,
+       70,
+       73,
+       72,
+       55,
+       49,
+       48,
+       47,
+       47,
+       47,
+       47,
+       51,
+       57,
+       64,
+       68,
+       72,
+       68,
+       67,
+       69,
+       69,
+       69,
+       68,
+       67,
+       65,
+       65,
+       67,
+       73,
+       73,
+       70,
+       65,
+       64,
+       62,
+       54,
+       48,
+       45,
+       46,
+       46,
+       53,
+       54,
+       50,
+       56,
+       86,
+       90,
+       89,
+       90,
+       91,
+       94,
+       95,
+       92,
+       91,
+       92,
+       91,
+       89,
+       90,
+       88,
+       90,
+       89,
+       85,
+       91,
+       88,
+       88,
+       90,
+       67,
+       72,
+       68,
+       68,
+       68
+      ],
+      "weather_code": [
+       0,
+       0,
+       0,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       1,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       45,
+       0,
+       0,
+       1,
+       1,
+       1,
+       3,
+       2,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       1,
+       3,
+       0,
+       0,
+       0,
+       1,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       3,
+       0,
+       1,
+       3,
+       3,
+       51,
+       61,
+       51,
+       3,
+       55,
+       51,
+       63,
+       65,
+       53,
+       3,
+       51,
+       3,
+       3,
+       51,
+       51,
+       51,
+       51,
+       3,
+       80,
+       53,
+       51,
+       53,
+       53,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "daily_units": {
+      "time": "iso8601",
+      "sunrise": "iso8601",
+      "sunset": "iso8601",
+      "weather_code": "wmo code"
+     },
+     "daily": {
+      "time": [
+       "2026-12-17",
+       "2026-12-18",
+       "2026-12-19",
+       "2026-12-20",
+       "2026-12-21",
+       "2026-12-22",
+       "2026-12-23"
+      ],
+      "sunrise": [
+       "2026-12-17T06:54",
+       "2026-12-18T06:54",
+       "2026-12-19T06:55",
+       "2026-12-20T06:55",
+       "2026-12-21T06:56",
+       "2026-12-22T06:57",
+       "2026-12-23T06:57"
+      ],
+      "sunset": [
+       "2026-12-17T16:35",
+       "2026-12-18T16:36",
+       "2026-12-19T16:36",
+       "2026-12-20T16:37",
+       "2026-12-21T16:37",
+       "2026-12-22T16:38",
+       "2026-12-23T16:38"
+      ],
+      "weather_code": [
+       3,
+       45,
+       3,
+       0,
+       0,
+       61,
+       80
+      ]
+     }
+    },
+    "nws": [
+     {
+      "name": "Today",
+      "start": "2026-12-21T08:00:00-06:00",
+      "temp_f": 63,
+      "wind": "SSW 5 mph",
+      "short": "Sunny",
+      "pop": 0
+     },
+     {
+      "name": "Tonight",
+      "start": "2026-12-21T18:00:00-06:00",
+      "temp_f": 42,
+      "wind": "SSE 5 mph",
+      "short": "Clear",
+      "pop": 0
+     },
+     {
+      "name": "Tuesday",
+      "start": "2026-12-22T06:00:00-06:00",
+      "temp_f": 64,
+      "wind": "SSE 5 to 10 mph",
+      "short": "Sunny",
+      "pop": 6
+     },
+     {
+      "name": "Tuesday Night",
+      "start": "2026-12-22T18:00:00-06:00",
+      "temp_f": 53,
+      "wind": "SSE 10 to 15 mph",
+      "short": "Rain Showers",
+      "pop": 100
+     },
+     {
+      "name": "Wednesday",
+      "start": "2026-12-23T06:00:00-06:00",
+      "temp_f": 69,
+      "wind": "S 15 mph",
+      "short": "Rain Showers",
+      "pop": 98
+     },
+     {
+      "name": "Wednesday Night",
+      "start": "2026-12-23T18:00:00-06:00",
+      "temp_f": 28,
+      "wind": "SW 10 to 15 mph",
+      "short": "Chance Rain Showers then Mostly Cloudy",
+      "pop": 32
+     }
+    ],
+    "astro": [
+     {
+      "date": "2026-12-21",
+      "sunrise": "2026-12-21T06:56-06:00",
+      "sunset": "2026-12-21T16:37-06:00",
+      "first_light": "2026-12-21T06:27-06:00",
+      "last_light": "2026-12-21T17:06-06:00",
+      "moonrise": "2026-12-21T14:09-06:00",
+      "moonset": "2026-12-21T04:16-06:00",
+      "moon_overhead": "2026-12-21T21:46-06:00",
+      "moon_underfoot": "2026-12-21T09:15-06:00",
+      "illum_pct": 92,
+      "phase_angle": 147.36,
+      "next_full_moon": "2026-12-23T19:28-06:00",
+      "next_new_moon": "2027-01-07T14:25-06:00",
+      "prev_full_moon": null,
+      "prev_new_moon": null
+     },
+     {
+      "date": "2026-12-22",
+      "sunrise": "2026-12-22T06:57-06:00",
+      "sunset": "2026-12-22T16:38-06:00",
+      "first_light": "2026-12-22T06:28-06:00",
+      "last_light": "2026-12-22T17:06-06:00",
+      "moonrise": "2026-12-22T15:04-06:00",
+      "moonset": "2026-12-22T05:31-06:00",
+      "moon_overhead": "2026-12-22T22:52-06:00",
+      "moon_underfoot": "2026-12-22T10:19-06:00",
+      "illum_pct": 97.2,
+      "phase_angle": 161.33,
+      "next_full_moon": "2026-12-23T19:28-06:00",
+      "next_new_moon": "2027-01-07T14:25-06:00",
+      "prev_full_moon": null,
+      "prev_new_moon": null
+     },
+     {
+      "date": "2026-12-23",
+      "sunrise": "2026-12-23T06:57-06:00",
+      "sunset": "2026-12-23T16:38-06:00",
+      "first_light": "2026-12-23T06:28-06:00",
+      "last_light": "2026-12-23T17:07-06:00",
+      "moonrise": "2026-12-23T16:10-06:00",
+      "moonset": "2026-12-23T06:43-06:00",
+      "moon_overhead": null,
+      "moon_underfoot": "2026-12-23T11:26-06:00",
+      "illum_pct": 99.7,
+      "phase_angle": 175.54,
+      "next_full_moon": "2026-12-23T19:28-06:00",
+      "next_new_moon": "2027-01-07T14:25-06:00",
+      "prev_full_moon": null,
+      "prev_new_moon": null
+     }
+    ],
+    "dates": [
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-23"
+    ],
+    "cwms": {
+     "pool": {
+      "name": "CHPT1-CHEATHAM.Elev-Pool.Inst.1Hour.0.man-rev",
+      "units": "ft",
+      "values": [
+       [
+        1797087600000,
+        384.55999999999995
+       ],
+       [
+        1797091200000,
+        384.47999999999996
+       ],
+       [
+        1797094800000,
+        384.72999999999996
+       ],
+       [
+        1797098400000,
+        384.71999999999997
+       ],
+       [
+        1797102000000,
+        384.85999999999996
+       ],
+       [
+        1797105600000,
+        384.91999999999996
+       ],
+       [
+        1797109200000,
+        384.91999999999996
+       ],
+       [
+        1797112800000,
+        384.96
+       ],
+       [
+        1797116400000,
+        384.93999999999994
+       ],
+       [
+        1797120000000,
+        384.93999999999994
+       ],
+       [
+        1797123600000,
+        384.65
+       ],
+       [
+        1797127200000,
+        384.90999999999997
+       ],
+       [
+        1797130800000,
+        384.8299999999999
+       ],
+       [
+        1797134400000,
+        385.17999999999995
+       ],
+       [
+        1797138000000,
+        385.29999999999995
+       ],
+       [
+        1797141600000,
+        385.35999999999996
+       ],
+       [
+        1797145200000,
+        385.18999999999994
+       ],
+       [
+        1797148800000,
+        385.17999999999995
+       ],
+       [
+        1797152400000,
+        385.18999999999994
+       ],
+       [
+        1797156000000,
+        385.16999999999996
+       ],
+       [
+        1797159600000,
+        385.16999999999996
+       ],
+       [
+        1797163200000,
+        385.16999999999996
+       ],
+       [
+        1797166800000,
+        385.09999999999997
+       ],
+       [
+        1797170400000,
+        385.07
+       ],
+       [
+        1797174000000,
+        385.05999999999995
+       ],
+       [
+        1797177600000,
+        385.01
+       ],
+       [
+        1797181200000,
+        384.98999999999995
+       ],
+       [
+        1797184800000,
+        384.91999999999996
+       ],
+       [
+        1797188400000,
+        384.96
+       ],
+       [
+        1797192000000,
+        384.94999999999993
+       ],
+       [
+        1797195600000,
+        384.88999999999993
+       ],
+       [
+        1797199200000,
+        384.93999999999994
+       ],
+       [
+        1797202800000,
+        384.59999999999997
+       ],
+       [
+        1797206400000,
+        384.53999999999996
+       ],
+       [
+        1797210000000,
+        384.62999999999994
+       ],
+       [
+        1797213600000,
+        384.71999999999997
+       ],
+       [
+        1797217200000,
+        384.72999999999996
+       ],
+       [
+        1797220800000,
+        384.78
+       ],
+       [
+        1797224400000,
+        384.85999999999996
+       ],
+       [
+        1797228000000,
+        384.91999999999996
+       ],
+       [
+        1797231600000,
+        384.99999999999994
+       ],
+       [
+        1797235200000,
+        385.02
+       ],
+       [
+        1797238800000,
+        385.03
+       ],
+       [
+        1797242400000,
+        385.03999999999996
+       ],
+       [
+        1797246000000,
+        385.04999999999995
+       ],
+       [
+        1797249600000,
+        384.74999999999994
+       ],
+       [
+        1797253200000,
+        384.60999999999996
+       ],
+       [
+        1797256800000,
+        384.46
+       ],
+       [
+        1797260400000,
+        384.26
+       ],
+       [
+        1797264000000,
+        384.4
+       ],
+       [
+        1797267600000,
+        384.46
+       ],
+       [
+        1797271200000,
+        384.47999999999996
+       ],
+       [
+        1797274800000,
+        384.57
+       ],
+       [
+        1797278400000,
+        384.65999999999997
+       ],
+       [
+        1797282000000,
+        384.76
+       ],
+       [
+        1797285600000,
+        384.82
+       ],
+       [
+        1797289200000,
+        384.57
+       ],
+       [
+        1797292800000,
+        384.51
+       ],
+       [
+        1797296400000,
+        384.5199999999999
+       ],
+       [
+        1797300000000,
+        384.51
+       ],
+       [
+        1797303600000,
+        384.46999999999997
+       ],
+       [
+        1797307200000,
+        384.74999999999994
+       ],
+       [
+        1797310800000,
+        384.84999999999997
+       ],
+       [
+        1797314400000,
+        384.96
+       ],
+       [
+        1797318000000,
+        385.3299999999999
+       ],
+       [
+        1797321600000,
+        385.48999999999995
+       ],
+       [
+        1797325200000,
+        385.68999999999994
+       ],
+       [
+        1797328800000,
+        385.85999999999996
+       ],
+       [
+        1797332400000,
+        385.73999999999995
+       ],
+       [
+        1797336000000,
+        385.51
+       ],
+       [
+        1797339600000,
+        385.34999999999997
+       ],
+       [
+        1797343200000,
+        385.24999999999994
+       ],
+       [
+        1797346800000,
+        385.15
+       ],
+       [
+        1797350400000,
+        384.97999999999996
+       ],
+       [
+        1797354000000,
+        384.91999999999996
+       ],
+       [
+        1797357600000,
+        384.84
+       ],
+       [
+        1797361200000,
+        385.0799999999999
+       ],
+       [
+        1797364800000,
+        385.17999999999995
+       ],
+       [
+        1797368400000,
+        385.28999999999996
+       ],
+       [
+        1797372000000,
+        385.38999999999993
+       ],
+       [
+        1797375600000,
+        385.16999999999996
+       ],
+       [
+        1797379200000,
+        385.12999999999994
+       ],
+       [
+        1797382800000,
+        385.10999999999996
+       ],
+       [
+        1797386400000,
+        385.05999999999995
+       ],
+       [
+        1797390000000,
+        385.02
+       ],
+       [
+        1797393600000,
+        384.96999999999997
+       ],
+       [
+        1797397200000,
+        384.91999999999996
+       ],
+       [
+        1797400800000,
+        384.88999999999993
+       ],
+       [
+        1797404400000,
+        385.15999999999997
+       ],
+       [
+        1797408000000,
+        385.52
+       ],
+       [
+        1797411600000,
+        385.71999999999997
+       ],
+       [
+        1797415200000,
+        385.88999999999993
+       ],
+       [
+        1797418800000,
+        386.04999999999995
+       ],
+       [
+        1797422400000,
+        385.88999999999993
+       ],
+       [
+        1797426000000,
+        385.65999999999997
+       ],
+       [
+        1797429600000,
+        385.5599999999999
+       ],
+       [
+        1797433200000,
+        385.42999999999995
+       ],
+       [
+        1797436800000,
+        385.34999999999997
+       ],
+       [
+        1797440400000,
+        385.3299999999999
+       ],
+       [
+        1797444000000,
+        385.29999999999995
+       ],
+       [
+        1797447600000,
+        385.17999999999995
+       ],
+       [
+        1797451200000,
+        385.3599999999999
+       ],
+       [
+        1797454800000,
+        385.40999999999997
+       ],
+       [
+        1797458400000,
+        385.12999999999994
+       ],
+       [
+        1797462000000,
+        385.11999999999995
+       ],
+       [
+        1797465600000,
+        385.11999999999995
+       ],
+       [
+        1797469200000,
+        384.8899999999999
+       ],
+       [
+        1797472800000,
+        384.84
+       ],
+       [
+        1797476400000,
+        384.72999999999996
+       ],
+       [
+        1797480000000,
+        384.62999999999994
+       ],
+       [
+        1797483600000,
+        384.9
+       ],
+       [
+        1797487200000,
+        384.97999999999996
+       ],
+       [
+        1797490800000,
+        385.3099999999999
+       ],
+       [
+        1797494400000,
+        385.48999999999995
+       ],
+       [
+        1797498000000,
+        385.67999999999995
+       ],
+       [
+        1797501600000,
+        385.79999999999995
+       ],
+       [
+        1797505200000,
+        385.67999999999995
+       ],
+       [
+        1797508800000,
+        385.4699999999999
+       ],
+       [
+        1797512400000,
+        385.3299999999999
+       ],
+       [
+        1797516000000,
+        385.1999999999999
+       ],
+       [
+        1797519600000,
+        385.1099999999999
+       ],
+       [
+        1797523200000,
+        385.2499999999999
+       ],
+       [
+        1797526800000,
+        385.34999999999997
+       ],
+       [
+        1797530400000,
+        385.36999999999995
+       ],
+       [
+        1797534000000,
+        385.37999999999994
+       ],
+       [
+        1797537600000,
+        385.4
+       ],
+       [
+        1797541200000,
+        385.40999999999997
+       ],
+       [
+        1797544800000,
+        385.4999999999999
+       ],
+       [
+        1797548400000,
+        385.3299999999999
+       ],
+       [
+        1797552000000,
+        385.15
+       ],
+       [
+        1797555600000,
+        385.07
+       ],
+       [
+        1797559200000,
+        384.97999999999996
+       ],
+       [
+        1797562800000,
+        385.18999999999994
+       ],
+       [
+        1797566400000,
+        385.2499999999999
+       ],
+       [
+        1797570000000,
+        385.3599999999999
+       ],
+       [
+        1797573600000,
+        385.42999999999995
+       ],
+       [
+        1797577200000,
+        385.72999999999996
+       ],
+       [
+        1797580800000,
+        385.86999999999995
+       ],
+       [
+        1797584400000,
+        386.07
+       ],
+       [
+        1797588000000,
+        386.1999999999999
+       ],
+       [
+        1797591600000,
+        386.07
+       ],
+       [
+        1797595200000,
+        385.8099999999999
+       ],
+       [
+        1797598800000,
+        385.54999999999995
+       ],
+       [
+        1797602400000,
+        385.45
+       ],
+       [
+        1797606000000,
+        385.29999999999995
+       ],
+       [
+        1797609600000,
+        385.2499999999999
+       ],
+       [
+        1797613200000,
+        385.4499999999998
+       ],
+       [
+        1797616800000,
+        385.59999999999997
+       ],
+       [
+        1797620400000,
+        385.77
+       ],
+       [
+        1797624000000,
+        385.86999999999995
+       ],
+       [
+        1797627600000,
+        385.90999999999997
+       ],
+       [
+        1797631200000,
+        385.9
+       ],
+       [
+        1797634800000,
+        385.9
+       ],
+       [
+        1797638400000,
+        385.59999999999997
+       ],
+       [
+        1797642000000,
+        385.36999999999995
+       ],
+       [
+        1797645600000,
+        385.18999999999994
+       ],
+       [
+        1797649200000,
+        385.28999999999996
+       ],
+       [
+        1797652800000,
+        385.3599999999999
+       ],
+       [
+        1797656400000,
+        385.47999999999996
+       ],
+       [
+        1797660000000,
+        385.54999999999995
+       ],
+       [
+        1797663600000,
+        385.7499999999999
+       ],
+       [
+        1797667200000,
+        385.8899999999999
+       ],
+       [
+        1797670800000,
+        385.90999999999997
+       ],
+       [
+        1797674400000,
+        385.8899999999999
+       ],
+       [
+        1797678000000,
+        385.8299999999999
+       ],
+       [
+        1797681600000,
+        385.80999999999983
+       ],
+       [
+        1797685200000,
+        385.68999999999994
+       ],
+       [
+        1797688800000,
+        385.3599999999999
+       ],
+       [
+        1797692400000,
+        385.27
+       ],
+       [
+        1797696000000,
+        385.22999999999996
+       ],
+       [
+        1797699600000,
+        385.22999999999996
+       ],
+       [
+        1797703200000,
+        385.48999999999995
+       ],
+       [
+        1797706800000,
+        385.57
+       ],
+       [
+        1797710400000,
+        385.7799999999999
+       ],
+       [
+        1797714000000,
+        385.84999999999997
+       ],
+       [
+        1797717600000,
+        385.8899999999999
+       ],
+       [
+        1797721200000,
+        385.9
+       ],
+       [
+        1797724800000,
+        385.65
+       ],
+       [
+        1797728400000,
+        385.59999999999997
+       ],
+       [
+        1797732000000,
+        385.5299999999999
+       ],
+       [
+        1797735600000,
+        385.43999999999994
+       ],
+       [
+        1797739200000,
+        385.42999999999995
+       ],
+       [
+        1797742800000,
+        385.4499999999999
+       ],
+       [
+        1797746400000,
+        385.4499999999999
+       ],
+       [
+        1797750000000,
+        385.61999999999995
+       ],
+       [
+        1797753600000,
+        385.6099999999999
+       ],
+       [
+        1797757200000,
+        385.6699999999999
+       ],
+       [
+        1797760800000,
+        385.3099999999999
+       ],
+       [
+        1797764400000,
+        385.2799999999999
+       ],
+       [
+        1797768000000,
+        385.1999999999999
+       ],
+       [
+        1797771600000,
+        384.96
+       ],
+       [
+        1797775200000,
+        384.8899999999999
+       ],
+       [
+        1797778800000,
+        384.8299999999999
+       ],
+       [
+        1797782400000,
+        384.7799999999999
+       ],
+       [
+        1797786000000,
+        384.77
+       ],
+       [
+        1797789600000,
+        385.11999999999995
+       ],
+       [
+        1797793200000,
+        385.46
+       ],
+       [
+        1797796800000,
+        385.5299999999999
+       ],
+       [
+        1797800400000,
+        385.6099999999999
+       ],
+       [
+        1797804000000,
+        385.65999999999997
+       ],
+       [
+        1797807600000,
+        385.65999999999997
+       ],
+       [
+        1797811200000,
+        385.4
+       ],
+       [
+        1797814800000,
+        385.34999999999997
+       ],
+       [
+        1797818400000,
+        385.27
+       ],
+       [
+        1797822000000,
+        385.2499999999999
+       ],
+       [
+        1797825600000,
+        385.23999999999995
+       ],
+       [
+        1797829200000,
+        385.2199999999999
+       ],
+       [
+        1797832800000,
+        385.42999999999995
+       ],
+       [
+        1797836400000,
+        385.4999999999999
+       ],
+       [
+        1797840000000,
+        385.57
+       ],
+       [
+        1797843600000,
+        385.5599999999999
+       ],
+       [
+        1797847200000,
+        385.3099999999999
+       ],
+       [
+        1797850800000,
+        385.22999999999996
+       ],
+       [
+        1797854400000,
+        385.18999999999994
+       ]
+      ]
+     },
+     "tailwater": {
+      "name": "ASHT1-CHEATHAM.Elev-Tail.Inst.1Hour.0.man-rev",
+      "units": "ft",
+      "values": [
+       [
+        1797087600000,
+        360.2
+       ],
+       [
+        1797091200000,
+        360.24999999999994
+       ],
+       [
+        1797094800000,
+        359.49999999999994
+       ],
+       [
+        1797098400000,
+        358.9599999999999
+       ],
+       [
+        1797102000000,
+        358.62
+       ],
+       [
+        1797105600000,
+        358.17999999999995
+       ],
+       [
+        1797109200000,
+        358.10999999999996
+       ],
+       [
+        1797112800000,
+        357.97999999999996
+       ],
+       [
+        1797116400000,
+        357.93999999999994
+       ],
+       [
+        1797120000000,
+        357.81999999999994
+       ],
+       [
+        1797123600000,
+        357.7699999999999
+       ],
+       [
+        1797127200000,
+        357.73999999999995
+       ],
+       [
+        1797130800000,
+        357.26
+       ],
+       [
+        1797134400000,
+        356.7
+       ],
+       [
+        1797138000000,
+        356.34999999999997
+       ],
+       [
+        1797141600000,
+        356.10999999999996
+       ],
+       [
+        1797145200000,
+        356.56999999999994
+       ],
+       [
+        1797148800000,
+        357.03999999999996
+       ],
+       [
+        1797152400000,
+        357.33
+       ],
+       [
+        1797156000000,
+        357.46999999999997
+       ],
+       [
+        1797159600000,
+        357.56999999999994
+       ],
+       [
+        1797163200000,
+        357.56999999999994
+       ],
+       [
+        1797166800000,
+        357.66999999999996
+       ],
+       [
+        1797170400000,
+        357.73999999999995
+       ],
+       [
+        1797174000000,
+        357.7699999999999
+       ],
+       [
+        1797177600000,
+        357.67999999999995
+       ],
+       [
+        1797181200000,
+        357.73999999999995
+       ],
+       [
+        1797184800000,
+        357.89
+       ],
+       [
+        1797188400000,
+        357.7
+       ],
+       [
+        1797192000000,
+        357.66999999999996
+       ],
+       [
+        1797195600000,
+        357.53
+       ],
+       [
+        1797199200000,
+        357.54999999999995
+       ],
+       [
+        1797202800000,
+        358.12999999999994
+       ],
+       [
+        1797206400000,
+        358.56999999999994
+       ],
+       [
+        1797210000000,
+        358.42999999999995
+       ],
+       [
+        1797213600000,
+        358.12999999999994
+       ],
+       [
+        1797217200000,
+        358.06
+       ],
+       [
+        1797220800000,
+        357.89
+       ],
+       [
+        1797224400000,
+        357.7699999999999
+       ],
+       [
+        1797228000000,
+        357.7099999999999
+       ],
+       [
+        1797231600000,
+        357.66999999999996
+       ],
+       [
+        1797235200000,
+        357.65
+       ],
+       [
+        1797238800000,
+        357.62
+       ],
+       [
+        1797242400000,
+        357.65
+       ],
+       [
+        1797246000000,
+        357.65
+       ],
+       [
+        1797249600000,
+        358.21999999999997
+       ],
+       [
+        1797253200000,
+        358.93999999999994
+       ],
+       [
+        1797256800000,
+        359.34999999999997
+       ],
+       [
+        1797260400000,
+        359.71999999999997
+       ],
+       [
+        1797264000000,
+        359.34999999999997
+       ],
+       [
+        1797267600000,
+        358.59999999999997
+       ],
+       [
+        1797271200000,
+        358.34999999999997
+       ],
+       [
+        1797274800000,
+        358.21999999999997
+       ],
+       [
+        1797278400000,
+        357.93999999999994
+       ],
+       [
+        1797282000000,
+        357.79999999999995
+       ],
+       [
+        1797285600000,
+        357.81999999999994
+       ],
+       [
+        1797289200000,
+        358.62
+       ],
+       [
+        1797292800000,
+        358.97999999999996
+       ],
+       [
+        1797296400000,
+        359.41999999999996
+       ],
+       [
+        1797300000000,
+        359.62
+       ],
+       [
+        1797303600000,
+        359.76
+       ],
+       [
+        1797307200000,
+        359.17999999999995
+       ],
+       [
+        1797310800000,
+        358.5199999999999
+       ],
+       [
+        1797314400000,
+        358.10999999999996
+       ],
+       [
+        1797318000000,
+        357.45
+       ],
+       [
+        1797321600000,
+        356.78999999999996
+       ],
+       [
+        1797325200000,
+        356.34999999999997
+       ],
+       [
+        1797328800000,
+        356.01
+       ],
+       [
+        1797332400000,
+        356.5199999999999
+       ],
+       [
+        1797336000000,
+        357.29999999999995
+       ],
+       [
+        1797339600000,
+        358.4
+       ],
+       [
+        1797343200000,
+        358.87999999999994
+       ],
+       [
+        1797346800000,
+        359.39
+       ],
+       [
+        1797350400000,
+        359.81
+       ],
+       [
+        1797354000000,
+        359.92999999999995
+       ],
+       [
+        1797357600000,
+        359.9599999999999
+       ],
+       [
+        1797361200000,
+        359.22999999999996
+       ],
+       [
+        1797364800000,
+        358.78999999999996
+       ],
+       [
+        1797368400000,
+        358.24999999999994
+       ],
+       [
+        1797372000000,
+        357.93999999999994
+       ],
+       [
+        1797375600000,
+        358.68999999999994
+       ],
+       [
+        1797379200000,
+        358.90999999999997
+       ],
+       [
+        1797382800000,
+        359.56999999999994
+       ],
+       [
+        1797386400000,
+        359.76
+       ],
+       [
+        1797390000000,
+        359.87999999999994
+       ],
+       [
+        1797393600000,
+        359.92999999999995
+       ],
+       [
+        1797397200000,
+        359.99999999999994
+       ],
+       [
+        1797400800000,
+        360.04999999999995
+       ],
+       [
+        1797404400000,
+        359.45
+       ],
+       [
+        1797408000000,
+        358.33
+       ],
+       [
+        1797411600000,
+        357.34999999999997
+       ],
+       [
+        1797415200000,
+        356.62
+       ],
+       [
+        1797418800000,
+        356.15999999999997
+       ],
+       [
+        1797422400000,
+        356.54999999999995
+       ],
+       [
+        1797426000000,
+        357.56999999999994
+       ],
+       [
+        1797429600000,
+        358.45
+       ],
+       [
+        1797433200000,
+        359.10999999999996
+       ],
+       [
+        1797436800000,
+        359.41999999999996
+       ],
+       [
+        1797440400000,
+        359.5499999999999
+       ],
+       [
+        1797444000000,
+        359.5999999999999
+       ],
+       [
+        1797447600000,
+        359.78999999999996
+       ],
+       [
+        1797451200000,
+        359.24999999999994
+       ],
+       [
+        1797454800000,
+        358.2
+       ],
+       [
+        1797458400000,
+        358.51999999999987
+       ],
+       [
+        1797462000000,
+        358.76
+       ],
+       [
+        1797465600000,
+        358.8499999999999
+       ],
+       [
+        1797469200000,
+        359.59
+       ],
+       [
+        1797472800000,
+        359.8799999999999
+       ],
+       [
+        1797476400000,
+        359.9899999999999
+       ],
+       [
+        1797480000000,
+        359.9599999999999
+       ],
+       [
+        1797483600000,
+        359.26999999999987
+       ],
+       [
+        1797487200000,
+        358.64
+       ],
+       [
+        1797490800000,
+        357.65
+       ],
+       [
+        1797494400000,
+        356.81999999999994
+       ],
+       [
+        1797498000000,
+        356.2
+       ],
+       [
+        1797501600000,
+        355.78999999999996
+       ],
+       [
+        1797505200000,
+        356.28
+       ],
+       [
+        1797508800000,
+        356.9899999999999
+       ],
+       [
+        1797512400000,
+        358.2099999999999
+       ],
+       [
+        1797516000000,
+        358.9399999999999
+       ],
+       [
+        1797519600000,
+        359.41999999999996
+       ],
+       [
+        1797523200000,
+        358.45
+       ],
+       [
+        1797526800000,
+        358.2999999999999
+       ],
+       [
+        1797530400000,
+        357.8799999999999
+       ],
+       [
+        1797534000000,
+        357.72999999999996
+       ],
+       [
+        1797537600000,
+        357.62
+       ],
+       [
+        1797541200000,
+        357.5499999999999
+       ],
+       [
+        1797544800000,
+        357.49999999999994
+       ],
+       [
+        1797548400000,
+        357.99999999999994
+       ],
+       [
+        1797552000000,
+        358.74999999999994
+       ],
+       [
+        1797555600000,
+        359.26999999999987
+       ],
+       [
+        1797559200000,
+        359.62
+       ],
+       [
+        1797562800000,
+        359.22999999999996
+       ],
+       [
+        1797566400000,
+        358.62
+       ],
+       [
+        1797570000000,
+        358.1299999999999
+       ],
+       [
+        1797573600000,
+        357.85999999999996
+       ],
+       [
+        1797577200000,
+        357.2
+       ],
+       [
+        1797580800000,
+        356.59
+       ],
+       [
+        1797584400000,
+        356.10999999999996
+       ],
+       [
+        1797588000000,
+        355.66999999999996
+       ],
+       [
+        1797591600000,
+        356.26
+       ],
+       [
+        1797595200000,
+        357.08
+       ],
+       [
+        1797598800000,
+        358.0999999999999
+       ],
+       [
+        1797602400000,
+        358.87
+       ],
+       [
+        1797606000000,
+        359.25
+       ],
+       [
+        1797609600000,
+        359.45
+       ],
+       [
+        1797613200000,
+        358.99999999999994
+       ],
+       [
+        1797616800000,
+        358.28
+       ],
+       [
+        1797620400000,
+        358.01
+       ],
+       [
+        1797624000000,
+        357.71999999999997
+       ],
+       [
+        1797627600000,
+        357.53
+       ],
+       [
+        1797631200000,
+        357.49999999999994
+       ],
+       [
+        1797634800000,
+        357.45
+       ],
+       [
+        1797638400000,
+        357.8499999999999
+       ],
+       [
+        1797642000000,
+        358.76
+       ],
+       [
+        1797645600000,
+        359.17999999999995
+       ],
+       [
+        1797649200000,
+        358.6899999999998
+       ],
+       [
+        1797652800000,
+        358.22999999999996
+       ],
+       [
+        1797656400000,
+        358.06
+       ],
+       [
+        1797660000000,
+        357.95
+       ],
+       [
+        1797663600000,
+        357.66999999999996
+       ],
+       [
+        1797667200000,
+        357.54999999999984
+       ],
+       [
+        1797670800000,
+        357.53
+       ],
+       [
+        1797674400000,
+        357.62
+       ],
+       [
+        1797678000000,
+        357.49999999999994
+       ],
+       [
+        1797681600000,
+        357.54999999999984
+       ],
+       [
+        1797685200000,
+        357.42999999999995
+       ],
+       [
+        1797688800000,
+        357.99999999999994
+       ],
+       [
+        1797692400000,
+        358.5999999999999
+       ],
+       [
+        1797696000000,
+        358.9599999999999
+       ],
+       [
+        1797699600000,
+        359.22999999999996
+       ],
+       [
+        1797703200000,
+        358.81
+       ],
+       [
+        1797706800000,
+        358.08
+       ],
+       [
+        1797710400000,
+        357.26
+       ],
+       [
+        1797714000000,
+        356.3799999999999
+       ],
+       [
+        1797717600000,
+        355.76999999999987
+       ],
+       [
+        1797721200000,
+        355.4
+       ],
+       [
+        1797724800000,
+        355.7999999999999
+       ],
+       [
+        1797728400000,
+        356.5999999999999
+       ],
+       [
+        1797732000000,
+        356.7399999999999
+       ],
+       [
+        1797735600000,
+        356.9599999999999
+       ],
+       [
+        1797739200000,
+        357.08
+       ],
+       [
+        1797742800000,
+        357.1599999999999
+       ],
+       [
+        1797746400000,
+        357.2
+       ],
+       [
+        1797750000000,
+        356.62
+       ],
+       [
+        1797753600000,
+        355.9599999999999
+       ],
+       [
+        1797757200000,
+        355.66999999999996
+       ],
+       [
+        1797760800000,
+        356.2
+       ],
+       [
+        1797764400000,
+        356.7399999999999
+       ],
+       [
+        1797768000000,
+        357.15
+       ],
+       [
+        1797771600000,
+        357.7399999999999
+       ],
+       [
+        1797775200000,
+        358.42999999999995
+       ],
+       [
+        1797778800000,
+        358.9399999999999
+       ],
+       [
+        1797782400000,
+        359.26999999999987
+       ],
+       [
+        1797786000000,
+        359.4899999999999
+       ],
+       [
+        1797789600000,
+        358.85999999999996
+       ],
+       [
+        1797793200000,
+        357.65
+       ],
+       [
+        1797796800000,
+        356.85999999999996
+       ],
+       [
+        1797800400000,
+        356.1599999999999
+       ],
+       [
+        1797804000000,
+        355.65
+       ],
+       [
+        1797807600000,
+        355.5199999999999
+       ],
+       [
+        1797811200000,
+        356.05
+       ],
+       [
+        1797814800000,
+        356.53
+       ],
+       [
+        1797818400000,
+        356.84
+       ],
+       [
+        1797822000000,
+        357.16999999999996
+       ],
+       [
+        1797825600000,
+        357.17999999999995
+       ],
+       [
+        1797829200000,
+        357.31
+       ],
+       [
+        1797832800000,
+        356.56999999999994
+       ],
+       [
+        1797836400000,
+        356.10999999999996
+       ],
+       [
+        1797840000000,
+        355.71999999999997
+       ],
+       [
+        1797843600000,
+        355.47999999999996
+       ],
+       [
+        1797847200000,
+        356.10999999999996
+       ],
+       [
+        1797850800000,
+        356.65
+       ],
+       [
+        1797854400000,
+        356.81
+       ]
+      ]
+     },
+     "discharge": {
+      "name": "ASHT1-CHEATHAM.Flow.Ave.1Hour.1Hour.man-rev",
+      "units": "cfs",
+      "values": [
+       [
+        1797087600000,
+        22284.00000013674
+       ],
+       [
+        1797091200000,
+        22361.999999989268
+       ],
+       [
+        1797094800000,
+        14599.999999886993
+       ],
+       [
+        1797098400000,
+        14496.000000083626
+       ],
+       [
+        1797102000000,
+        14399.99999983049
+       ],
+       [
+        1797105600000,
+        14303.999999930502
+       ],
+       [
+        1797109200000,
+        14276.000000092103
+       ],
+       [
+        1797112800000,
+        14208.000000030512
+       ],
+       [
+        1797116400000,
+        14200.000000127133
+       ],
+       [
+        1797120000000,
+        14200.000000127133
+       ],
+       [
+        1797123600000,
+        14200.000000127133
+       ],
+       [
+        1797127200000,
+        14200.000000127133
+       ],
+       [
+        1797130800000,
+        7099.9999998869935
+       ],
+       [
+        1797134400000,
+        6999.999999858742
+       ],
+       [
+        1797138000000,
+        6899.99999983049
+       ],
+       [
+        1797141600000,
+        6899.99999983049
+       ],
+       [
+        1797145200000,
+        14000.000000070631
+       ],
+       [
+        1797148800000,
+        14000.000000070631
+       ],
+       [
+        1797152400000,
+        14000.000000070631
+       ],
+       [
+        1797156000000,
+        14200.000000127133
+       ],
+       [
+        1797159600000,
+        14200.000000127133
+       ],
+       [
+        1797163200000,
+        14200.000000127133
+       ],
+       [
+        1797166800000,
+        14200.000000127133
+       ],
+       [
+        1797170400000,
+        14200.000000127133
+       ],
+       [
+        1797174000000,
+        14200.000000127133
+       ],
+       [
+        1797177600000,
+        14200.000000127133
+       ],
+       [
+        1797181200000,
+        14200.000000127133
+       ],
+       [
+        1797184800000,
+        14200.000000127133
+       ],
+       [
+        1797188400000,
+        14200.000000127133
+       ],
+       [
+        1797192000000,
+        14200.000000127133
+       ],
+       [
+        1797195600000,
+        14200.000000127133
+       ],
+       [
+        1797199200000,
+        14200.000000127133
+       ],
+       [
+        1797202800000,
+        21600.000000098884
+       ],
+       [
+        1797206400000,
+        21600.000000098884
+       ],
+       [
+        1797210000000,
+        14399.99999983049
+       ],
+       [
+        1797213600000,
+        14399.99999983049
+       ],
+       [
+        1797217200000,
+        14399.99999983049
+       ],
+       [
+        1797220800000,
+        14200.000000127133
+       ],
+       [
+        1797224400000,
+        14200.000000127133
+       ],
+       [
+        1797228000000,
+        14200.000000127133
+       ],
+       [
+        1797231600000,
+        14200.000000127133
+       ],
+       [
+        1797235200000,
+        14200.000000127133
+       ],
+       [
+        1797238800000,
+        14200.000000127133
+       ],
+       [
+        1797242400000,
+        14200.000000127133
+       ],
+       [
+        1797246000000,
+        14200.000000127133
+       ],
+       [
+        1797249600000,
+        21600.000000098884
+       ],
+       [
+        1797253200000,
+        21899.999999830496
+       ],
+       [
+        1797256800000,
+        21899.999999830496
+       ],
+       [
+        1797260400000,
+        22199.999999915246
+       ],
+       [
+        1797264000000,
+        14599.999999886993
+       ],
+       [
+        1797267600000,
+        14399.99999983049
+       ],
+       [
+        1797271200000,
+        14399.99999983049
+       ],
+       [
+        1797274800000,
+        14399.99999983049
+       ],
+       [
+        1797278400000,
+        14399.99999983049
+       ],
+       [
+        1797282000000,
+        14200.000000127133
+       ],
+       [
+        1797285600000,
+        14200.000000127133
+       ],
+       [
+        1797289200000,
+        21600.000000098884
+       ],
+       [
+        1797292800000,
+        21899.999999830496
+       ],
+       [
+        1797296400000,
+        21899.999999830496
+       ],
+       [
+        1797300000000,
+        21899.999999830496
+       ],
+       [
+        1797303600000,
+        22199.999999915246
+       ],
+       [
+        1797307200000,
+        14599.999999886993
+       ],
+       [
+        1797310800000,
+        14399.99999983049
+       ],
+       [
+        1797314400000,
+        14200.000000127133
+       ],
+       [
+        1797318000000,
+        6999.999999858742
+       ],
+       [
+        1797321600000,
+        6999.999999858742
+       ],
+       [
+        1797325200000,
+        6899.99999983049
+       ],
+       [
+        1797328800000,
+        6899.99999983049
+       ],
+       [
+        1797332400000,
+        13800.000000014126
+       ],
+       [
+        1797336000000,
+        20999.999999929376
+       ],
+       [
+        1797339600000,
+        21300.000000014126
+       ],
+       [
+        1797343200000,
+        21600.000000098884
+       ],
+       [
+        1797346800000,
+        21600.000000098884
+       ],
+       [
+        1797350400000,
+        21899.999999830496
+       ],
+       [
+        1797354000000,
+        21899.999999830496
+       ],
+       [
+        1797357600000,
+        21899.999999830496
+       ],
+       [
+        1797361200000,
+        14399.99999983049
+       ],
+       [
+        1797364800000,
+        14399.99999983049
+       ],
+       [
+        1797368400000,
+        14200.000000127133
+       ],
+       [
+        1797372000000,
+        14200.000000127133
+       ],
+       [
+        1797375600000,
+        21600.000000098884
+       ],
+       [
+        1797379200000,
+        21600.000000098884
+       ],
+       [
+        1797382800000,
+        21899.999999830496
+       ],
+       [
+        1797386400000,
+        21899.999999830496
+       ],
+       [
+        1797390000000,
+        21899.999999830496
+       ],
+       [
+        1797393600000,
+        21899.999999830496
+       ],
+       [
+        1797397200000,
+        21899.999999830496
+       ],
+       [
+        1797400800000,
+        21899.999999830496
+       ],
+       [
+        1797404400000,
+        14599.999999886993
+       ],
+       [
+        1797408000000,
+        7099.9999998869935
+       ],
+       [
+        1797411600000,
+        6999.999999858742
+       ],
+       [
+        1797415200000,
+        6899.99999983049
+       ],
+       [
+        1797418800000,
+        6899.99999983049
+       ],
+       [
+        1797422400000,
+        13800.000000014126
+       ],
+       [
+        1797426000000,
+        20999.999999929376
+       ],
+       [
+        1797429600000,
+        21300.000000014126
+       ],
+       [
+        1797433200000,
+        21600.000000098884
+       ],
+       [
+        1797436800000,
+        21600.000000098884
+       ],
+       [
+        1797440400000,
+        21600.000000098884
+       ],
+       [
+        1797444000000,
+        21899.999999830496
+       ],
+       [
+        1797447600000,
+        14599.999999886993
+       ],
+       [
+        1797451200000,
+        14399.99999983049
+       ],
+       [
+        1797454800000,
+        14200.000000127133
+       ],
+       [
+        1797458400000,
+        14399.99999983049
+       ],
+       [
+        1797462000000,
+        21600.000000098884
+       ],
+       [
+        1797465600000,
+        21600.000000098884
+       ],
+       [
+        1797469200000,
+        21899.999999830496
+       ],
+       [
+        1797472800000,
+        21899.999999830496
+       ],
+       [
+        1797476400000,
+        22199.999999915246
+       ],
+       [
+        1797480000000,
+        22199.999999915246
+       ],
+       [
+        1797483600000,
+        14599.999999886993
+       ],
+       [
+        1797487200000,
+        14399.99999983049
+       ],
+       [
+        1797490800000,
+        7099.9999998869935
+       ],
+       [
+        1797494400000,
+        6999.999999858742
+       ],
+       [
+        1797498000000,
+        6899.99999983049
+       ],
+       [
+        1797501600000,
+        6899.99999983049
+       ],
+       [
+        1797505200000,
+        13800.000000014126
+       ],
+       [
+        1797508800000,
+        20999.999999929376
+       ],
+       [
+        1797512400000,
+        21300.000000014126
+       ],
+       [
+        1797516000000,
+        21600.000000098884
+       ],
+       [
+        1797519600000,
+        21899.999999830496
+       ],
+       [
+        1797523200000,
+        14200.000000127133
+       ],
+       [
+        1797526800000,
+        14200.000000127133
+       ],
+       [
+        1797530400000,
+        14200.000000127133
+       ],
+       [
+        1797534000000,
+        14200.000000127133
+       ],
+       [
+        1797537600000,
+        14000.000000070631
+       ],
+       [
+        1797541200000,
+        14000.000000070631
+       ],
+       [
+        1797544800000,
+        14000.000000070631
+       ],
+       [
+        1797548400000,
+        21300.000000014126
+       ],
+       [
+        1797552000000,
+        21600.000000098884
+       ],
+       [
+        1797555600000,
+        21700.000000127133
+       ],
+       [
+        1797559200000,
+        21899.999999830496
+       ],
+       [
+        1797562800000,
+        14399.99999983049
+       ],
+       [
+        1797566400000,
+        14399.99999983049
+       ],
+       [
+        1797570000000,
+        14200.000000127133
+       ],
+       [
+        1797573600000,
+        14200.000000127133
+       ],
+       [
+        1797577200000,
+        6999.999999858742
+       ],
+       [
+        1797580800000,
+        6899.99999983049
+       ],
+       [
+        1797584400000,
+        6899.99999983049
+       ],
+       [
+        1797588000000,
+        6800.000000155385
+       ],
+       [
+        1797591600000,
+        13800.000000014126
+       ],
+       [
+        1797595200000,
+        20999.999999929376
+       ],
+       [
+        1797598800000,
+        21300.000000014126
+       ],
+       [
+        1797602400000,
+        21300.000000014126
+       ],
+       [
+        1797606000000,
+        21600.000000098884
+       ],
+       [
+        1797609600000,
+        21600.000000098884
+       ],
+       [
+        1797613200000,
+        14399.99999983049
+       ],
+       [
+        1797616800000,
+        14200.000000127133
+       ],
+       [
+        1797620400000,
+        14000.000000070631
+       ],
+       [
+        1797624000000,
+        14000.000000070631
+       ],
+       [
+        1797627600000,
+        14000.000000070631
+       ],
+       [
+        1797631200000,
+        14000.000000070631
+       ],
+       [
+        1797634800000,
+        14000.000000070631
+       ],
+       [
+        1797638400000,
+        21300.000000014126
+       ],
+       [
+        1797642000000,
+        21600.000000098884
+       ],
+       [
+        1797645600000,
+        21600.000000098884
+       ],
+       [
+        1797649200000,
+        14399.99999983049
+       ],
+       [
+        1797652800000,
+        14200.000000127133
+       ],
+       [
+        1797656400000,
+        14200.000000127133
+       ],
+       [
+        1797660000000,
+        14200.000000127133
+       ],
+       [
+        1797663600000,
+        14000.000000070631
+       ],
+       [
+        1797667200000,
+        14000.000000070631
+       ],
+       [
+        1797670800000,
+        14000.000000070631
+       ],
+       [
+        1797674400000,
+        14000.000000070631
+       ],
+       [
+        1797678000000,
+        13900.00000004238
+       ],
+       [
+        1797681600000,
+        14000.000000070631
+       ],
+       [
+        1797685200000,
+        14000.000000070631
+       ],
+       [
+        1797688800000,
+        21300.000000014126
+       ],
+       [
+        1797692400000,
+        21600.000000098884
+       ],
+       [
+        1797696000000,
+        21600.000000098884
+       ],
+       [
+        1797699600000,
+        21600.000000098884
+       ],
+       [
+        1797703200000,
+        14399.99999983049
+       ],
+       [
+        1797706800000,
+        14200.000000127133
+       ],
+       [
+        1797710400000,
+        6999.999999858742
+       ],
+       [
+        1797714000000,
+        6899.99999983049
+       ],
+       [
+        1797717600000,
+        6899.99999983049
+       ],
+       [
+        1797721200000,
+        6800.000000155385
+       ],
+       [
+        1797724800000,
+        13800.000000014126
+       ],
+       [
+        1797728400000,
+        13800.000000014126
+       ],
+       [
+        1797732000000,
+        13800.000000014126
+       ],
+       [
+        1797735600000,
+        14000.000000070631
+       ],
+       [
+        1797739200000,
+        14000.000000070631
+       ],
+       [
+        1797742800000,
+        14000.000000070631
+       ],
+       [
+        1797746400000,
+        14000.000000070631
+       ],
+       [
+        1797750000000,
+        6899.99999983049
+       ],
+       [
+        1797753600000,
+        6899.99999983049
+       ],
+       [
+        1797757200000,
+        6899.99999983049
+       ],
+       [
+        1797760800000,
+        13800.000000014126
+       ],
+       [
+        1797764400000,
+        14000.000000070631
+       ],
+       [
+        1797768000000,
+        14000.000000070631
+       ],
+       [
+        1797771600000,
+        21300.000000014126
+       ],
+       [
+        1797775200000,
+        21600.000000098884
+       ],
+       [
+        1797778800000,
+        21600.000000098884
+       ],
+       [
+        1797782400000,
+        21899.999999830496
+       ],
+       [
+        1797786000000,
+        21899.999999830496
+       ],
+       [
+        1797789600000,
+        14399.99999983049
+       ],
+       [
+        1797793200000,
+        6999.999999858742
+       ],
+       [
+        1797796800000,
+        6999.999999858742
+       ],
+       [
+        1797800400000,
+        6899.99999983049
+       ],
+       [
+        1797804000000,
+        6899.99999983049
+       ],
+       [
+        1797807600000,
+        6899.99999983049
+       ],
+       [
+        1797811200000,
+        13800.000000014126
+       ],
+       [
+        1797814800000,
+        13800.000000014126
+       ],
+       [
+        1797818400000,
+        14000.000000070631
+       ],
+       [
+        1797822000000,
+        14000.000000070631
+       ],
+       [
+        1797825600000,
+        14000.000000070631
+       ],
+       [
+        1797829200000,
+        14000.000000070631
+       ],
+       [
+        1797832800000,
+        6899.99999983049
+       ],
+       [
+        1797836400000,
+        6899.99999983049
+       ],
+       [
+        1797840000000,
+        6899.99999983049
+       ],
+       [
+        1797843600000,
+        6899.99999983049
+       ],
+       [
+        1797847200000,
+        13800.000000014126
+       ],
+       [
+        1797850800000,
+        14000.000000070631
+       ],
+       [
+        1797854400000,
+        14000.000000070631
+       ]
+      ]
+     },
+     "turbine": {
+      "name": "ASHT1-CHEATHAM.Flow-Turbine.Ave.1Hour.1Hour.man-rev",
+      "units": "cfs",
+      "values": [
+       [
+        1797087600000,
+        22284.00000013674
+       ],
+       [
+        1797091200000,
+        22361.999999989268
+       ],
+       [
+        1797094800000,
+        14599.999999886993
+       ],
+       [
+        1797098400000,
+        14496.000000083626
+       ],
+       [
+        1797102000000,
+        14399.99999983049
+       ],
+       [
+        1797105600000,
+        14303.999999930502
+       ],
+       [
+        1797109200000,
+        14276.000000092103
+       ],
+       [
+        1797112800000,
+        14208.000000030512
+       ],
+       [
+        1797116400000,
+        14200.000000127133
+       ],
+       [
+        1797120000000,
+        14200.000000127133
+       ],
+       [
+        1797123600000,
+        14200.000000127133
+       ],
+       [
+        1797127200000,
+        14200.000000127133
+       ],
+       [
+        1797130800000,
+        7099.9999998869935
+       ],
+       [
+        1797134400000,
+        6999.999999858742
+       ],
+       [
+        1797138000000,
+        6899.99999983049
+       ],
+       [
+        1797141600000,
+        6899.99999983049
+       ],
+       [
+        1797145200000,
+        14000.000000070631
+       ],
+       [
+        1797148800000,
+        14000.000000070631
+       ],
+       [
+        1797152400000,
+        14000.000000070631
+       ],
+       [
+        1797156000000,
+        14200.000000127133
+       ],
+       [
+        1797159600000,
+        14200.000000127133
+       ],
+       [
+        1797163200000,
+        14200.000000127133
+       ],
+       [
+        1797166800000,
+        14200.000000127133
+       ],
+       [
+        1797170400000,
+        14200.000000127133
+       ],
+       [
+        1797174000000,
+        14200.000000127133
+       ],
+       [
+        1797177600000,
+        14200.000000127133
+       ],
+       [
+        1797181200000,
+        14200.000000127133
+       ],
+       [
+        1797184800000,
+        14200.000000127133
+       ],
+       [
+        1797188400000,
+        14200.000000127133
+       ],
+       [
+        1797192000000,
+        14200.000000127133
+       ],
+       [
+        1797195600000,
+        14200.000000127133
+       ],
+       [
+        1797199200000,
+        14200.000000127133
+       ],
+       [
+        1797202800000,
+        21600.000000098884
+       ],
+       [
+        1797206400000,
+        21600.000000098884
+       ],
+       [
+        1797210000000,
+        14399.99999983049
+       ],
+       [
+        1797213600000,
+        14399.99999983049
+       ],
+       [
+        1797217200000,
+        14399.99999983049
+       ],
+       [
+        1797220800000,
+        14200.000000127133
+       ],
+       [
+        1797224400000,
+        14200.000000127133
+       ],
+       [
+        1797228000000,
+        14200.000000127133
+       ],
+       [
+        1797231600000,
+        14200.000000127133
+       ],
+       [
+        1797235200000,
+        14200.000000127133
+       ],
+       [
+        1797238800000,
+        14200.000000127133
+       ],
+       [
+        1797242400000,
+        14200.000000127133
+       ],
+       [
+        1797246000000,
+        14200.000000127133
+       ],
+       [
+        1797249600000,
+        21600.000000098884
+       ],
+       [
+        1797253200000,
+        21899.999999830492
+       ],
+       [
+        1797256800000,
+        21899.999999830492
+       ],
+       [
+        1797260400000,
+        22199.999999915246
+       ],
+       [
+        1797264000000,
+        14599.999999886993
+       ],
+       [
+        1797267600000,
+        14399.99999983049
+       ],
+       [
+        1797271200000,
+        14399.99999983049
+       ],
+       [
+        1797274800000,
+        14399.99999983049
+       ],
+       [
+        1797278400000,
+        14399.99999983049
+       ],
+       [
+        1797282000000,
+        14200.000000127133
+       ],
+       [
+        1797285600000,
+        14200.000000127133
+       ],
+       [
+        1797289200000,
+        21600.000000098884
+       ],
+       [
+        1797292800000,
+        21899.999999830492
+       ],
+       [
+        1797296400000,
+        21899.999999830492
+       ],
+       [
+        1797300000000,
+        21899.999999830492
+       ],
+       [
+        1797303600000,
+        22199.999999915246
+       ],
+       [
+        1797307200000,
+        14599.999999886993
+       ],
+       [
+        1797310800000,
+        14399.99999983049
+       ],
+       [
+        1797314400000,
+        14200.000000127133
+       ],
+       [
+        1797318000000,
+        6999.999999858742
+       ],
+       [
+        1797321600000,
+        6999.999999858742
+       ],
+       [
+        1797325200000,
+        6899.99999983049
+       ],
+       [
+        1797328800000,
+        6899.99999983049
+       ],
+       [
+        1797332400000,
+        13800.000000014126
+       ],
+       [
+        1797336000000,
+        20999.999999929372
+       ],
+       [
+        1797339600000,
+        21300.000000014126
+       ],
+       [
+        1797343200000,
+        21600.000000098884
+       ],
+       [
+        1797346800000,
+        21600.000000098884
+       ],
+       [
+        1797350400000,
+        21899.999999830492
+       ],
+       [
+        1797354000000,
+        21899.999999830492
+       ],
+       [
+        1797357600000,
+        21899.999999830492
+       ],
+       [
+        1797361200000,
+        14399.99999983049
+       ],
+       [
+        1797364800000,
+        14399.99999983049
+       ],
+       [
+        1797368400000,
+        14200.000000127133
+       ],
+       [
+        1797372000000,
+        14200.000000127133
+       ],
+       [
+        1797375600000,
+        21600.000000098884
+       ],
+       [
+        1797379200000,
+        21600.000000098884
+       ],
+       [
+        1797382800000,
+        21899.999999830492
+       ],
+       [
+        1797386400000,
+        21899.999999830492
+       ],
+       [
+        1797390000000,
+        21899.999999830492
+       ],
+       [
+        1797393600000,
+        21899.999999830492
+       ],
+       [
+        1797397200000,
+        21899.999999830492
+       ],
+       [
+        1797400800000,
+        21899.999999830492
+       ],
+       [
+        1797404400000,
+        14599.999999886993
+       ],
+       [
+        1797408000000,
+        7099.9999998869935
+       ],
+       [
+        1797411600000,
+        6999.999999858742
+       ],
+       [
+        1797415200000,
+        6899.99999983049
+       ],
+       [
+        1797418800000,
+        6899.99999983049
+       ],
+       [
+        1797422400000,
+        13800.000000014126
+       ],
+       [
+        1797426000000,
+        20999.999999929372
+       ],
+       [
+        1797429600000,
+        21300.000000014126
+       ],
+       [
+        1797433200000,
+        21600.000000098884
+       ],
+       [
+        1797436800000,
+        21600.000000098884
+       ],
+       [
+        1797440400000,
+        21600.000000098884
+       ],
+       [
+        1797444000000,
+        21899.999999830492
+       ],
+       [
+        1797447600000,
+        14599.999999886993
+       ],
+       [
+        1797451200000,
+        14399.99999983049
+       ],
+       [
+        1797454800000,
+        14200.000000127133
+       ],
+       [
+        1797458400000,
+        14399.99999983049
+       ],
+       [
+        1797462000000,
+        21600.000000098884
+       ],
+       [
+        1797465600000,
+        21600.000000098884
+       ],
+       [
+        1797469200000,
+        21899.999999830492
+       ],
+       [
+        1797472800000,
+        21899.999999830492
+       ],
+       [
+        1797476400000,
+        22199.999999915246
+       ],
+       [
+        1797480000000,
+        22199.999999915246
+       ],
+       [
+        1797483600000,
+        14599.999999886993
+       ],
+       [
+        1797487200000,
+        14399.99999983049
+       ],
+       [
+        1797490800000,
+        7099.9999998869935
+       ],
+       [
+        1797494400000,
+        6999.999999858742
+       ],
+       [
+        1797498000000,
+        6899.99999983049
+       ],
+       [
+        1797501600000,
+        6899.99999983049
+       ],
+       [
+        1797505200000,
+        13800.000000014126
+       ],
+       [
+        1797508800000,
+        20999.999999929372
+       ],
+       [
+        1797512400000,
+        21300.000000014126
+       ],
+       [
+        1797516000000,
+        21600.000000098884
+       ],
+       [
+        1797519600000,
+        21899.999999830492
+       ],
+       [
+        1797523200000,
+        14200.000000127133
+       ],
+       [
+        1797526800000,
+        14200.000000127133
+       ],
+       [
+        1797530400000,
+        14200.000000127133
+       ],
+       [
+        1797534000000,
+        14200.000000127133
+       ],
+       [
+        1797537600000,
+        14000.000000070631
+       ],
+       [
+        1797541200000,
+        14000.000000070631
+       ],
+       [
+        1797544800000,
+        14000.000000070631
+       ],
+       [
+        1797548400000,
+        21300.000000014126
+       ],
+       [
+        1797552000000,
+        21600.000000098884
+       ],
+       [
+        1797555600000,
+        21700.000000127133
+       ],
+       [
+        1797559200000,
+        21899.999999830492
+       ],
+       [
+        1797562800000,
+        14399.99999983049
+       ],
+       [
+        1797566400000,
+        14399.99999983049
+       ],
+       [
+        1797570000000,
+        14200.000000127133
+       ],
+       [
+        1797573600000,
+        14200.000000127133
+       ],
+       [
+        1797577200000,
+        6999.999999858742
+       ],
+       [
+        1797580800000,
+        6899.99999983049
+       ],
+       [
+        1797584400000,
+        6899.99999983049
+       ],
+       [
+        1797588000000,
+        6800.000000155384
+       ],
+       [
+        1797591600000,
+        13800.000000014126
+       ],
+       [
+        1797595200000,
+        20999.999999929372
+       ],
+       [
+        1797598800000,
+        21300.000000014126
+       ],
+       [
+        1797602400000,
+        21300.00000001413
+       ],
+       [
+        1797606000000,
+        21600.000000098888
+       ],
+       [
+        1797609600000,
+        21600.000000098888
+       ],
+       [
+        1797613200000,
+        14399.999999830492
+       ],
+       [
+        1797616800000,
+        14200.000000127135
+       ],
+       [
+        1797620400000,
+        14000.000000070633
+       ],
+       [
+        1797624000000,
+        14000.000000070633
+       ],
+       [
+        1797627600000,
+        14000.000000070633
+       ],
+       [
+        1797631200000,
+        14000.000000070633
+       ],
+       [
+        1797634800000,
+        14000.000000070633
+       ],
+       [
+        1797638400000,
+        21300.00000001413
+       ],
+       [
+        1797642000000,
+        21600.000000098888
+       ],
+       [
+        1797645600000,
+        21600.000000098888
+       ],
+       [
+        1797649200000,
+        14399.999999830492
+       ],
+       [
+        1797652800000,
+        14200.000000127135
+       ],
+       [
+        1797656400000,
+        14200.000000127135
+       ],
+       [
+        1797660000000,
+        14200.000000127135
+       ],
+       [
+        1797663600000,
+        14000.000000070633
+       ],
+       [
+        1797667200000,
+        14000.000000070633
+       ],
+       [
+        1797670800000,
+        14000.000000070633
+       ],
+       [
+        1797674400000,
+        14000.000000070633
+       ],
+       [
+        1797678000000,
+        13900.00000004238
+       ],
+       [
+        1797681600000,
+        14000.000000070633
+       ],
+       [
+        1797685200000,
+        14000.000000070633
+       ],
+       [
+        1797688800000,
+        21300.00000001413
+       ],
+       [
+        1797692400000,
+        21600.000000098888
+       ],
+       [
+        1797696000000,
+        21600.000000098888
+       ],
+       [
+        1797699600000,
+        21600.000000098888
+       ],
+       [
+        1797703200000,
+        14399.999999830492
+       ],
+       [
+        1797706800000,
+        14200.000000127135
+       ],
+       [
+        1797710400000,
+        6999.999999858743
+       ],
+       [
+        1797714000000,
+        6899.999999830491
+       ],
+       [
+        1797717600000,
+        6899.999999830491
+       ],
+       [
+        1797721200000,
+        6800.000000155384
+       ],
+       [
+        1797724800000,
+        13800.000000014126
+       ],
+       [
+        1797728400000,
+        13800.000000014126
+       ],
+       [
+        1797732000000,
+        13800.000000014126
+       ],
+       [
+        1797735600000,
+        14000.000000070633
+       ],
+       [
+        1797739200000,
+        14000.000000070633
+       ],
+       [
+        1797742800000,
+        14000.000000070633
+       ],
+       [
+        1797746400000,
+        14000.000000070633
+       ],
+       [
+        1797750000000,
+        6899.999999830491
+       ],
+       [
+        1797753600000,
+        6899.999999830491
+       ],
+       [
+        1797757200000,
+        6899.999999830491
+       ],
+       [
+        1797760800000,
+        13800.000000014126
+       ],
+       [
+        1797764400000,
+        14000.000000070633
+       ],
+       [
+        1797768000000,
+        14000.000000070633
+       ],
+       [
+        1797771600000,
+        21300.00000001413
+       ],
+       [
+        1797775200000,
+        21600.000000098888
+       ],
+       [
+        1797778800000,
+        21600.000000098888
+       ],
+       [
+        1797782400000,
+        21899.999999830496
+       ],
+       [
+        1797786000000,
+        21899.999999830496
+       ],
+       [
+        1797789600000,
+        14399.999999830492
+       ],
+       [
+        1797793200000,
+        6999.999999858743
+       ],
+       [
+        1797796800000,
+        6999.999999858743
+       ],
+       [
+        1797800400000,
+        6899.999999830491
+       ],
+       [
+        1797804000000,
+        6899.999999830491
+       ],
+       [
+        1797807600000,
+        6899.999999830491
+       ],
+       [
+        1797811200000,
+        13800
+       ],
+       [
+        1797814800000,
+        13800.000000014126
+       ],
+       [
+        1797818400000,
+        14000.000000070633
+       ],
+       [
+        1797822000000,
+        14000.000000070633
+       ],
+       [
+        1797825600000,
+        14000.000000070633
+       ],
+       [
+        1797829200000,
+        14000.000000070633
+       ],
+       [
+        1797832800000,
+        6899.999999830491
+       ],
+       [
+        1797836400000,
+        6899.999999830491
+       ],
+       [
+        1797840000000,
+        6899.999999830491
+       ],
+       [
+        1797843600000,
+        6899.999999830491
+       ],
+       [
+        1797847200000,
+        13800.000000014126
+       ],
+       [
+        1797850800000,
+        14000.000000070633
+       ],
+       [
+        1797854400000,
+        14000.000000070633
+       ]
+      ]
+     },
+     "spillway": {
+      "name": "ASHT1-CHEATHAM.Flow-Spillway.Ave.1Hour.1Hour.man-rev",
+      "units": "cfs",
+      "values": [
+       [
+        1797087600000,
+        0
+       ],
+       [
+        1797091200000,
+        0
+       ],
+       [
+        1797094800000,
+        0
+       ],
+       [
+        1797098400000,
+        0
+       ],
+       [
+        1797102000000,
+        0
+       ],
+       [
+        1797105600000,
+        0
+       ],
+       [
+        1797109200000,
+        0
+       ],
+       [
+        1797112800000,
+        0
+       ],
+       [
+        1797116400000,
+        0
+       ],
+       [
+        1797120000000,
+        0
+       ],
+       [
+        1797123600000,
+        0
+       ],
+       [
+        1797127200000,
+        0
+       ],
+       [
+        1797130800000,
+        0
+       ],
+       [
+        1797134400000,
+        0
+       ],
+       [
+        1797138000000,
+        0
+       ],
+       [
+        1797141600000,
+        0
+       ],
+       [
+        1797145200000,
+        0
+       ],
+       [
+        1797148800000,
+        0
+       ],
+       [
+        1797152400000,
+        0
+       ],
+       [
+        1797156000000,
+        0
+       ],
+       [
+        1797159600000,
+        0
+       ],
+       [
+        1797163200000,
+        0
+       ],
+       [
+        1797166800000,
+        0
+       ],
+       [
+        1797170400000,
+        0
+       ],
+       [
+        1797174000000,
+        0
+       ],
+       [
+        1797177600000,
+        0
+       ],
+       [
+        1797181200000,
+        0
+       ],
+       [
+        1797184800000,
+        0
+       ],
+       [
+        1797188400000,
+        0
+       ],
+       [
+        1797192000000,
+        0
+       ],
+       [
+        1797195600000,
+        0
+       ],
+       [
+        1797199200000,
+        0
+       ],
+       [
+        1797202800000,
+        0
+       ],
+       [
+        1797206400000,
+        0
+       ],
+       [
+        1797210000000,
+        0
+       ],
+       [
+        1797213600000,
+        0
+       ],
+       [
+        1797217200000,
+        0
+       ],
+       [
+        1797220800000,
+        0
+       ],
+       [
+        1797224400000,
+        0
+       ],
+       [
+        1797228000000,
+        0
+       ],
+       [
+        1797231600000,
+        0
+       ],
+       [
+        1797235200000,
+        0
+       ],
+       [
+        1797238800000,
+        0
+       ],
+       [
+        1797242400000,
+        0
+       ],
+       [
+        1797246000000,
+        0
+       ],
+       [
+        1797249600000,
+        0
+       ],
+       [
+        1797253200000,
+        0
+       ],
+       [
+        1797256800000,
+        0
+       ],
+       [
+        1797260400000,
+        0
+       ],
+       [
+        1797264000000,
+        0
+       ],
+       [
+        1797267600000,
+        0
+       ],
+       [
+        1797271200000,
+        0
+       ],
+       [
+        1797274800000,
+        0
+       ],
+       [
+        1797278400000,
+        0
+       ],
+       [
+        1797282000000,
+        0
+       ],
+       [
+        1797285600000,
+        0
+       ],
+       [
+        1797289200000,
+        0
+       ],
+       [
+        1797292800000,
+        0
+       ],
+       [
+        1797296400000,
+        0
+       ],
+       [
+        1797300000000,
+        0
+       ],
+       [
+        1797303600000,
+        0
+       ],
+       [
+        1797307200000,
+        0
+       ],
+       [
+        1797310800000,
+        0
+       ],
+       [
+        1797314400000,
+        0
+       ],
+       [
+        1797318000000,
+        0
+       ],
+       [
+        1797321600000,
+        0
+       ],
+       [
+        1797325200000,
+        0
+       ],
+       [
+        1797328800000,
+        0
+       ],
+       [
+        1797332400000,
+        0
+       ],
+       [
+        1797336000000,
+        0
+       ],
+       [
+        1797339600000,
+        0
+       ],
+       [
+        1797343200000,
+        0
+       ],
+       [
+        1797346800000,
+        0
+       ],
+       [
+        1797350400000,
+        0
+       ],
+       [
+        1797354000000,
+        0
+       ],
+       [
+        1797357600000,
+        0
+       ],
+       [
+        1797361200000,
+        0
+       ],
+       [
+        1797364800000,
+        0
+       ],
+       [
+        1797368400000,
+        0
+       ],
+       [
+        1797372000000,
+        0
+       ],
+       [
+        1797375600000,
+        0
+       ],
+       [
+        1797379200000,
+        0
+       ],
+       [
+        1797382800000,
+        0
+       ],
+       [
+        1797386400000,
+        0
+       ],
+       [
+        1797390000000,
+        0
+       ],
+       [
+        1797393600000,
+        0
+       ],
+       [
+        1797397200000,
+        0
+       ],
+       [
+        1797400800000,
+        0
+       ],
+       [
+        1797404400000,
+        0
+       ],
+       [
+        1797408000000,
+        0
+       ],
+       [
+        1797411600000,
+        0
+       ],
+       [
+        1797415200000,
+        0
+       ],
+       [
+        1797418800000,
+        0
+       ],
+       [
+        1797422400000,
+        0
+       ],
+       [
+        1797426000000,
+        0
+       ],
+       [
+        1797429600000,
+        0
+       ],
+       [
+        1797433200000,
+        0
+       ],
+       [
+        1797436800000,
+        0
+       ],
+       [
+        1797440400000,
+        0
+       ],
+       [
+        1797444000000,
+        0
+       ],
+       [
+        1797447600000,
+        0
+       ],
+       [
+        1797451200000,
+        0
+       ],
+       [
+        1797454800000,
+        0
+       ],
+       [
+        1797458400000,
+        0
+       ],
+       [
+        1797462000000,
+        0
+       ],
+       [
+        1797465600000,
+        0
+       ],
+       [
+        1797469200000,
+        0
+       ],
+       [
+        1797472800000,
+        0
+       ],
+       [
+        1797476400000,
+        0
+       ],
+       [
+        1797480000000,
+        0
+       ],
+       [
+        1797483600000,
+        0
+       ],
+       [
+        1797487200000,
+        0
+       ],
+       [
+        1797490800000,
+        0
+       ],
+       [
+        1797494400000,
+        0
+       ],
+       [
+        1797498000000,
+        0
+       ],
+       [
+        1797501600000,
+        0
+       ],
+       [
+        1797505200000,
+        0
+       ],
+       [
+        1797508800000,
+        0
+       ],
+       [
+        1797512400000,
+        0
+       ],
+       [
+        1797516000000,
+        0
+       ],
+       [
+        1797519600000,
+        0
+       ],
+       [
+        1797523200000,
+        0
+       ],
+       [
+        1797526800000,
+        0
+       ],
+       [
+        1797530400000,
+        0
+       ],
+       [
+        1797534000000,
+        0
+       ],
+       [
+        1797537600000,
+        0
+       ],
+       [
+        1797541200000,
+        0
+       ],
+       [
+        1797544800000,
+        0
+       ],
+       [
+        1797548400000,
+        0
+       ],
+       [
+        1797552000000,
+        0
+       ],
+       [
+        1797555600000,
+        0
+       ],
+       [
+        1797559200000,
+        0
+       ],
+       [
+        1797562800000,
+        0
+       ],
+       [
+        1797566400000,
+        0
+       ],
+       [
+        1797570000000,
+        0
+       ],
+       [
+        1797573600000,
+        0
+       ],
+       [
+        1797577200000,
+        0
+       ],
+       [
+        1797580800000,
+        0
+       ],
+       [
+        1797584400000,
+        0
+       ],
+       [
+        1797588000000,
+        0
+       ],
+       [
+        1797591600000,
+        0
+       ],
+       [
+        1797595200000,
+        0
+       ],
+       [
+        1797598800000,
+        0
+       ],
+       [
+        1797602400000,
+        0
+       ],
+       [
+        1797606000000,
+        0
+       ],
+       [
+        1797609600000,
+        0
+       ],
+       [
+        1797613200000,
+        0
+       ],
+       [
+        1797616800000,
+        0
+       ],
+       [
+        1797620400000,
+        0
+       ],
+       [
+        1797624000000,
+        0
+       ],
+       [
+        1797627600000,
+        0
+       ],
+       [
+        1797631200000,
+        0
+       ],
+       [
+        1797634800000,
+        0
+       ],
+       [
+        1797638400000,
+        0
+       ],
+       [
+        1797642000000,
+        0
+       ],
+       [
+        1797645600000,
+        0
+       ],
+       [
+        1797649200000,
+        0
+       ],
+       [
+        1797652800000,
+        0
+       ],
+       [
+        1797656400000,
+        0
+       ],
+       [
+        1797660000000,
+        0
+       ],
+       [
+        1797663600000,
+        0
+       ],
+       [
+        1797667200000,
+        0
+       ],
+       [
+        1797670800000,
+        0
+       ],
+       [
+        1797674400000,
+        0
+       ],
+       [
+        1797678000000,
+        0
+       ],
+       [
+        1797681600000,
+        0
+       ],
+       [
+        1797685200000,
+        0
+       ],
+       [
+        1797688800000,
+        0
+       ],
+       [
+        1797692400000,
+        0
+       ],
+       [
+        1797696000000,
+        0
+       ],
+       [
+        1797699600000,
+        0
+       ],
+       [
+        1797703200000,
+        0
+       ],
+       [
+        1797706800000,
+        0
+       ],
+       [
+        1797710400000,
+        0
+       ],
+       [
+        1797714000000,
+        0
+       ],
+       [
+        1797717600000,
+        0
+       ],
+       [
+        1797721200000,
+        0
+       ],
+       [
+        1797724800000,
+        0
+       ],
+       [
+        1797728400000,
+        0
+       ],
+       [
+        1797732000000,
+        0
+       ],
+       [
+        1797735600000,
+        0
+       ],
+       [
+        1797739200000,
+        0
+       ],
+       [
+        1797742800000,
+        0
+       ],
+       [
+        1797746400000,
+        0
+       ],
+       [
+        1797750000000,
+        0
+       ],
+       [
+        1797753600000,
+        0
+       ],
+       [
+        1797757200000,
+        0
+       ],
+       [
+        1797760800000,
+        0
+       ],
+       [
+        1797764400000,
+        0
+       ],
+       [
+        1797768000000,
+        0
+       ],
+       [
+        1797771600000,
+        0
+       ],
+       [
+        1797775200000,
+        0
+       ],
+       [
+        1797778800000,
+        0
+       ],
+       [
+        1797782400000,
+        0
+       ],
+       [
+        1797786000000,
+        0
+       ],
+       [
+        1797789600000,
+        0
+       ],
+       [
+        1797793200000,
+        0
+       ],
+       [
+        1797796800000,
+        0
+       ],
+       [
+        1797800400000,
+        0
+       ],
+       [
+        1797804000000,
+        0
+       ],
+       [
+        1797807600000,
+        0
+       ],
+       [
+        1797811200000,
+        0
+       ],
+       [
+        1797814800000,
+        0
+       ],
+       [
+        1797818400000,
+        0
+       ],
+       [
+        1797822000000,
+        0
+       ],
+       [
+        1797825600000,
+        0
+       ],
+       [
+        1797829200000,
+        0
+       ],
+       [
+        1797832800000,
+        0
+       ],
+       [
+        1797836400000,
+        0
+       ],
+       [
+        1797840000000,
+        0
+       ],
+       [
+        1797843600000,
+        0
+       ],
+       [
+        1797847200000,
+        0
+       ],
+       [
+        1797850800000,
+        0
+       ],
+       [
+        1797854400000,
+        0
+       ]
+      ]
+     },
+     "inflow": {
+      "name": "CHPT1-CHEATHAM.Flow-In.Ave.1Hour.1Hour.man-rev",
+      "units": "cfs",
+      "values": [
+       [
+        1797087600000,
+        17892.973507300874
+       ],
+       [
+        1797091200000,
+        15412.828505460793
+       ],
+       [
+        1797094800000,
+        36478.661570055476
+       ],
+       [
+        1797098400000,
+        13617.79470151751
+       ],
+       [
+        1797102000000,
+        26694.874179766863
+       ],
+       [
+        1797105600000,
+        19573.23179133266
+       ],
+       [
+        1797109200000,
+        14276.000000092103
+       ],
+       [
+        1797112800000,
+        17720.821194300086
+       ],
+       [
+        1797116400000,
+        12443.589402989792
+       ],
+       [
+        1797120000000,
+        14200.000000127133
+       ],
+       [
+        1797123600000,
+        -11267.95365831191
+       ],
+       [
+        1797127200000,
+        37033.33776286766
+       ],
+       [
+        1797130800000,
+        74.35761134767024
+       ],
+       [
+        1797134400000,
+        38434.13536975775
+       ],
+       [
+        1797138000000,
+        17903.096862670172
+       ],
+       [
+        1797141600000,
+        12401.548431250154
+       ],
+       [
+        1797145200000,
+        -1587.7205556195072
+       ],
+       [
+        1797148800000,
+        13083.07526150142
+       ],
+       [
+        1797152400000,
+        14916.924738639842
+       ],
+       [
+        1797156000000,
+        12366.150522988888
+       ],
+       [
+        1797159600000,
+        14200.000000127133
+       ],
+       [
+        1797163200000,
+        14200.000000127133
+       ],
+       [
+        1797166800000,
+        7781.526830138256
+       ],
+       [
+        1797170400000,
+        11449.225784419854
+       ],
+       [
+        1797174000000,
+        13283.075261552818
+       ],
+       [
+        1797177600000,
+        9615.376307281607
+       ],
+       [
+        1797181200000,
+        12404.869962986875
+       ],
+       [
+        1797184800000,
+        8052.562910159033
+       ],
+       [
+        1797188400000,
+        17712.821194396707
+       ],
+       [
+        1797192000000,
+        13321.794701556086
+       ],
+       [
+        1797195600000,
+        8930.768208724976
+       ],
+       [
+        1797199200000,
+        18591.026492963
+       ],
+       [
+        1797202800000,
+        -8258.980151176029
+       ],
+       [
+        1797206400000,
+        16330.768208696725
+       ],
+       [
+        1797210000000,
+        22303.847686931178
+       ],
+       [
+        1797213600000,
+        22303.847686936107
+       ],
+       [
+        1797217200000,
+        15278.205298396606
+       ],
+       [
+        1797220800000,
+        18591.026492963
+       ],
+       [
+        1797224400000,
+        21225.642388661527
+       ],
+       [
+        1797228000000,
+        19469.231791529288
+       ],
+       [
+        1797231600000,
+        21225.642388661527
+       ],
+       [
+        1797235200000,
+        16033.849477270309
+       ],
+       [
+        1797238800000,
+        15116.924738696169
+       ],
+       [
+        1797242400000,
+        15116.924738696169
+       ],
+       [
+        1797246000000,
+        15116.924738696343
+       ],
+       [
+        1797249600000,
+        -4939.756156925973
+       ],
+       [
+        1797253200000,
+        9605.125819893941
+       ],
+       [
+        1797256800000,
+        8879.862309339655
+       ],
+       [
+        1797260400000,
+        5400.602968634994
+       ],
+       [
+        1797264000000,
+        26359.57792178266
+       ],
+       [
+        1797267600000,
+        19439.819109215077
+       ],
+       [
+        1797271200000,
+        16079.939702956985
+       ],
+       [
+        1797274800000,
+        22227.37679293019
+       ],
+       [
+        1797278400000,
+        22303.847686931003
+       ],
+       [
+        1797282000000,
+        22982.052985798866
+       ],
+       [
+        1797285600000,
+        19469.231791529288
+       ],
+       [
+        1797289200000,
+        -355.13246407552015
+       ],
+       [
+        1797292800000,
+        16630.768208428337
+       ],
+       [
+        1797296400000,
+        22778.205298391676
+       ],
+       [
+        1797300000000,
+        21021.794701269308
+       ],
+       [
+        1797303600000,
+        18801.88514665455
+       ],
+       [
+        1797307200000,
+        39075.042018751046
+       ],
+       [
+        1797310800000,
+        23182.052985502225
+       ],
+       [
+        1797314400000,
+        23860.25828436498
+       ],
+       [
+        1797318000000,
+        40771.33756692952
+       ],
+       [
+        1797321600000,
+        21670.795816979844
+       ],
+       [
+        1797325200000,
+        26056.926934289964
+       ],
+       [
+        1797328800000,
+        23220.001964576877
+       ],
+       [
+        1797332400000,
+        2279.9986131351834
+       ],
+       [
+        1797336000000,
+        -1080.002658250939
+       ],
+       [
+        1797339600000,
+        6586.128805889765
+       ],
+       [
+        1797343200000,
+        12430.752614397446
+       ],
+       [
+        1797346800000,
+        12430.752614402727
+       ],
+       [
+        1797350400000,
+        6389.718324146367
+       ],
+       [
+        1797354000000,
+        16630.768208428508
+       ],
+       [
+        1797357600000,
+        14874.357611295924
+       ],
+       [
+        1797361200000,
+        35786.682685457185
+       ],
+       [
+        1797364800000,
+        23569.247385531755
+       ],
+       [
+        1797368400000,
+        24286.172124397606
+       ],
+       [
+        1797372000000,
+        23369.24738582329
+       ],
+       [
+        1797375600000,
+        1427.6557515632217
+       ],
+       [
+        1797379200000,
+        17932.301045817287
+       ],
+       [
+        1797382800000,
+        20066.15052269225
+       ],
+       [
+        1797386400000,
+        17315.376306979862
+       ],
+       [
+        1797390000000,
+        18232.30104555418
+       ],
+       [
+        1797393600000,
+        17431.53462698879
+       ],
+       [
+        1797397200000,
+        17508.97350699463
+       ],
+       [
+        1797400800000,
+        19265.38410412686
+       ],
+       [
+        1797404400000,
+        38931.05410124594
+       ],
+       [
+        1797408000000,
+        40195.4413424122
+       ],
+       [
+        1797411600000,
+        26200.002311321827
+       ],
+       [
+        1797415200000,
+        23220.001964571067
+       ],
+       [
+        1797418800000,
+        22499.578384022363
+       ],
+       [
+        1797422400000,
+        -1799.578384177747
+       ],
+       [
+        1797426000000,
+        -1080.0026582507608
+       ],
+       [
+        1797429600000,
+        11699.998844279942
+       ],
+       [
+        1797433200000,
+        9421.526136670624
+       ],
+       [
+        1797436800000,
+        14264.602091540974
+       ],
+       [
+        1797440400000,
+        19766.150522955533
+       ],
+       [
+        1797444000000,
+        19149.225784123213
+       ],
+       [
+        1797447600000,
+        3596.9031370473117
+       ],
+       [
+        1797451200000,
+        30904.645294089838
+       ],
+       [
+        1797454800000,
+        18784.623692977944
+       ],
+       [
+        1797458400000,
+        -11273.892680130299
+       ],
+       [
+        1797462000000,
+        20683.075261529848
+       ],
+       [
+        1797465600000,
+        21600.000000098884
+       ],
+       [
+        1797469200000,
+        1236.6448527531365
+       ],
+       [
+        1797472800000,
+        17508.97350699956
+       ],
+       [
+        1797476400000,
+        12539.741715677395
+       ],
+       [
+        1797480000000,
+        13417.947014243513
+       ],
+       [
+        1797483600000,
+        38311.54306119873
+       ],
+       [
+        1797487200000,
+        21425.642388364882
+       ],
+       [
+        1797490800000,
+        37281.07749268712
+       ],
+       [
+        1797494400000,
+        23504.64529411809
+       ],
+       [
+        1797498000000,
+        25096.926818717846
+       ],
+       [
+        1797501600000,
+        18420.001386709253
+       ],
+       [
+        1797505200000,
+        2279.9986131353603
+       ],
+       [
+        1797508800000,
+        969.2237039037685
+       ],
+       [
+        1797512400000,
+        8463.053660031268
+       ],
+       [
+        1797516000000,
+        9679.978398690166
+       ],
+       [
+        1797519600000,
+        13647.677352703371
+       ],
+       [
+        1797523200000,
+        27036.94634010489
+       ],
+       [
+        1797526800000,
+        23369.247385828574
+       ],
+       [
+        1797530400000,
+        16033.84947726538
+       ],
+       [
+        1797534000000,
+        15116.924738696169
+       ],
+       [
+        1797537600000,
+        15833.849477213982
+       ],
+       [
+        1797541200000,
+        14916.924738639842
+       ],
+       [
+        1797544800000,
+        22252.322647197572
+       ],
+       [
+        1797548400000,
+        5712.279444323986
+       ],
+       [
+        1797552000000,
+        5095.354705844642
+       ],
+       [
+        1797555600000,
+        14364.602091569224
+       ],
+       [
+        1797559200000,
+        13725.116232704277
+       ],
+       [
+        1797562800000,
+        33577.980629791105
+       ],
+       [
+        1797566400000,
+        19901.548431250158
+       ],
+       [
+        1797570000000,
+        24286.172124397606
+       ],
+       [
+        1797573600000,
+        20618.47317011601
+       ],
+       [
+        1797577200000,
+        35498.47582803285
+       ],
+       [
+        1797580800000,
+        20340.001617854192
+       ],
+       [
+        1797584400000,
+        26435.409460324976
+       ],
+       [
+        1797588000000,
+        19902.90049364844
+       ],
+       [
+        1797591600000,
+        697.0995065210686
+       ],
+       [
+        1797595200000,
+        -4295.410154004327
+       ],
+       [
+        1797598800000,
+        -3660.003004888693
+       ],
+       [
+        1797602400000,
+        11915.375729296577
+       ],
+       [
+        1797606000000,
+        7846.128921552098
+       ],
+       [
+        1797609600000,
+        17015.376307248076
+       ],
+       [
+        1797613200000,
+        32738.494771228085
+       ],
+       [
+        1797616800000,
+        28384.624848711945
+       ],
+       [
+        1797620400000,
+        30320.001964816845
+       ],
+       [
+        1797624000000,
+        23600.001155799182
+       ],
+       [
+        1797627600000,
+        17840.00046236543
+       ],
+       [
+        1797631200000,
+        13039.999884498515
+       ],
+       [
+        1797634800000,
+        14000.000000070631
+       ],
+       [
+        1797638400000,
+        -7500.003467183317
+       ],
+       [
+        1797642000000,
+        79.9772429561582
+       ],
+       [
+        1797645600000,
+        5095.354705839534
+       ],
+       [
+        1797649200000,
+        23569.247385531755
+       ],
+       [
+        1797652800000,
+        20618.47317011601
+       ],
+       [
+        1797656400000,
+        25203.096862966817
+       ],
+       [
+        1797660000000,
+        20833.85005513212
+       ],
+       [
+        1797663600000,
+        33200.0023115339
+       ],
+       [
+        1797667200000,
+        27440.001618094153
+       ],
+       [
+        1797670800000,
+        15920.000231220673
+       ],
+       [
+        1797674400000,
+        12079.999768920592
+       ],
+       [
+        1797678000000,
+        8139.999306602821
+       ],
+       [
+        1797681600000,
+        12079.999768926224
+       ],
+       [
+        1797685200000,
+        2479.9986131913365
+       ],
+       [
+        1797688800000,
+        -9776.948535854064
+       ],
+       [
+        1797692400000,
+        13347.67735297194
+       ],
+       [
+        1797696000000,
+        17932.301045817287
+       ],
+       [
+        1797699600000,
+        21600.000000098884
+       ],
+       [
+        1797703200000,
+        38240.04320264774
+       ],
+       [
+        1797706800000,
+        21836.9255477133
+       ],
+       [
+        1797710400000,
+        27160.00242689429
+       ],
+       [
+        1797714000000,
+        13620.000808842342
+       ],
+       [
+        1797717600000,
+        10740.000462119655
+       ],
+       [
+        1797721200000,
+        7760.000115733311
+       ],
+       [
+        1797724800000,
+        -10200.002889316227
+       ],
+       [
+        1797728400000,
+        8999.999422147033
+       ],
+       [
+        1797732000000,
+        7079.9991910022745
+       ],
+       [
+        1797735600000,
+        5618.451221928632
+       ],
+       [
+        1797739200000,
+        13083.07526150142
+       ],
+       [
+        1797742800000,
+        15833.849477208878
+       ],
+       [
+        1797746400000,
+        14000.000000070631
+       ],
+       [
+        1797750000000,
+        23004.625079559883
+       ],
+       [
+        1797753600000,
+        5939.999884258198
+       ],
+       [
+        1797757200000,
+        12660.00069327005
+       ],
+       [
+        1797760800000,
+        -19941.571997560288
+       ],
+       [
+        1797764400000,
+        11249.225784363352
+       ],
+       [
+        1797768000000,
+        6664.602091507439
+       ],
+       [
+        1797771600000,
+        -551.3159656479381
+       ],
+       [
+        1797775200000,
+        15452.562910125676
+       ],
+       [
+        1797778800000,
+        16330.7682086969
+       ],
+       [
+        1797782400000,
+        17508.97350699956
+       ],
+       [
+        1797786000000,
+        21021.794701264374
+       ],
+       [
+        1797789600000,
+        45601.81872970688
+       ],
+       [
+        1797793200000,
+        38175.44111123919
+       ],
+       [
+        1797796800000,
+        13547.699300857388
+       ],
+       [
+        1797800400000,
+        14580.000924414633
+       ],
+       [
+        1797804000000,
+        11700.000577697581
+       ],
+       [
+        1797807600000,
+        6899.99999983049
+       ],
+       [
+        1797811200000,
+        -10729.249234855593
+       ],
+       [
+        1797814800000,
+        9215.376307163497
+       ],
+       [
+        1797818400000,
+        6664.602091512721
+       ],
+       [
+        1797822000000,
+        12166.150522927104
+       ],
+       [
+        1797825600000,
+        13083.075261501597
+       ],
+       [
+        1797829200000,
+        12166.150522932385
+       ],
+       [
+        1797832800000,
+        26155.419509797117
+       ],
+       [
+        1797836400000,
+        13318.473169819366
+       ],
+       [
+        1797840000000,
+        13620.000808847622
+       ],
+       [
+        1797843600000,
+        5939.99988425274
+       ],
+       [
+        1797847200000,
+        -9381.570726253642
+       ],
+       [
+        1797850800000,
+        6664.602091512721
+       ],
+       [
+        1797854400000,
+        10332.301045789034
+       ]
+      ]
+     }
+    },
+    "forecast": {
+     "flow": [
+      [
+       1797087600000,
+       14400.000000000002
+      ],
+      [
+       1797091200000,
+       14400.000000000002
+      ],
+      [
+       1797094800000,
+       14400.000000000002
+      ],
+      [
+       1797098400000,
+       21600.000000000004
+      ],
+      [
+       1797102000000,
+       21600.000000000004
+      ],
+      [
+       1797105600000,
+       21600.000000000004
+      ],
+      [
+       1797109200000,
+       21600.000000000004
+      ],
+      [
+       1797112800000,
+       21600.000000000004
+      ],
+      [
+       1797116400000,
+       21600.000000000004
+      ],
+      [
+       1797120000000,
+       21600.000000000004
+      ],
+      [
+       1797123600000,
+       21600.000000000004
+      ],
+      [
+       1797127200000,
+       21600.000000000004
+      ],
+      [
+       1797130800000,
+       14400.000000000002
+      ],
+      [
+       1797134400000,
+       14400.000000000002
+      ],
+      [
+       1797138000000,
+       14400.000000000002
+      ],
+      [
+       1797141600000,
+       14400.000000000002
+      ],
+      [
+       1797145200000,
+       7200.000000000001
+      ],
+      [
+       1797148800000,
+       7200.000000000001
+      ],
+      [
+       1797152400000,
+       7200.000000000001
+      ],
+      [
+       1797156000000,
+       7200.000000000001
+      ],
+      [
+       1797159600000,
+       7200.000000000001
+      ],
+      [
+       1797163200000,
+       7200.000000000001
+      ],
+      [
+       1797166800000,
+       7200.000000000001
+      ],
+      [
+       1797170400000,
+       14400.000000000002
+      ],
+      [
+       1797174000000,
+       14400.000000000002
+      ],
+      [
+       1797177600000,
+       14400.000000000002
+      ],
+      [
+       1797181200000,
+       14400.000000000002
+      ],
+      [
+       1797184800000,
+       21600.000000000004
+      ],
+      [
+       1797188400000,
+       21600.000000000004
+      ],
+      [
+       1797192000000,
+       21600.000000000004
+      ],
+      [
+       1797195600000,
+       21600.000000000004
+      ],
+      [
+       1797199200000,
+       21600.000000000004
+      ],
+      [
+       1797202800000,
+       21600.000000000004
+      ],
+      [
+       1797206400000,
+       21600.000000000004
+      ],
+      [
+       1797210000000,
+       21600.000000000004
+      ],
+      [
+       1797213600000,
+       21600.000000000004
+      ],
+      [
+       1797217200000,
+       14400.000000000002
+      ],
+      [
+       1797220800000,
+       14400.000000000002
+      ],
+      [
+       1797224400000,
+       14400.000000000002
+      ],
+      [
+       1797228000000,
+       14400.000000000002
+      ],
+      [
+       1797231600000,
+       7200.000000000001
+      ],
+      [
+       1797235200000,
+       7200.000000000001
+      ],
+      [
+       1797238800000,
+       14400.000000000002
+      ],
+      [
+       1797242400000,
+       14400.000000000002
+      ],
+      [
+       1797246000000,
+       14400.000000000002
+      ],
+      [
+       1797249600000,
+       21600.000000098888
+      ],
+      [
+       1797253200000,
+       21899.999999830496
+      ],
+      [
+       1797256800000,
+       21899.999999830496
+      ],
+      [
+       1797260400000,
+       22199.99999991525
+      ],
+      [
+       1797264000000,
+       14599.999999886993
+      ],
+      [
+       1797267600000,
+       14399.999999830492
+      ],
+      [
+       1797271200000,
+       14399.999999830492
+      ],
+      [
+       1797274800000,
+       14399.999999830492
+      ],
+      [
+       1797278400000,
+       14399.999999830492
+      ],
+      [
+       1797282000000,
+       14200.000000127135
+      ],
+      [
+       1797285600000,
+       14200.000000127135
+      ],
+      [
+       1797289200000,
+       21600.000000098888
+      ],
+      [
+       1797292800000,
+       21899.999999830496
+      ],
+      [
+       1797296400000,
+       21899.999999830496
+      ],
+      [
+       1797300000000,
+       21899.999999830496
+      ],
+      [
+       1797303600000,
+       22199.99999991525
+      ],
+      [
+       1797307200000,
+       14599.999999886993
+      ],
+      [
+       1797310800000,
+       14399.999999830492
+      ],
+      [
+       1797314400000,
+       14200.000000127135
+      ],
+      [
+       1797318000000,
+       6999.999999858743
+      ],
+      [
+       1797321600000,
+       6999.999999858743
+      ],
+      [
+       1797325200000,
+       6899.999999830491
+      ],
+      [
+       1797328800000,
+       6899.999999830491
+      ],
+      [
+       1797332400000,
+       13800.000000014126
+      ],
+      [
+       1797336000000,
+       20999.999999929376
+      ],
+      [
+       1797339600000,
+       21300.00000001413
+      ],
+      [
+       1797343200000,
+       21600.000000098888
+      ],
+      [
+       1797346800000,
+       21600.000000098888
+      ],
+      [
+       1797350400000,
+       21899.999999830496
+      ],
+      [
+       1797354000000,
+       21899.999999830496
+      ],
+      [
+       1797357600000,
+       21899.999999830496
+      ],
+      [
+       1797361200000,
+       14399.999999830492
+      ],
+      [
+       1797364800000,
+       14399.999999830492
+      ],
+      [
+       1797368400000,
+       14200.000000127135
+      ],
+      [
+       1797372000000,
+       14200.000000127135
+      ],
+      [
+       1797375600000,
+       21600.000000098888
+      ],
+      [
+       1797379200000,
+       21600.000000098888
+      ],
+      [
+       1797382800000,
+       21899.999999830496
+      ],
+      [
+       1797386400000,
+       21899.999999830496
+      ],
+      [
+       1797390000000,
+       21899.999999830496
+      ],
+      [
+       1797393600000,
+       21899.999999830496
+      ],
+      [
+       1797397200000,
+       21899.999999830496
+      ],
+      [
+       1797400800000,
+       21899.999999830496
+      ],
+      [
+       1797404400000,
+       14599.999999886993
+      ],
+      [
+       1797408000000,
+       7099.9999998869935
+      ],
+      [
+       1797411600000,
+       6999.999999858743
+      ],
+      [
+       1797415200000,
+       6899.999999830491
+      ],
+      [
+       1797418800000,
+       6899.999999830491
+      ],
+      [
+       1797422400000,
+       13800.000000014126
+      ],
+      [
+       1797426000000,
+       20999.999999929376
+      ],
+      [
+       1797429600000,
+       21300.00000001413
+      ],
+      [
+       1797433200000,
+       21600.000000098888
+      ],
+      [
+       1797436800000,
+       21600.000000098888
+      ],
+      [
+       1797440400000,
+       21600.000000098888
+      ],
+      [
+       1797444000000,
+       21899.999999830496
+      ],
+      [
+       1797447600000,
+       14599.999999886993
+      ],
+      [
+       1797451200000,
+       14399.999999830492
+      ],
+      [
+       1797454800000,
+       14200.000000127135
+      ],
+      [
+       1797458400000,
+       14399.999999830492
+      ],
+      [
+       1797462000000,
+       21600.000000098888
+      ],
+      [
+       1797465600000,
+       21600.000000098888
+      ],
+      [
+       1797469200000,
+       21899.999999830496
+      ],
+      [
+       1797472800000,
+       21899.999999830496
+      ],
+      [
+       1797476400000,
+       22199.99999991525
+      ],
+      [
+       1797480000000,
+       22199.99999991525
+      ],
+      [
+       1797483600000,
+       14599.999999886993
+      ],
+      [
+       1797487200000,
+       14399.999999830492
+      ],
+      [
+       1797490800000,
+       7099.9999998869935
+      ],
+      [
+       1797494400000,
+       6999.999999858743
+      ],
+      [
+       1797498000000,
+       6899.999999830491
+      ],
+      [
+       1797501600000,
+       6899.999999830491
+      ],
+      [
+       1797505200000,
+       13800.000000014126
+      ],
+      [
+       1797508800000,
+       20999.999999929376
+      ],
+      [
+       1797512400000,
+       21300.00000001413
+      ],
+      [
+       1797516000000,
+       21600.000000098888
+      ],
+      [
+       1797519600000,
+       21899.999999830496
+      ],
+      [
+       1797523200000,
+       14200.000000127135
+      ],
+      [
+       1797526800000,
+       14200.000000127135
+      ],
+      [
+       1797530400000,
+       14200.000000127135
+      ],
+      [
+       1797534000000,
+       14200.000000127135
+      ],
+      [
+       1797537600000,
+       14000.000000070633
+      ],
+      [
+       1797541200000,
+       14000.000000070633
+      ],
+      [
+       1797544800000,
+       14000.000000070633
+      ],
+      [
+       1797548400000,
+       21300.00000001413
+      ],
+      [
+       1797552000000,
+       21600.000000098888
+      ],
+      [
+       1797555600000,
+       21700.000000127133
+      ],
+      [
+       1797559200000,
+       21899.999999830496
+      ],
+      [
+       1797562800000,
+       14399.999999830492
+      ],
+      [
+       1797566400000,
+       14399.999999830492
+      ],
+      [
+       1797570000000,
+       14200.000000127135
+      ],
+      [
+       1797573600000,
+       14200.000000127135
+      ],
+      [
+       1797577200000,
+       6999.999999858743
+      ],
+      [
+       1797580800000,
+       6899.999999830491
+      ],
+      [
+       1797584400000,
+       6899.999999830491
+      ],
+      [
+       1797588000000,
+       6800.000000155384
+      ],
+      [
+       1797591600000,
+       13800.000000014126
+      ],
+      [
+       1797595200000,
+       20999.999999929376
+      ],
+      [
+       1797598800000,
+       21300.00000001413
+      ],
+      [
+       1797602400000,
+       21300.00000001413
+      ],
+      [
+       1797606000000,
+       21600.000000098888
+      ],
+      [
+       1797609600000,
+       21600.000000098888
+      ],
+      [
+       1797613200000,
+       14399.999999830492
+      ],
+      [
+       1797616800000,
+       14200.000000127135
+      ],
+      [
+       1797620400000,
+       14000.000000070633
+      ],
+      [
+       1797624000000,
+       14000.000000070633
+      ],
+      [
+       1797627600000,
+       14000.000000070633
+      ],
+      [
+       1797631200000,
+       14000.000000070633
+      ],
+      [
+       1797634800000,
+       14000.000000070633
+      ],
+      [
+       1797638400000,
+       21300.00000001413
+      ],
+      [
+       1797642000000,
+       21600.000000098888
+      ],
+      [
+       1797645600000,
+       21600.000000098888
+      ],
+      [
+       1797649200000,
+       14399.999999830492
+      ],
+      [
+       1797652800000,
+       14200.000000127135
+      ],
+      [
+       1797656400000,
+       14200.000000127135
+      ],
+      [
+       1797660000000,
+       14200.000000127135
+      ],
+      [
+       1797663600000,
+       14000.000000070633
+      ],
+      [
+       1797667200000,
+       14000.000000070633
+      ],
+      [
+       1797670800000,
+       14000.000000070633
+      ],
+      [
+       1797674400000,
+       14000.000000070633
+      ],
+      [
+       1797678000000,
+       13900.00000004238
+      ],
+      [
+       1797681600000,
+       14000.000000070633
+      ],
+      [
+       1797685200000,
+       14000.000000070633
+      ],
+      [
+       1797688800000,
+       21300.00000001413
+      ],
+      [
+       1797692400000,
+       21600.000000098888
+      ],
+      [
+       1797696000000,
+       21600.000000098888
+      ],
+      [
+       1797699600000,
+       21600.000000098888
+      ],
+      [
+       1797703200000,
+       14399.999999830492
+      ],
+      [
+       1797706800000,
+       14200.000000127135
+      ],
+      [
+       1797710400000,
+       6999.999999858743
+      ],
+      [
+       1797714000000,
+       6899.999999830491
+      ],
+      [
+       1797717600000,
+       6899.999999830491
+      ],
+      [
+       1797721200000,
+       6800.000000155384
+      ],
+      [
+       1797724800000,
+       13800.000000014126
+      ],
+      [
+       1797728400000,
+       13800.000000014126
+      ],
+      [
+       1797732000000,
+       13800.000000014126
+      ],
+      [
+       1797735600000,
+       14000.000000070633
+      ],
+      [
+       1797739200000,
+       14000.000000070633
+      ],
+      [
+       1797742800000,
+       14000.000000070633
+      ],
+      [
+       1797746400000,
+       14000.000000070633
+      ],
+      [
+       1797750000000,
+       6899.999999830491
+      ],
+      [
+       1797753600000,
+       6899.999999830491
+      ],
+      [
+       1797757200000,
+       6899.999999830491
+      ],
+      [
+       1797760800000,
+       13800.000000014126
+      ],
+      [
+       1797764400000,
+       14000.000000070633
+      ],
+      [
+       1797768000000,
+       14000.000000070633
+      ],
+      [
+       1797771600000,
+       21333.333
+      ],
+      [
+       1797775200000,
+       21333.333
+      ],
+      [
+       1797778800000,
+       21333.333
+      ],
+      [
+       1797782400000,
+       21333.333
+      ],
+      [
+       1797786000000,
+       21333.333
+      ],
+      [
+       1797789600000,
+       14222.222
+      ],
+      [
+       1797793200000,
+       7111.111
+      ],
+      [
+       1797796800000,
+       7111.111
+      ],
+      [
+       1797800400000,
+       7111.111
+      ],
+      [
+       1797804000000,
+       7111.111
+      ],
+      [
+       1797807600000,
+       7111.111
+      ],
+      [
+       1797811200000,
+       14222.222
+      ],
+      [
+       1797814800000,
+       14222.222
+      ],
+      [
+       1797818400000,
+       14222.222
+      ],
+      [
+       1797822000000,
+       14222.222
+      ],
+      [
+       1797825600000,
+       14222.222
+      ],
+      [
+       1797829200000,
+       14222.222
+      ],
+      [
+       1797832800000,
+       7111.111
+      ],
+      [
+       1797836400000,
+       7024.390000000001
+      ],
+      [
+       1797840000000,
+       7024.390000000001
+      ],
+      [
+       1797843600000,
+       7024.390000000001
+      ],
+      [
+       1797847200000,
+       14048.780000000002
+      ],
+      [
+       1797850800000,
+       14048.780000000002
+      ],
+      [
+       1797854400000,
+       14048.780000000002
+      ],
+      [
+       1797858000000,
+       21073.171
+      ],
+      [
+       1797861600000,
+       21073.171
+      ],
+      [
+       1797865200000,
+       21073.171
+      ],
+      [
+       1797868800000,
+       21073.171
+      ],
+      [
+       1797872400000,
+       21073.171
+      ],
+      [
+       1797876000000,
+       14048.780000000002
+      ],
+      [
+       1797879600000,
+       7024.390000000001
+      ],
+      [
+       1797883200000,
+       7024.390000000001
+      ],
+      [
+       1797886800000,
+       7024.390000000001
+      ],
+      [
+       1797890400000,
+       7024.390000000001
+      ],
+      [
+       1797894000000,
+       7024.390000000001
+      ],
+      [
+       1797897600000,
+       14048.780000000002
+      ],
+      [
+       1797901200000,
+       14048.780000000002
+      ],
+      [
+       1797904800000,
+       14048.780000000002
+      ],
+      [
+       1797908400000,
+       14048.780000000002
+      ],
+      [
+       1797912000000,
+       14048.780000000002
+      ],
+      [
+       1797915600000,
+       14048.780000000002
+      ],
+      [
+       1797919200000,
+       7024.390000000001
+      ],
+      [
+       1797922800000,
+       7024.390000000001
+      ],
+      [
+       1797926400000,
+       7024.390000000001
+      ],
+      [
+       1797930000000,
+       7024.390000000001
+      ],
+      [
+       1797933600000,
+       14048.780000000002
+      ],
+      [
+       1797937200000,
+       14048.780000000002
+      ],
+      [
+       1797940800000,
+       14048.780000000002
+      ],
+      [
+       1797944400000,
+       21073.171
+      ],
+      [
+       1797948000000,
+       21073.171
+      ],
+      [
+       1797951600000,
+       21073.171
+      ],
+      [
+       1797955200000,
+       21073.171
+      ],
+      [
+       1797958800000,
+       21073.171
+      ],
+      [
+       1797962400000,
+       14048.780000000002
+      ],
+      [
+       1797966000000,
+       7024.390000000001
+      ],
+      [
+       1797969600000,
+       7024.390000000001
+      ],
+      [
+       1797973200000,
+       7024.390000000001
+      ],
+      [
+       1797976800000,
+       7024.390000000001
+      ],
+      [
+       1797980400000,
+       7024.390000000001
+      ],
+      [
+       1797984000000,
+       14048.780000000002
+      ],
+      [
+       1797987600000,
+       14048.780000000002
+      ],
+      [
+       1797991200000,
+       14048.780000000002
+      ],
+      [
+       1797994800000,
+       14048.780000000002
+      ],
+      [
+       1797998400000,
+       14048.780000000002
+      ],
+      [
+       1798002000000,
+       14048.780000000002
+      ],
+      [
+       1798005600000,
+       7024.390000000001
+      ],
+      [
+       1798009200000,
+       7024.390000000001
+      ],
+      [
+       1798012800000,
+       7024.390000000001
+      ],
+      [
+       1798016400000,
+       7024.390000000001
+      ],
+      [
+       1798020000000,
+       7024.390000000001
+      ],
+      [
+       1798023600000,
+       7024.390000000001
+      ],
+      [
+       1798027200000,
+       7024.390000000001
+      ],
+      [
+       1798030800000,
+       7024.390000000001
+      ],
+      [
+       1798034400000,
+       7024.390000000001
+      ],
+      [
+       1798038000000,
+       7024.390000000001
+      ],
+      [
+       1798041600000,
+       14048.780000000002
+      ],
+      [
+       1798045200000,
+       14048.780000000002
+      ],
+      [
+       1798048800000,
+       14048.780000000002
+      ],
+      [
+       1798052400000,
+       14048.780000000002
+      ],
+      [
+       1798056000000,
+       14048.780000000002
+      ],
+      [
+       1798059600000,
+       14048.780000000002
+      ],
+      [
+       1798063200000,
+       14048.780000000002
+      ],
+      [
+       1798066800000,
+       14048.780000000002
+      ],
+      [
+       1798070400000,
+       14048.780000000002
+      ],
+      [
+       1798074000000,
+       14048.780000000002
+      ],
+      [
+       1798077600000,
+       14048.780000000002
+      ],
+      [
+       1798081200000,
+       14048.780000000002
+      ],
+      [
+       1798084800000,
+       14048.780000000002
+      ],
+      [
+       1798088400000,
+       14048.780000000002
+      ],
+      [
+       1798092000000,
+       14048.780000000002
+      ],
+      [
+       1798095600000,
+       7024.390000000001
+      ],
+      [
+       1798099200000,
+       7024.390000000001
+      ],
+      [
+       1798102800000,
+       7024.390000000001
+      ],
+      [
+       1798106400000,
+       7024.390000000001
+      ],
+      [
+       1798110000000,
+       7024.390000000001
+      ],
+      [
+       1798113600000,
+       7024.390000000001
+      ],
+      [
+       1798117200000,
+       7024.390000000001
+      ],
+      [
+       1798120800000,
+       7024.390000000001
+      ],
+      [
+       1798124400000,
+       7024.390000000001
+      ],
+      [
+       1798128000000,
+       14048.780000000002
+      ],
+      [
+       1798131600000,
+       14048.780000000002
+      ],
+      [
+       1798135200000,
+       14048.780000000002
+      ],
+      [
+       1798138800000,
+       14048.780000000002
+      ],
+      [
+       1798142400000,
+       14048.780000000002
+      ],
+      [
+       1798146000000,
+       14048.780000000002
+      ],
+      [
+       1798149600000,
+       14048.780000000002
+      ],
+      [
+       1798153200000,
+       14048.780000000002
+      ],
+      [
+       1798156800000,
+       14048.780000000002
+      ],
+      [
+       1798160400000,
+       14048.780000000002
+      ],
+      [
+       1798164000000,
+       14048.780000000002
+      ],
+      [
+       1798167600000,
+       14048.780000000002
+      ],
+      [
+       1798171200000,
+       14048.780000000002
+      ],
+      [
+       1798174800000,
+       14048.780000000002
+      ],
+      [
+       1798178400000,
+       14048.780000000002
+      ],
+      [
+       1798182000000,
+       7024.390000000001
+      ],
+      [
+       1798185600000,
+       7024.390000000001
+      ],
+      [
+       1798189200000,
+       7024.390000000001
+      ],
+      [
+       1798192800000,
+       7024.390000000001
+      ],
+      [
+       1798196400000,
+       7024.390000000001
+      ],
+      [
+       1798200000000,
+       7024.390000000001
+      ],
+      [
+       1798203600000,
+       7024.390000000001
+      ],
+      [
+       1798207200000,
+       7024.390000000001
+      ]
+     ],
+     "spill": [
+      [
+       1797087600000,
+       0
+      ],
+      [
+       1797091200000,
+       0
+      ],
+      [
+       1797094800000,
+       0
+      ],
+      [
+       1797098400000,
+       0
+      ],
+      [
+       1797102000000,
+       0
+      ],
+      [
+       1797105600000,
+       0
+      ],
+      [
+       1797109200000,
+       0
+      ],
+      [
+       1797112800000,
+       0
+      ],
+      [
+       1797116400000,
+       0
+      ],
+      [
+       1797120000000,
+       0
+      ],
+      [
+       1797123600000,
+       0
+      ],
+      [
+       1797127200000,
+       0
+      ],
+      [
+       1797130800000,
+       0
+      ],
+      [
+       1797134400000,
+       0
+      ],
+      [
+       1797138000000,
+       0
+      ],
+      [
+       1797141600000,
+       0
+      ],
+      [
+       1797145200000,
+       0
+      ],
+      [
+       1797148800000,
+       0
+      ],
+      [
+       1797152400000,
+       0
+      ],
+      [
+       1797156000000,
+       0
+      ],
+      [
+       1797159600000,
+       0
+      ],
+      [
+       1797163200000,
+       0
+      ],
+      [
+       1797166800000,
+       0
+      ],
+      [
+       1797170400000,
+       0
+      ],
+      [
+       1797174000000,
+       0
+      ],
+      [
+       1797177600000,
+       0
+      ],
+      [
+       1797181200000,
+       0
+      ],
+      [
+       1797184800000,
+       0
+      ],
+      [
+       1797188400000,
+       0
+      ],
+      [
+       1797192000000,
+       0
+      ],
+      [
+       1797195600000,
+       0
+      ],
+      [
+       1797199200000,
+       0
+      ],
+      [
+       1797202800000,
+       0
+      ],
+      [
+       1797206400000,
+       0
+      ],
+      [
+       1797210000000,
+       0
+      ],
+      [
+       1797213600000,
+       0
+      ],
+      [
+       1797217200000,
+       0
+      ],
+      [
+       1797220800000,
+       0
+      ],
+      [
+       1797224400000,
+       0
+      ],
+      [
+       1797228000000,
+       0
+      ],
+      [
+       1797231600000,
+       0
+      ],
+      [
+       1797235200000,
+       0
+      ],
+      [
+       1797238800000,
+       0
+      ],
+      [
+       1797242400000,
+       0
+      ],
+      [
+       1797246000000,
+       0
+      ],
+      [
+       1797249600000,
+       0
+      ],
+      [
+       1797253200000,
+       0
+      ],
+      [
+       1797256800000,
+       0
+      ],
+      [
+       1797260400000,
+       0
+      ],
+      [
+       1797264000000,
+       0
+      ],
+      [
+       1797267600000,
+       0
+      ],
+      [
+       1797271200000,
+       0
+      ],
+      [
+       1797274800000,
+       0
+      ],
+      [
+       1797278400000,
+       0
+      ],
+      [
+       1797282000000,
+       0
+      ],
+      [
+       1797285600000,
+       0
+      ],
+      [
+       1797289200000,
+       0
+      ],
+      [
+       1797292800000,
+       0
+      ],
+      [
+       1797296400000,
+       0
+      ],
+      [
+       1797300000000,
+       0
+      ],
+      [
+       1797303600000,
+       0
+      ],
+      [
+       1797307200000,
+       0
+      ],
+      [
+       1797310800000,
+       0
+      ],
+      [
+       1797314400000,
+       0
+      ],
+      [
+       1797318000000,
+       0
+      ],
+      [
+       1797321600000,
+       0
+      ],
+      [
+       1797325200000,
+       0
+      ],
+      [
+       1797328800000,
+       0
+      ],
+      [
+       1797332400000,
+       0
+      ],
+      [
+       1797336000000,
+       0
+      ],
+      [
+       1797339600000,
+       0
+      ],
+      [
+       1797343200000,
+       0
+      ],
+      [
+       1797346800000,
+       0
+      ],
+      [
+       1797350400000,
+       0
+      ],
+      [
+       1797354000000,
+       0
+      ],
+      [
+       1797357600000,
+       0
+      ],
+      [
+       1797361200000,
+       0
+      ],
+      [
+       1797364800000,
+       0
+      ],
+      [
+       1797368400000,
+       0
+      ],
+      [
+       1797372000000,
+       0
+      ],
+      [
+       1797375600000,
+       0
+      ],
+      [
+       1797379200000,
+       0
+      ],
+      [
+       1797382800000,
+       0
+      ],
+      [
+       1797386400000,
+       0
+      ],
+      [
+       1797390000000,
+       0
+      ],
+      [
+       1797393600000,
+       0
+      ],
+      [
+       1797397200000,
+       0
+      ],
+      [
+       1797400800000,
+       0
+      ],
+      [
+       1797404400000,
+       0
+      ],
+      [
+       1797408000000,
+       0
+      ],
+      [
+       1797411600000,
+       0
+      ],
+      [
+       1797415200000,
+       0
+      ],
+      [
+       1797418800000,
+       0
+      ],
+      [
+       1797422400000,
+       0
+      ],
+      [
+       1797426000000,
+       0
+      ],
+      [
+       1797429600000,
+       0
+      ],
+      [
+       1797433200000,
+       0
+      ],
+      [
+       1797436800000,
+       0
+      ],
+      [
+       1797440400000,
+       0
+      ],
+      [
+       1797444000000,
+       0
+      ],
+      [
+       1797447600000,
+       0
+      ],
+      [
+       1797451200000,
+       0
+      ],
+      [
+       1797454800000,
+       0
+      ],
+      [
+       1797458400000,
+       0
+      ],
+      [
+       1797462000000,
+       0
+      ],
+      [
+       1797465600000,
+       0
+      ],
+      [
+       1797469200000,
+       0
+      ],
+      [
+       1797472800000,
+       0
+      ],
+      [
+       1797476400000,
+       0
+      ],
+      [
+       1797480000000,
+       0
+      ],
+      [
+       1797483600000,
+       0
+      ],
+      [
+       1797487200000,
+       0
+      ],
+      [
+       1797490800000,
+       0
+      ],
+      [
+       1797494400000,
+       0
+      ],
+      [
+       1797498000000,
+       0
+      ],
+      [
+       1797501600000,
+       0
+      ],
+      [
+       1797505200000,
+       0
+      ],
+      [
+       1797508800000,
+       0
+      ],
+      [
+       1797512400000,
+       0
+      ],
+      [
+       1797516000000,
+       0
+      ],
+      [
+       1797519600000,
+       0
+      ],
+      [
+       1797523200000,
+       0
+      ],
+      [
+       1797526800000,
+       0
+      ],
+      [
+       1797530400000,
+       0
+      ],
+      [
+       1797534000000,
+       0
+      ],
+      [
+       1797537600000,
+       0
+      ],
+      [
+       1797541200000,
+       0
+      ],
+      [
+       1797544800000,
+       0
+      ],
+      [
+       1797548400000,
+       0
+      ],
+      [
+       1797552000000,
+       0
+      ],
+      [
+       1797555600000,
+       0
+      ],
+      [
+       1797559200000,
+       0
+      ],
+      [
+       1797562800000,
+       0
+      ],
+      [
+       1797566400000,
+       0
+      ],
+      [
+       1797570000000,
+       0
+      ],
+      [
+       1797573600000,
+       0
+      ],
+      [
+       1797577200000,
+       0
+      ],
+      [
+       1797580800000,
+       0
+      ],
+      [
+       1797584400000,
+       0
+      ],
+      [
+       1797588000000,
+       0
+      ],
+      [
+       1797591600000,
+       0
+      ],
+      [
+       1797595200000,
+       0
+      ],
+      [
+       1797598800000,
+       0
+      ],
+      [
+       1797602400000,
+       0
+      ],
+      [
+       1797606000000,
+       0
+      ],
+      [
+       1797609600000,
+       0
+      ],
+      [
+       1797613200000,
+       0
+      ],
+      [
+       1797616800000,
+       0
+      ],
+      [
+       1797620400000,
+       0
+      ],
+      [
+       1797624000000,
+       0
+      ],
+      [
+       1797627600000,
+       0
+      ],
+      [
+       1797631200000,
+       0
+      ],
+      [
+       1797634800000,
+       0
+      ],
+      [
+       1797638400000,
+       0
+      ],
+      [
+       1797642000000,
+       0
+      ],
+      [
+       1797645600000,
+       0
+      ],
+      [
+       1797649200000,
+       0
+      ],
+      [
+       1797652800000,
+       0
+      ],
+      [
+       1797656400000,
+       0
+      ],
+      [
+       1797660000000,
+       0
+      ],
+      [
+       1797663600000,
+       0
+      ],
+      [
+       1797667200000,
+       0
+      ],
+      [
+       1797670800000,
+       0
+      ],
+      [
+       1797674400000,
+       0
+      ],
+      [
+       1797678000000,
+       0
+      ],
+      [
+       1797681600000,
+       0
+      ],
+      [
+       1797685200000,
+       0
+      ],
+      [
+       1797688800000,
+       0
+      ],
+      [
+       1797692400000,
+       0
+      ],
+      [
+       1797696000000,
+       0
+      ],
+      [
+       1797699600000,
+       0
+      ],
+      [
+       1797703200000,
+       0
+      ],
+      [
+       1797706800000,
+       0
+      ],
+      [
+       1797710400000,
+       0
+      ],
+      [
+       1797714000000,
+       0
+      ],
+      [
+       1797717600000,
+       0
+      ],
+      [
+       1797721200000,
+       0
+      ],
+      [
+       1797724800000,
+       0
+      ],
+      [
+       1797728400000,
+       0
+      ],
+      [
+       1797732000000,
+       0
+      ],
+      [
+       1797735600000,
+       0
+      ],
+      [
+       1797739200000,
+       0
+      ],
+      [
+       1797742800000,
+       0
+      ],
+      [
+       1797746400000,
+       0
+      ],
+      [
+       1797750000000,
+       0
+      ],
+      [
+       1797753600000,
+       0
+      ],
+      [
+       1797757200000,
+       0
+      ],
+      [
+       1797760800000,
+       0
+      ],
+      [
+       1797764400000,
+       0
+      ],
+      [
+       1797768000000,
+       0
+      ],
+      [
+       1797771600000,
+       0
+      ],
+      [
+       1797775200000,
+       0
+      ],
+      [
+       1797778800000,
+       0
+      ],
+      [
+       1797782400000,
+       0
+      ],
+      [
+       1797786000000,
+       0
+      ],
+      [
+       1797789600000,
+       0
+      ],
+      [
+       1797793200000,
+       0
+      ],
+      [
+       1797796800000,
+       0
+      ],
+      [
+       1797800400000,
+       0
+      ],
+      [
+       1797804000000,
+       0
+      ],
+      [
+       1797807600000,
+       0
+      ],
+      [
+       1797811200000,
+       0
+      ],
+      [
+       1797814800000,
+       0
+      ],
+      [
+       1797818400000,
+       0
+      ],
+      [
+       1797822000000,
+       0
+      ],
+      [
+       1797825600000,
+       0
+      ],
+      [
+       1797829200000,
+       0
+      ],
+      [
+       1797832800000,
+       0
+      ],
+      [
+       1797836400000,
+       0
+      ],
+      [
+       1797840000000,
+       0
+      ],
+      [
+       1797843600000,
+       0
+      ],
+      [
+       1797847200000,
+       0
+      ],
+      [
+       1797850800000,
+       0
+      ],
+      [
+       1797854400000,
+       0
+      ],
+      [
+       1797858000000,
+       0
+      ],
+      [
+       1797861600000,
+       0
+      ],
+      [
+       1797865200000,
+       0
+      ],
+      [
+       1797868800000,
+       0
+      ],
+      [
+       1797872400000,
+       0
+      ],
+      [
+       1797876000000,
+       0
+      ],
+      [
+       1797879600000,
+       0
+      ],
+      [
+       1797883200000,
+       0
+      ],
+      [
+       1797886800000,
+       0
+      ],
+      [
+       1797890400000,
+       0
+      ],
+      [
+       1797894000000,
+       0
+      ],
+      [
+       1797897600000,
+       0
+      ],
+      [
+       1797901200000,
+       0
+      ],
+      [
+       1797904800000,
+       0
+      ],
+      [
+       1797908400000,
+       0
+      ],
+      [
+       1797912000000,
+       0
+      ],
+      [
+       1797915600000,
+       0
+      ],
+      [
+       1797919200000,
+       0
+      ],
+      [
+       1797922800000,
+       0
+      ],
+      [
+       1797926400000,
+       0
+      ],
+      [
+       1797930000000,
+       0
+      ],
+      [
+       1797933600000,
+       0
+      ],
+      [
+       1797937200000,
+       0
+      ],
+      [
+       1797940800000,
+       0
+      ],
+      [
+       1797944400000,
+       0
+      ],
+      [
+       1797948000000,
+       0
+      ],
+      [
+       1797951600000,
+       0
+      ],
+      [
+       1797955200000,
+       0
+      ],
+      [
+       1797958800000,
+       0
+      ],
+      [
+       1797962400000,
+       0
+      ],
+      [
+       1797966000000,
+       0
+      ],
+      [
+       1797969600000,
+       0
+      ],
+      [
+       1797973200000,
+       0
+      ],
+      [
+       1797976800000,
+       0
+      ],
+      [
+       1797980400000,
+       0
+      ],
+      [
+       1797984000000,
+       0
+      ],
+      [
+       1797987600000,
+       0
+      ],
+      [
+       1797991200000,
+       0
+      ],
+      [
+       1797994800000,
+       0
+      ],
+      [
+       1797998400000,
+       0
+      ],
+      [
+       1798002000000,
+       0
+      ],
+      [
+       1798005600000,
+       0
+      ],
+      [
+       1798009200000,
+       0
+      ],
+      [
+       1798012800000,
+       0
+      ],
+      [
+       1798016400000,
+       0
+      ],
+      [
+       1798020000000,
+       0
+      ],
+      [
+       1798023600000,
+       0
+      ],
+      [
+       1798027200000,
+       0
+      ],
+      [
+       1798030800000,
+       0
+      ],
+      [
+       1798034400000,
+       0
+      ],
+      [
+       1798038000000,
+       0
+      ],
+      [
+       1798041600000,
+       0
+      ],
+      [
+       1798045200000,
+       0
+      ],
+      [
+       1798048800000,
+       0
+      ],
+      [
+       1798052400000,
+       0
+      ],
+      [
+       1798056000000,
+       0
+      ],
+      [
+       1798059600000,
+       0
+      ],
+      [
+       1798063200000,
+       0
+      ],
+      [
+       1798066800000,
+       0
+      ],
+      [
+       1798070400000,
+       0
+      ],
+      [
+       1798074000000,
+       0
+      ],
+      [
+       1798077600000,
+       0
+      ],
+      [
+       1798081200000,
+       0
+      ],
+      [
+       1798084800000,
+       0
+      ],
+      [
+       1798088400000,
+       0
+      ],
+      [
+       1798092000000,
+       0
+      ],
+      [
+       1798095600000,
+       0
+      ],
+      [
+       1798099200000,
+       0
+      ],
+      [
+       1798102800000,
+       0
+      ],
+      [
+       1798106400000,
+       0
+      ],
+      [
+       1798110000000,
+       0
+      ],
+      [
+       1798113600000,
+       0
+      ],
+      [
+       1798117200000,
+       0
+      ],
+      [
+       1798120800000,
+       0
+      ],
+      [
+       1798124400000,
+       0
+      ],
+      [
+       1798128000000,
+       0
+      ],
+      [
+       1798131600000,
+       0
+      ],
+      [
+       1798135200000,
+       0
+      ],
+      [
+       1798138800000,
+       0
+      ],
+      [
+       1798142400000,
+       0
+      ],
+      [
+       1798146000000,
+       0
+      ],
+      [
+       1798149600000,
+       0
+      ],
+      [
+       1798153200000,
+       0
+      ],
+      [
+       1798156800000,
+       0
+      ],
+      [
+       1798160400000,
+       0
+      ],
+      [
+       1798164000000,
+       0
+      ],
+      [
+       1798167600000,
+       0
+      ],
+      [
+       1798171200000,
+       0
+      ],
+      [
+       1798174800000,
+       0
+      ],
+      [
+       1798178400000,
+       0
+      ],
+      [
+       1798182000000,
+       0
+      ],
+      [
+       1798185600000,
+       0
+      ],
+      [
+       1798189200000,
+       0
+      ],
+      [
+       1798192800000,
+       0
+      ],
+      [
+       1798196400000,
+       0
+      ],
+      [
+       1798200000000,
+       0
+      ],
+      [
+       1798203600000,
+       0
+      ],
+      [
+       1798207200000,
+       0
+      ]
+     ],
+     "gen_mw": [
+      [
+       1797087600000,
+       36
+      ],
+      [
+       1797091200000,
+       36
+      ],
+      [
+       1797094800000,
+       24
+      ],
+      [
+       1797098400000,
+       24
+      ],
+      [
+       1797102000000,
+       24
+      ],
+      [
+       1797105600000,
+       24
+      ],
+      [
+       1797109200000,
+       24
+      ],
+      [
+       1797112800000,
+       24
+      ],
+      [
+       1797116400000,
+       24
+      ],
+      [
+       1797120000000,
+       24
+      ],
+      [
+       1797123600000,
+       24
+      ],
+      [
+       1797127200000,
+       24
+      ],
+      [
+       1797130800000,
+       12
+      ],
+      [
+       1797134400000,
+       12
+      ],
+      [
+       1797138000000,
+       12
+      ],
+      [
+       1797141600000,
+       12
+      ],
+      [
+       1797145200000,
+       24
+      ],
+      [
+       1797148800000,
+       24
+      ],
+      [
+       1797152400000,
+       24
+      ],
+      [
+       1797156000000,
+       24
+      ],
+      [
+       1797159600000,
+       24
+      ],
+      [
+       1797163200000,
+       24
+      ],
+      [
+       1797166800000,
+       24
+      ],
+      [
+       1797170400000,
+       24
+      ],
+      [
+       1797174000000,
+       24
+      ],
+      [
+       1797177600000,
+       24
+      ],
+      [
+       1797181200000,
+       24
+      ],
+      [
+       1797184800000,
+       24
+      ],
+      [
+       1797188400000,
+       24
+      ],
+      [
+       1797192000000,
+       24
+      ],
+      [
+       1797195600000,
+       24
+      ],
+      [
+       1797199200000,
+       24
+      ],
+      [
+       1797202800000,
+       36
+      ],
+      [
+       1797206400000,
+       36
+      ],
+      [
+       1797210000000,
+       24
+      ],
+      [
+       1797213600000,
+       24
+      ],
+      [
+       1797217200000,
+       24
+      ],
+      [
+       1797220800000,
+       24
+      ],
+      [
+       1797224400000,
+       24
+      ],
+      [
+       1797228000000,
+       24
+      ],
+      [
+       1797231600000,
+       24
+      ],
+      [
+       1797235200000,
+       24
+      ],
+      [
+       1797238800000,
+       24
+      ],
+      [
+       1797242400000,
+       24
+      ],
+      [
+       1797246000000,
+       24
+      ],
+      [
+       1797249600000,
+       36
+      ],
+      [
+       1797253200000,
+       36
+      ],
+      [
+       1797256800000,
+       36
+      ],
+      [
+       1797260400000,
+       36
+      ],
+      [
+       1797264000000,
+       24
+      ],
+      [
+       1797267600000,
+       24
+      ],
+      [
+       1797271200000,
+       24
+      ],
+      [
+       1797274800000,
+       24
+      ],
+      [
+       1797278400000,
+       24
+      ],
+      [
+       1797282000000,
+       24
+      ],
+      [
+       1797285600000,
+       24
+      ],
+      [
+       1797289200000,
+       36
+      ],
+      [
+       1797292800000,
+       36
+      ],
+      [
+       1797296400000,
+       36
+      ],
+      [
+       1797300000000,
+       36
+      ],
+      [
+       1797303600000,
+       36
+      ],
+      [
+       1797307200000,
+       24
+      ],
+      [
+       1797310800000,
+       24
+      ],
+      [
+       1797314400000,
+       24
+      ],
+      [
+       1797318000000,
+       12
+      ],
+      [
+       1797321600000,
+       12
+      ],
+      [
+       1797325200000,
+       12
+      ],
+      [
+       1797328800000,
+       12
+      ],
+      [
+       1797332400000,
+       24
+      ],
+      [
+       1797336000000,
+       36
+      ],
+      [
+       1797339600000,
+       36
+      ],
+      [
+       1797343200000,
+       36
+      ],
+      [
+       1797346800000,
+       36
+      ],
+      [
+       1797350400000,
+       36
+      ],
+      [
+       1797354000000,
+       36
+      ],
+      [
+       1797357600000,
+       36
+      ],
+      [
+       1797361200000,
+       24
+      ],
+      [
+       1797364800000,
+       24
+      ],
+      [
+       1797368400000,
+       24
+      ],
+      [
+       1797372000000,
+       24
+      ],
+      [
+       1797375600000,
+       36
+      ],
+      [
+       1797379200000,
+       36
+      ],
+      [
+       1797382800000,
+       36
+      ],
+      [
+       1797386400000,
+       36
+      ],
+      [
+       1797390000000,
+       36
+      ],
+      [
+       1797393600000,
+       36
+      ],
+      [
+       1797397200000,
+       36
+      ],
+      [
+       1797400800000,
+       36
+      ],
+      [
+       1797404400000,
+       36
+      ],
+      [
+       1797408000000,
+       36
+      ],
+      [
+       1797411600000,
+       36
+      ],
+      [
+       1797415200000,
+       36
+      ],
+      [
+       1797418800000,
+       36
+      ],
+      [
+       1797422400000,
+       36
+      ],
+      [
+       1797426000000,
+       36
+      ],
+      [
+       1797429600000,
+       36
+      ],
+      [
+       1797433200000,
+       36
+      ],
+      [
+       1797436800000,
+       24
+      ],
+      [
+       1797440400000,
+       24
+      ],
+      [
+       1797444000000,
+       12
+      ],
+      [
+       1797447600000,
+       12
+      ],
+      [
+       1797451200000,
+       12
+      ],
+      [
+       1797454800000,
+       12
+      ],
+      [
+       1797458400000,
+       12
+      ],
+      [
+       1797462000000,
+       24
+      ],
+      [
+       1797465600000,
+       36
+      ],
+      [
+       1797469200000,
+       36
+      ],
+      [
+       1797472800000,
+       36
+      ],
+      [
+       1797476400000,
+       36
+      ],
+      [
+       1797480000000,
+       36
+      ],
+      [
+       1797483600000,
+       24
+      ],
+      [
+       1797487200000,
+       24
+      ],
+      [
+       1797490800000,
+       12
+      ],
+      [
+       1797494400000,
+       12
+      ],
+      [
+       1797498000000,
+       12
+      ],
+      [
+       1797501600000,
+       12
+      ],
+      [
+       1797505200000,
+       24
+      ],
+      [
+       1797508800000,
+       36
+      ],
+      [
+       1797512400000,
+       36
+      ],
+      [
+       1797516000000,
+       36
+      ],
+      [
+       1797519600000,
+       36
+      ],
+      [
+       1797523200000,
+       24
+      ],
+      [
+       1797526800000,
+       24
+      ],
+      [
+       1797530400000,
+       24
+      ],
+      [
+       1797534000000,
+       24
+      ],
+      [
+       1797537600000,
+       24
+      ],
+      [
+       1797541200000,
+       24
+      ],
+      [
+       1797544800000,
+       24
+      ],
+      [
+       1797548400000,
+       36
+      ],
+      [
+       1797552000000,
+       36
+      ],
+      [
+       1797555600000,
+       36
+      ],
+      [
+       1797559200000,
+       36
+      ],
+      [
+       1797562800000,
+       24
+      ],
+      [
+       1797566400000,
+       24
+      ],
+      [
+       1797570000000,
+       24
+      ],
+      [
+       1797573600000,
+       24
+      ],
+      [
+       1797577200000,
+       12
+      ],
+      [
+       1797580800000,
+       12
+      ],
+      [
+       1797584400000,
+       12
+      ],
+      [
+       1797588000000,
+       12
+      ],
+      [
+       1797591600000,
+       24
+      ],
+      [
+       1797595200000,
+       36
+      ],
+      [
+       1797598800000,
+       36
+      ],
+      [
+       1797602400000,
+       36
+      ],
+      [
+       1797606000000,
+       36
+      ],
+      [
+       1797609600000,
+       36
+      ],
+      [
+       1797613200000,
+       24
+      ],
+      [
+       1797616800000,
+       24
+      ],
+      [
+       1797620400000,
+       24
+      ],
+      [
+       1797624000000,
+       24
+      ],
+      [
+       1797627600000,
+       24
+      ],
+      [
+       1797631200000,
+       24
+      ],
+      [
+       1797634800000,
+       24
+      ],
+      [
+       1797638400000,
+       36
+      ],
+      [
+       1797642000000,
+       36
+      ],
+      [
+       1797645600000,
+       36
+      ],
+      [
+       1797649200000,
+       24
+      ],
+      [
+       1797652800000,
+       24
+      ],
+      [
+       1797656400000,
+       24
+      ],
+      [
+       1797660000000,
+       24
+      ],
+      [
+       1797663600000,
+       24
+      ],
+      [
+       1797667200000,
+       24
+      ],
+      [
+       1797670800000,
+       24
+      ],
+      [
+       1797674400000,
+       24
+      ],
+      [
+       1797678000000,
+       24
+      ],
+      [
+       1797681600000,
+       24
+      ],
+      [
+       1797685200000,
+       24
+      ],
+      [
+       1797688800000,
+       36
+      ],
+      [
+       1797692400000,
+       36
+      ],
+      [
+       1797696000000,
+       36
+      ],
+      [
+       1797699600000,
+       36
+      ],
+      [
+       1797703200000,
+       24
+      ],
+      [
+       1797706800000,
+       24
+      ],
+      [
+       1797710400000,
+       12
+      ],
+      [
+       1797714000000,
+       12
+      ],
+      [
+       1797717600000,
+       12
+      ],
+      [
+       1797721200000,
+       12
+      ],
+      [
+       1797724800000,
+       24
+      ],
+      [
+       1797728400000,
+       24
+      ],
+      [
+       1797732000000,
+       24
+      ],
+      [
+       1797735600000,
+       24
+      ],
+      [
+       1797739200000,
+       24
+      ],
+      [
+       1797742800000,
+       24
+      ],
+      [
+       1797746400000,
+       24
+      ],
+      [
+       1797750000000,
+       12
+      ],
+      [
+       1797753600000,
+       12
+      ],
+      [
+       1797757200000,
+       12
+      ],
+      [
+       1797760800000,
+       24
+      ],
+      [
+       1797764400000,
+       24
+      ],
+      [
+       1797768000000,
+       24
+      ],
+      [
+       1797771600000,
+       36
+      ],
+      [
+       1797775200000,
+       36
+      ],
+      [
+       1797778800000,
+       36
+      ],
+      [
+       1797782400000,
+       36
+      ],
+      [
+       1797786000000,
+       36
+      ],
+      [
+       1797789600000,
+       24
+      ],
+      [
+       1797793200000,
+       12
+      ],
+      [
+       1797796800000,
+       12
+      ],
+      [
+       1797800400000,
+       12
+      ],
+      [
+       1797804000000,
+       12
+      ],
+      [
+       1797807600000,
+       12
+      ],
+      [
+       1797811200000,
+       24
+      ],
+      [
+       1797814800000,
+       24
+      ],
+      [
+       1797818400000,
+       24
+      ],
+      [
+       1797822000000,
+       24
+      ],
+      [
+       1797825600000,
+       24
+      ],
+      [
+       1797829200000,
+       24
+      ],
+      [
+       1797832800000,
+       12
+      ],
+      [
+       1797836400000,
+       12
+      ],
+      [
+       1797840000000,
+       12
+      ],
+      [
+       1797843600000,
+       12
+      ],
+      [
+       1797847200000,
+       24
+      ],
+      [
+       1797850800000,
+       24
+      ],
+      [
+       1797854400000,
+       24
+      ],
+      [
+       1797858000000,
+       36
+      ],
+      [
+       1797861600000,
+       36
+      ],
+      [
+       1797865200000,
+       36
+      ],
+      [
+       1797868800000,
+       36
+      ],
+      [
+       1797872400000,
+       36
+      ],
+      [
+       1797876000000,
+       24
+      ],
+      [
+       1797879600000,
+       12
+      ],
+      [
+       1797883200000,
+       12
+      ],
+      [
+       1797886800000,
+       12
+      ],
+      [
+       1797890400000,
+       12
+      ],
+      [
+       1797894000000,
+       24
+      ],
+      [
+       1797897600000,
+       24
+      ],
+      [
+       1797901200000,
+       24
+      ],
+      [
+       1797904800000,
+       24
+      ],
+      [
+       1797908400000,
+       24
+      ],
+      [
+       1797912000000,
+       24
+      ],
+      [
+       1797915600000,
+       12
+      ],
+      [
+       1797919200000,
+       12
+      ],
+      [
+       1797922800000,
+       12
+      ],
+      [
+       1797926400000,
+       12
+      ],
+      [
+       1797930000000,
+       12
+      ],
+      [
+       1797933600000,
+       12
+      ],
+      [
+       1797937200000,
+       24
+      ],
+      [
+       1797940800000,
+       24
+      ],
+      [
+       1797944400000,
+       36
+      ],
+      [
+       1797948000000,
+       36
+      ],
+      [
+       1797951600000,
+       36
+      ],
+      [
+       1797955200000,
+       36
+      ],
+      [
+       1797958800000,
+       36
+      ],
+      [
+       1797962400000,
+       24
+      ],
+      [
+       1797966000000,
+       12
+      ],
+      [
+       1797969600000,
+       12
+      ],
+      [
+       1797973200000,
+       12
+      ],
+      [
+       1797976800000,
+       12
+      ],
+      [
+       1797980400000,
+       12
+      ],
+      [
+       1797984000000,
+       24
+      ],
+      [
+       1797987600000,
+       24
+      ],
+      [
+       1797991200000,
+       24
+      ],
+      [
+       1797994800000,
+       24
+      ],
+      [
+       1797998400000,
+       24
+      ],
+      [
+       1798002000000,
+       24
+      ],
+      [
+       1798005600000,
+       24
+      ]
+     ]
+    },
+    "dam": {
+     "pool_ft": 385.19,
+     "pool_time": "2026-12-21T06:00-06:00",
+     "pool_change_24h_ft": -0.01,
+     "pool_change_7d_ft": 0.44,
+     "tailwater_ft": 356.81,
+     "tailwater_time": "2026-12-21T06:00-06:00",
+     "tailwater_change_24h_ft": -0.34,
+     "tailwater_24h_min_ft": 355.48,
+     "tailwater_24h_max_ft": 359.49,
+     "discharge_cfs": 14000,
+     "discharge_time": "2026-12-21T06:00-06:00",
+     "discharge_24h_avg_cfs": 12933,
+     "turbine_cfs": 14000,
+     "turbine_time": "2026-12-21T06:00-06:00",
+     "turbine_24h_avg_cfs": 12933,
+     "spillway_cfs": 0,
+     "spillway_time": "2026-12-21T06:00-06:00",
+     "spillway_24h_avg_cfs": 0,
+     "inflow_cfs": 10332,
+     "inflow_time": "2026-12-21T06:00-06:00",
+     "inflow_24h_avg_cfs": 12895,
+     "head_ft": 28.38,
+     "trend_24h": "Steady",
+     "gauges": {
+      "ashland": {
+       "site": "03431790",
+       "site_name": "Cumberland River at Ashland City, TN",
+       "lat": 36.27055556,
+       "lon": -87.0761111,
+       "distance_mi": 8.8,
+       "gage_height_ft": 17.37,
+       "gage_height_time": "2026-12-21T08:00-06:00",
+       "gage_change_24h_ft": -0.17
+      },
+      "bordeaux": {
+       "site": "03431514",
+       "site_name": "Cumberland River Near Bordeaux, TN",
+       "lat": 36.1889717,
+       "lon": -86.8283959,
+       "distance_mi": 23.7,
+       "water_temp_f": 49.8,
+       "water_temp_time": "2026-12-21T07:45-06:00",
+       "water_temp_change_24h_f": -0.4,
+       "gage_height_ft": 16.42,
+       "gage_height_time": "2026-12-21T07:45-06:00",
+       "gage_change_24h_ft": -0.06,
+       "elevation_ft": 385.44
+      },
+      "below": {
+       "site": "03435000",
+       "site_name": "Cumberland River Below Cheatham Dam, TN",
+       "lat": 36.32290298,
+       "lon": -87.2282645,
+       "distance_mi": 0.4
+      }
+     },
+     "water_temp_f": 49.8,
+     "water_temp_time": "2026-12-21T07:45-06:00",
+     "water_temp_change_24h_f": -0.4,
+     "water_temp_source": "USGS 03431514 Cumberland River near Bordeaux, TN (upriver)",
+     "water_temp_distance_mi": 23.7,
+     "dam_temp_note": "The USACE Cheatham tailwater temperature sensor last reported in October 2025.",
+     "preschedule": [
+      {
+       "date": "2026-12-21",
+       "label": "21Dec2026",
+       "hours": [
+        {
+         "hour": "0100",
+         "mw": 12
+        },
+        {
+         "hour": "0200",
+         "mw": 12
+        },
+        {
+         "hour": "0300",
+         "mw": 12
+        },
+        {
+         "hour": "0400",
+         "mw": 24
+        },
+        {
+         "hour": "0500",
+         "mw": 24
+        },
+        {
+         "hour": "0600",
+         "mw": 24
+        },
+        {
+         "hour": "0700",
+         "mw": 36
+        },
+        {
+         "hour": "0800",
+         "mw": 36
+        },
+        {
+         "hour": "0900",
+         "mw": 36
+        },
+        {
+         "hour": "1000",
+         "mw": 36
+        },
+        {
+         "hour": "1100",
+         "mw": 36
+        },
+        {
+         "hour": "1200",
+         "mw": 24
+        },
+        {
+         "hour": "1300",
+         "mw": 12
+        },
+        {
+         "hour": "1400",
+         "mw": 12
+        },
+        {
+         "hour": "1500",
+         "mw": 12
+        },
+        {
+         "hour": "1600",
+         "mw": 12
+        },
+        {
+         "hour": "1700",
+         "mw": 24
+        },
+        {
+         "hour": "1800",
+         "mw": 24
+        },
+        {
+         "hour": "1900",
+         "mw": 24
+        },
+        {
+         "hour": "2000",
+         "mw": 24
+        },
+        {
+         "hour": "2100",
+         "mw": 24
+        },
+        {
+         "hour": "2200",
+         "mw": 24
+        },
+        {
+         "hour": "2300",
+         "mw": 12
+        },
+        {
+         "hour": "2400",
+         "mw": 12
+        }
+       ],
+       "total_mw": 528
+      },
+      {
+       "date": "2026-12-22",
+       "label": "22Dec2026",
+       "hours": [
+        {
+         "hour": "0100",
+         "mw": 12
+        },
+        {
+         "hour": "0200",
+         "mw": 12
+        },
+        {
+         "hour": "0300",
+         "mw": 12
+        },
+        {
+         "hour": "0400",
+         "mw": 12
+        },
+        {
+         "hour": "0500",
+         "mw": 24
+        },
+        {
+         "hour": "0600",
+         "mw": 24
+        },
+        {
+         "hour": "0700",
+         "mw": 36
+        },
+        {
+         "hour": "0800",
+         "mw": 36
+        },
+        {
+         "hour": "0900",
+         "mw": 36
+        },
+        {
+         "hour": "1000",
+         "mw": 36
+        },
+        {
+         "hour": "1100",
+         "mw": 36
+        },
+        {
+         "hour": "1200",
+         "mw": 24
+        },
+        {
+         "hour": "1300",
+         "mw": 12
+        },
+        {
+         "hour": "1400",
+         "mw": 12
+        },
+        {
+         "hour": "1500",
+         "mw": 12
+        },
+        {
+         "hour": "1600",
+         "mw": 12
+        },
+        {
+         "hour": "1700",
+         "mw": 12
+        },
+        {
+         "hour": "1800",
+         "mw": 24
+        },
+        {
+         "hour": "1900",
+         "mw": 24
+        },
+        {
+         "hour": "2000",
+         "mw": 24
+        },
+        {
+         "hour": "2100",
+         "mw": 24
+        },
+        {
+         "hour": "2200",
+         "mw": 24
+        },
+        {
+         "hour": "2300",
+         "mw": 24
+        },
+        {
+         "hour": "2400",
+         "mw": 24
+        }
+       ],
+       "total_mw": 528
+      }
+     ],
+     "preschedule_url": "https://www.lrn-wc.usace.army.mil/preschedule.shtml"
+    },
+    "notes": []
+   },
+   "updated_iso": "2026-12-21T08:26:44-06:00",
+   "updated_label": "Mon Dec 21, 2026 8:26 AM CT"
   }
  }
 };

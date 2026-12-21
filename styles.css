@@ -243,3 +243,52 @@ html[data-theme="dark"] .map-readout-all{background:#0b1117}
 .brand .sub{flex-basis:100%;margin-top:0}
 .ver{display:inline-block;padding:2px 9px;border-radius:999px;border:1.5px solid #c9a24a;color:#f1dfa8;font-size:14px;font-weight:800;letter-spacing:.3px}
 .ver[hidden]{display:none}
+
+/* ---------- v2.1 Cheatham Dam ---------- */
+.ch-target{margin:-2px 0 8px;font-size:15px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.4px}
+.ramp{border:3px solid var(--navy)}
+.ramp-pick{margin:0 0 10px;font-size:17px;font-weight:600;background:#f8fafb;border-left:5px solid #c9a24a;border-radius:6px;padding:8px 10px}
+.ramp-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ramp-card{border:2px solid var(--line);border-radius:10px;padding:9px 8px;background:#fff;min-width:0;display:flex;flex-direction:column}
+.ramp-card.up{border-top:6px solid #2f6f9f}
+.ramp-card.down{border-top:6px solid #3f7d5a}
+.ramp-card.pick{box-shadow:0 0 0 2px #c9a24a inset}
+.rc-side{font-size:13px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.2px;line-height:1.25}
+.rc-name{font-size:19px;font-weight:800;color:var(--navy);line-height:1.15;margin-top:2px}
+.rc-status{margin:5px 0 4px}
+.rc-status .badge{font-size:14px;padding:2px 8px;border-width:1.5px}
+.rc-big{font-size:28px;font-weight:800;color:var(--navy);line-height:1}
+.rc-big small{font-size:16px}
+.rc-lab{font-size:13px;font-weight:700;color:var(--muted);margin-bottom:4px}
+.rc-list,.rc-call{margin:4px 0 0;padding-left:16px;font-size:14px;line-height:1.35}
+.rc-call{font-weight:600}
+.rc-btn{margin-top:auto;min-height:44px;font-size:15px;padding:6px 4px;text-align:center}
+.rc-list + .rc-call{margin-bottom:8px}
+.rc-coord,.rc-alt{margin:5px 0 0;font-size:12.5px}
+.dam-two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.dam-two .pool{font-size:38px}
+.dam-two p{margin:0}
+.sched td,.sched th{font-size:15px}
+html[data-theme="dark"] .ramp{border-color:#4a5a6a}
+html[data-theme="dark"] .ramp-pick{background:#222b34;color:#eef2f5;border-left-color:#8a7234}
+html[data-theme="dark"] .ramp-card{background:#1a2129;border-color:#3a4652}
+html[data-theme="dark"] .ramp-card.up{border-top-color:#4f8fc4}
+html[data-theme="dark"] .ramp-card.down{border-top-color:#5f9d78}
+html[data-theme="dark"] .rc-name,html[data-theme="dark"] .rc-big{color:#eef2f5}
+
+/* ---------- v2.1 Rhine compact solunar bar ---------- */
+.solbar{display:grid;gap:4px;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:7px 10px;margin:0 0 12px}
+.sb-row{display:flex;align-items:baseline;gap:8px;min-width:0}
+.sb-k{flex:0 0 52px;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.3px;border-radius:5px;text-align:center;padding:1px 0}
+.sb-k.major{background:#dfeaf3;color:#0f2a3d}
+.sb-k.minor{background:#eef1f4;color:#3b4a57}
+.sb-v{display:flex;flex-wrap:wrap;gap:4px 6px;font-size:15px;font-weight:700;color:var(--ink)}
+.sb-win{white-space:nowrap;border:1px solid var(--line);border-radius:6px;padding:0 6px;background:#f8fafb}
+.sb-win.best{border-color:#c9a24a;box-shadow:0 0 0 1px #c9a24a inset}
+.sb-none{color:var(--muted)}
+.sb-meta{display:flex;align-items:center;gap:5px;font-size:12.5px;font-weight:700;color:var(--muted)}
+.sb-meta .ico{width:14px;height:14px}
+html[data-theme="dark"] .solbar{background:#1a2129;border-color:#3a4652}
+html[data-theme="dark"] .sb-k.major{background:#1f3a50;color:#d6e8f5}
+html[data-theme="dark"] .sb-k.minor{background:#2a3440;color:#c9d6e0}
+html[data-theme="dark"] .sb-win{background:#222b34;border-color:#3a4652}

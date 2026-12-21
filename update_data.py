@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Fishing App data builder - Linton Park, Lake Barkley (CT) and Rhine, GA, Ocmulgee River (ET).
+Fishing App data builder - Linton Park, Lake Barkley (CT), Rhine, GA, Ocmulgee River (ET) and Cheatham Dam, TN, Cumberland River (CT).
 
-One run refreshes BOTH locations into site/data.json and site/data.js.
+One run refreshes ALL locations into site/data.json and site/data.js.
 
 Fetches live data, computes the 3-day forecast profile (weather, solunar,
 Comfortability and Fishability) and writes site/data.json and site/data.js
@@ -22,6 +22,7 @@ import re
 import subprocess
 import sys
 import urllib.request
+import urllib.parse
 import html as htmlmod
 from zoneinfo import ZoneInfo
 
@@ -463,6 +464,330 @@ def build_rhine(now):
     return {"raw": raw, "updated_iso": stamp.isoformat(timespec="seconds"), "updated_label": label}
 
 
+
+# ======================= Cheatham Dam, TN / Cumberland River (fishing) =======================
+CH_LAT = 36.3203039   # Cheatham Lock and Dam, Google Maps place
+CH_LON = -87.2220163
+CH_ELEV_M = 117
+CH_SERIES = {
+    "pool": "CHPT1-CHEATHAM.Elev-Pool.Inst.1Hour.0.man-rev",
+    "tailwater": "ASHT1-CHEATHAM.Elev-Tail.Inst.1Hour.0.man-rev",
+    "discharge": "ASHT1-CHEATHAM.Flow.Ave.1Hour.1Hour.man-rev",
+    "turbine": "ASHT1-CHEATHAM.Flow-Turbine.Ave.1Hour.1Hour.man-rev",
+    "spillway": "ASHT1-CHEATHAM.Flow-Spillway.Ave.1Hour.1Hour.man-rev",
+    "inflow": "CHPT1-CHEATHAM.Flow-In.Ave.1Hour.1Hour.man-rev",
+}
+CH_FORECAST = {
+    "flow": "Cheatham Dam-Turbines.Flow.Ave.1Hour.1Hour.celrn-cwms-forecast",
+    "spill": "Cheatham Dam-Spillway.Flow.Ave.1Hour.1Hour.celrn-cwms-forecast",
+    "gen_mw": "ASHT1-CHEATHAM.Energy.Total.1Hour.1Hour.tva-fct",
+}
+CH_RAMPS = {
+    "up": {
+        "name": "Lock A Boat Ramp",
+        "side": "Upriver - Lock A (Pool)",
+        "where": "Lock A Recreation Area (Lock A Campground / Fambroughs Landing), north bank of Cheatham Lake, upriver of Cheatham Dam",
+        "lat": 36.31514, "lon": -87.18655,
+        "coords_source": "cheatham.uslakes.info boat ramp listing: Fambroughs Landing/Cheatham Dam Campground, alternate name Lock A Campground, GPS 36.31514, -87.18655, one concrete one-lane ramp",
+        "maps": "https://www.google.com/maps/search/?api=1&query=36.31514%2C-87.18655",
+    },
+    "down": {
+        "name": "Cheatham Dam Boat Ramp",
+        "side": "Downriver - North Side (Tailwater)",
+        "where": "Cheatham Damsite Tailwater Access, north (right) bank below Cheatham Dam",
+        "lat": 36.32597, "lon": -87.22761,
+        "coords_source": "onWater listing 'Cheatham Dam boat ramp' 36.32597, -87.22761 (OpenStreetMap slipway 36.32606, -87.22792)",
+        "maps": "https://www.google.com/maps/search/?api=1&query=36.32597%2C-87.22761",
+    },
+    "alt_up": {
+        "name": "Cheatham Dam Ramp (Right Bank Recreation Area)",
+        "where": "North bank, just upriver of the dam, 2 lanes",
+        "lat": 36.31695, "lon": -87.20575,
+        "maps": "https://www.google.com/maps/search/?api=1&query=36.31695%2C-87.20575",
+    },
+}
+USGS_ASHLAND = "03431790"   # Cumberland River at Ashland City, TN (upriver of Cheatham Dam)
+USGS_BORDEAUX = "03431514"  # Cumberland River near Bordeaux, TN (upriver, water temperature)
+USGS_BELOW = "03435000"     # Cumberland River below Cheatham Dam, TN
+PRESCHED_URL = "https://www.lrn-wc.usace.army.mil/preschedule.shtml"
+
+
+def cwms_series_end(name, days_back=9, days_ahead=4):
+    now = dt.datetime.now(UTC)
+    begin = (now - dt.timedelta(days=days_back)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    end = (now + dt.timedelta(days=days_ahead)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    d = get_json(CWMS + urllib.parse.quote(name) + "&begin=" + begin + "&end=" + end, "application/json;version=2")
+    vals = [[v[0], v[1]] for v in d.get("values", []) if v[1] is not None]
+    return {"name": name, "units": d.get("units"), "values": vals}
+
+
+def usgs_site_series(site, param, days=9):
+    url = "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=%s&parameterCd=%s&period=P%dD" % (site, param, days)
+    d = get_json(url)
+    for ts in d["value"]["timeSeries"]:
+        if ts["variable"]["variableCode"][0]["value"] != param:
+            continue
+        out = []
+        for v in ts["values"][0]["value"]:
+            try:
+                val = float(v["value"])
+            except (TypeError, ValueError):
+                continue
+            if val <= -999999:
+                continue
+            t = dt.datetime.fromisoformat(v["dateTime"]).timestamp() * 1000
+            out.append([t, val])
+        g = ts["sourceInfo"]["geoLocation"]["geogLocation"]
+        return {"site": site, "site_name": ts["sourceInfo"]["siteName"], "unit": ts["variable"]["unit"].get("unitCode"),
+                "lat": g["latitude"], "lon": g["longitude"], "values": out}
+    return {"site": site, "values": []}
+
+
+def parse_preschedule(page):
+    """USACE LRN Project Hydropower Schedule: hourly MW per project. Returns Cheatham column per day."""
+    t = htmlmod.unescape(re.sub(r"<[^>]+>", " ", page))
+    t = re.sub(r"\s+", " ", t)
+    out = []
+    for m in re.finditer(r"(\d{1,2}[A-Z][a-z]{2}\d{4}) ((?:[A-Za-z .]+? ))(?=\d{4} )", t):
+        pass
+    parts = re.split(r"(\d{2}[A-Z][a-z]{2}\d{4}) ", t)
+    for i in range(1, len(parts) - 1, 2):
+        label, body = parts[i], parts[i + 1]
+        hdr = body.split(" 0100 ")[0] if " 0100 " in body else ""
+        cols = hdr.split()
+        # header like "Wolf Creek Dale Hollow Cordell Hull Center Hill Old Hickory J Percy Priest Cheatham Barkley"
+        names = ["Wolf Creek", "Dale Hollow", "Cordell Hull", "Center Hill", "Old Hickory", "J Percy Priest", "Cheatham", "Barkley"]
+        if "Cheatham" not in cols:
+            continue
+        idx = names.index("Cheatham")
+        hours = []
+        for hm in re.finditer(r"\b(\d{4}) ((?:\d+ ){7}\d+)\b", body):
+            nums = [int(x) for x in hm.group(2).split()]
+            if len(nums) == len(names):
+                hours.append({"hour": hm.group(1), "mw": nums[idx]})
+            if hm.group(1) == "2400":
+                break
+        try:
+            d = dt.datetime.strptime(label, "%d%b%Y").date().isoformat()
+        except ValueError:
+            d = None
+        if hours:
+            out.append({"date": d, "label": label, "hours": hours, "total_mw": sum(h["mw"] for h in hours)})
+    return out
+
+
+def ch_open_meteo():
+    url = ("https://api.open-meteo.com/v1/forecast?latitude=%s&longitude=%s&timezone=America%%2FChicago"
+           "&past_days=4&forecast_days=3&wind_speed_unit=kn&temperature_unit=fahrenheit&precipitation_unit=inch"
+           "&daily=sunrise,sunset,weather_code"
+           "&hourly=temperature_2m,apparent_temperature,precipitation_probability,precipitation,wind_speed_10m,"
+           "wind_gusts_10m,wind_direction_10m,pressure_msl,cloud_cover,relative_humidity_2m,weather_code") % (CH_LAT, CH_LON)
+    return get_json(url)
+
+
+def ch_nws():
+    try:
+        p = get_json("https://api.weather.gov/points/%s,%s" % (CH_LAT, CH_LON))
+        f = get_json(p["properties"]["forecast"])
+        return [{"name": x["name"], "start": x["startTime"], "temp_f": x["temperature"],
+                 "wind": f'{x["windDirection"]} {x["windSpeed"]}', "short": x["shortForecast"],
+                 "pop": (x.get("probabilityOfPrecipitation") or {}).get("value")}
+                for x in f["properties"]["periods"][:6]]
+    except Exception as e:
+        return {"error": str(e)}
+
+
+def ch_astro(dates):
+    import astronomy
+    obs = astronomy.Observer(CH_LAT, CH_LON, CH_ELEV_M)
+
+    def ct_of(t):
+        if t is None:
+            return None
+        return t.Utc().replace(tzinfo=UTC).astimezone(CT)
+
+    out = []
+    for ds in dates:
+        d = dt.date.fromisoformat(ds)
+        start_local = dt.datetime(d.year, d.month, d.day, 0, 0, tzinfo=CT)
+        end_local = start_local + dt.timedelta(days=1)
+        start = astronomy.Time(start_local.astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"))
+        end_ms = end_local.timestamp()
+
+        def within(t):
+            c = ct_of(t)
+            return c if (c is not None and c.timestamp() < end_ms) else None
+
+        def rs(body, direction):
+            return within(astronomy.SearchRiseSet(body, obs, direction, start, 1.2))
+
+        def alt(body, direction, altitude):
+            return within(astronomy.SearchAltitude(body, obs, direction, start, 1.2, altitude))
+
+        def ha(hours):
+            r = astronomy.SearchHourAngle(astronomy.Body.Moon, obs, hours, start, 1)
+            return within(r.time if r else None)
+
+        noon = astronomy.Time((start_local + dt.timedelta(hours=12)).astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"))
+        illum = astronomy.Illumination(astronomy.Body.Moon, noon).phase_fraction * 100
+        phase_angle = astronomy.MoonPhase(noon)
+        nxt_full = ct_of(astronomy.SearchMoonPhase(180, noon, 40))
+        nxt_new = ct_of(astronomy.SearchMoonPhase(0, noon, 40))
+
+        def fmt(c):
+            return c.isoformat(timespec="minutes") if c else None
+
+        out.append({
+            "date": ds,
+            "sunrise": fmt(rs(astronomy.Body.Sun, astronomy.Direction.Rise)),
+            "sunset": fmt(rs(astronomy.Body.Sun, astronomy.Direction.Set)),
+            "first_light": fmt(alt(astronomy.Body.Sun, astronomy.Direction.Rise, -6)),
+            "last_light": fmt(alt(astronomy.Body.Sun, astronomy.Direction.Set, -6)),
+            "moonrise": fmt(rs(astronomy.Body.Moon, astronomy.Direction.Rise)),
+            "moonset": fmt(rs(astronomy.Body.Moon, astronomy.Direction.Set)),
+            "moon_overhead": fmt(ha(0)),
+            "moon_underfoot": fmt(ha(12)),
+            "illum_pct": round(illum, 1),
+            "phase_angle": round(phase_angle, 2),
+            "next_full_moon": fmt(nxt_full),
+            "next_new_moon": fmt(nxt_new),
+            "prev_full_moon": None,
+            "prev_new_moon": None,
+        })
+    return out
+
+
+def _last(series):
+    v = series.get("values") or []
+    return v[-1] if v else None
+
+
+def build_cheatham(now):
+    notes = []
+    today = now.astimezone(CT).date()
+    dates = [(today + dt.timedelta(days=i)).isoformat() for i in range(3)]
+    raw = {"location": {
+        "name": "Cheatham Dam, TN",
+        "water": "Cumberland River",
+        "place": "Cheatham Lock and Dam, Cumberland River mile 148.7, Ashland City, TN",
+        "lat": CH_LAT, "lon": CH_LON,
+        "coords_source": "Google Maps place 'Cheatham Lock and Dam'",
+        "tz": "America/Chicago"},
+        "ramps": CH_RAMPS}
+    raw["open_meteo"] = ch_open_meteo()
+    raw["nws"] = ch_nws()
+    raw["astro"] = ch_astro(dates)
+    raw["dates"] = dates
+
+    series = {}
+    for key, name in CH_SERIES.items():
+        try:
+            series[key] = cwms_series(name)
+        except Exception as e:
+            series[key] = {"name": name, "values": [], "error": str(e)}
+            notes.append(f"CWMS {name} unavailable: {e}")
+    raw["cwms"] = series
+    fc = {}
+    for key, name in CH_FORECAST.items():
+        try:
+            fc[key] = cwms_series_end(name)
+        except Exception as e:
+            fc[key] = {"name": name, "values": [], "error": str(e)}
+            notes.append(f"CWMS forecast {name} unavailable: {e}")
+    raw["forecast"] = {k: v["values"] for k, v in fc.items()}
+
+    dam = {}
+    pool = series["pool"]["values"]
+    if pool:
+        t_last, v_last = pool[-1]
+        dam["pool_ft"] = round(v_last, 2)
+        dam["pool_time"] = iso_ct(t_last)
+        p24 = value_at_or_before(pool, t_last - 86400000)
+        p7 = value_at_or_before(pool, t_last - 7 * 86400000)
+        dam["pool_change_24h_ft"] = round(v_last - p24[1], 2) if p24 else None
+        dam["pool_change_7d_ft"] = round(v_last - p7[1], 2) if p7 else None
+    tw = series["tailwater"]["values"]
+    if tw:
+        t_last, v_last = tw[-1]
+        dam["tailwater_ft"] = round(v_last, 2)
+        dam["tailwater_time"] = iso_ct(t_last)
+        p24 = value_at_or_before(tw, t_last - 86400000)
+        dam["tailwater_change_24h_ft"] = round(v_last - p24[1], 2) if p24 else None
+        last24 = [v for t, v in tw if t > t_last - 86400000]
+        dam["tailwater_24h_min_ft"] = round(min(last24), 2) if last24 else None
+        dam["tailwater_24h_max_ft"] = round(max(last24), 2) if last24 else None
+    for key, fld in [("discharge", "discharge_cfs"), ("turbine", "turbine_cfs"), ("spillway", "spillway_cfs"), ("inflow", "inflow_cfs")]:
+        s = series[key]["values"]
+        if s:
+            dam[fld] = round(s[-1][1])
+            dam[fld.replace("_cfs", "_time")] = iso_ct(s[-1][0])
+            last24 = [v for t, v in s if t > s[-1][0] - 86400000]
+            dam[fld.replace("_cfs", "_24h_avg_cfs")] = round(sum(last24) / len(last24)) if last24 else None
+    if dam.get("pool_ft") is not None and dam.get("tailwater_ft") is not None:
+        dam["head_ft"] = round(dam["pool_ft"] - dam["tailwater_ft"], 2)
+    dam["trend_24h"] = trend_word(dam.get("pool_change_24h_ft"), 0.10)
+
+    # USGS gauges
+    gauges = {}
+    for key, site, params in [("ashland", USGS_ASHLAND, ["00065"]), ("bordeaux", USGS_BORDEAUX, ["00010", "00065", "63160"]),
+                              ("below", USGS_BELOW, ["00065", "00060"])]:
+        g = {"site": site}
+        for p in params:
+            try:
+                st = usgs_site_series(site, p)
+            except Exception as e:
+                notes.append(f"USGS {site} {p} unavailable: {e}")
+                continue
+            if st.get("site_name"):
+                g["site_name"] = st["site_name"].title().replace("Tn", "TN").replace(" At ", " at ").replace("R At", "R at")
+                g["lat"], g["lon"] = st["lat"], st["lon"]
+                g["distance_mi"] = round(haversine_mi(CH_LAT, CH_LON, st["lat"], st["lon"]), 1)
+            last = _last(st)
+            if not last:
+                continue
+            if p == "00065":
+                g["gage_height_ft"] = round(last[1], 2)
+                g["gage_height_time"] = iso_ct(last[0])
+                p24 = value_at_or_before(st["values"], last[0] - 86400000)
+                g["gage_change_24h_ft"] = round(last[1] - p24[1], 2) if p24 else None
+            elif p == "00010":
+                g["water_temp_f"] = round(last[1] * 9 / 5 + 32, 1)
+                g["water_temp_time"] = iso_ct(last[0])
+                p24 = value_at_or_before(st["values"], last[0] - 86400000)
+                g["water_temp_change_24h_f"] = round((last[1] - p24[1]) * 9 / 5, 1) if p24 else None
+            elif p == "63160":
+                g["elevation_ft"] = round(last[1], 2)
+            elif p == "00060":
+                g["discharge_cfs"] = round(last[1])
+        gauges[key] = g
+    dam["gauges"] = gauges
+    b = gauges.get("bordeaux", {})
+    if b.get("water_temp_f") is not None:
+        dam["water_temp_f"] = b["water_temp_f"]
+        dam["water_temp_time"] = b["water_temp_time"]
+        dam["water_temp_change_24h_f"] = b.get("water_temp_change_24h_f")
+        dam["water_temp_source"] = "USGS " + USGS_BORDEAUX + " Cumberland River near Bordeaux, TN (upriver)"
+        dam["water_temp_distance_mi"] = b.get("distance_mi")
+    else:
+        dam["water_temp_f"] = None
+        dam["water_temp_source"] = "Unavailable"
+    dam["dam_temp_note"] = "The USACE Cheatham tailwater temperature sensor last reported in October 2025."
+
+    # USACE LRN generation schedule page (no CORS, so saved at build time; CWMS schedule is used for the hourly table)
+    try:
+        dam["preschedule"] = parse_preschedule(get(PRESCHED_URL))
+        dam["preschedule_url"] = PRESCHED_URL
+    except Exception as e:
+        dam["preschedule"] = []
+        notes.append(f"USACE generation schedule page unavailable: {e}")
+
+    raw["dam"] = dam
+    raw["notes"] = notes
+    stamp = now.astimezone(CT)
+    label = stamp.strftime("%a %b ") + str(stamp.day) + stamp.strftime(", %Y ") + stamp.strftime("%I:%M %p").lstrip("0") + " CT"
+    return {"raw": raw, "updated_iso": stamp.isoformat(timespec="seconds"), "updated_label": label}
+
+
 def main_v3():
     main()
 
@@ -634,12 +959,23 @@ def main():
         sys.exit(1)
     rhine = json.loads(res.stdout)
 
+    ch_payload = build_cheatham(dt.datetime.now(UTC))
+    with open(os.path.join(HERE, "raw", "cheatham_core_in.json"), "w") as f:
+        json.dump(ch_payload, f)
+    res = subprocess.run(["node", os.path.join(HERE, "run_cheatham_core.js"), os.path.join(HERE, "raw", "cheatham_core_in.json")],
+                         capture_output=True, text=True)
+    if res.returncode != 0:
+        print(res.stderr)
+        sys.exit(1)
+    cheatham = json.loads(res.stdout)
+
     combined = {
         "app": "Fishing App",
         "version": 3,
         "updated_label": data["updated_label"],
         "linton": data,
         "rhine": rhine,
+        "cheatham": cheatham,
     }
     os.makedirs(SITE, exist_ok=True)
     js = json.dumps(combined, indent=1, ensure_ascii=False)
@@ -647,6 +983,12 @@ def main():
         f.write(js + "\n")
     with open(os.path.join(SITE, "data.js"), "w") as f:
         f.write("window.FISHING_DATA = " + js + ";\n")
+    print("Cheatham updated", cheatham["updated_label"])
+    print(json.dumps({k: v for k, v in cheatham["dam"].items() if k not in ("preschedule", "gauges")}, indent=1))
+    print(json.dumps(cheatham["ramp_decision"], indent=1))
+    for d in cheatham["days"]:
+        print(d["date"], "comfort", d["comfort"]["score"], d["comfort"]["label"], "| fish", d["fish"]["score"], d["fish"]["label"])
+        print("   ", d["bottom_line"])
     print("Rhine updated", rhine["updated_label"])
     print(json.dumps(rhine["river"], indent=1))
     print(json.dumps(rhine["river_status"], indent=1))
