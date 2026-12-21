@@ -239,3 +239,7 @@ html[data-theme="dark"] .err{background:#3d1618;color:#ff9c9c}
 .map-readout-all{position:static;max-width:none;margin-top:8px;background:#0d1b24}
 .map-readout[hidden],.map-readout-all[hidden]{display:none}
 html[data-theme="dark"] .map-readout-all{background:#0b1117}
+.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.brand .sub{flex-basis:100%;margin-top:0}
+.ver{display:inline-block;padding:2px 9px;border-radius:999px;border:1.5px solid #c9a24a;color:#f1dfa8;font-size:14px;font-weight:800;letter-spacing:.3px}
+.ver[hidden]{display:none}

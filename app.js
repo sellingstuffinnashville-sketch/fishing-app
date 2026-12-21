@@ -456,6 +456,7 @@
     var btn = document.getElementById('refresh');
     var upd = document.getElementById('updated');
     back.hidden = which === 'home';
+    var ver = document.getElementById('ver'); if (ver) ver.hidden = which !== 'home';
     btn.hidden = which === 'home';
     document.title = which === 'home' ? 'Forecasts - Linton, TN and Rhine, GA' : (which === 'linton' ? 'Fishing App - Linton Park, Lake Barkley' : 'Hunting Forecast - Rhine, GA, Ocmulgee River');
     if (which === 'home') {
