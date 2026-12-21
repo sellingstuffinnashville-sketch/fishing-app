@@ -105,6 +105,203 @@
     return parts.join(' ');
   }
 
+
+  // ---------- Deer stands: wind windows and scent direction ----------
+  // Wind direction is meteorological: degrees the wind blows FROM. Scent travels downwind: (windDeg + 180) % 360.
+  var STANDS = [
+    {
+      id: 'bent-pine',
+      name: 'Bent Pine',
+      lat: 31.970293, lon: -83.259761,
+      mapsUrl: 'https://goo.gl/maps/3KVHzUU9jGX8SkLm6?g_st=ac',
+      note: 'Field NE of stand', shortNote: 'Field NE',
+      fieldDir: 'NE',
+      facingDeg: 40,
+      badWinds: ['S', 'SSW', 'SW', 'WSW', 'W'],
+      cautionWinds: ['SSE', 'WNW']
+    },
+    {
+      id: 'quad',
+      name: 'Quad', labelPos: 'left',
+      lat: 31.964705, lon: -83.263309,
+      mapsUrl: 'https://goo.gl/maps/1Ydt7atbcCTVrpnG7?g_st=ac',
+      note: 'Plot WNW of stand', shortNote: 'Plot WNW',
+      fieldDir: 'WNW',
+      facingDeg: 285,
+      badWinds: ['E', 'ESE', 'SE'],
+      cautionWinds: ['ENE', 'SSE']
+    },
+    {
+      id: 'river-plot',
+      name: 'River Plot', labelPos: 'left',
+      lat: 31.961737, lon: -83.268571,
+      mapsUrl: 'https://goo.gl/maps/K6BdVZ3ALnJevPzt5?g_st=ac',
+      note: 'Lane NW of stand',
+      shortNote: 'Lane NW',
+      fieldDir: 'NW',
+      facingDeg: 325,
+      badWinds: ['ESE', 'SE', 'SSE'],
+      cautionWinds: ['E', 'S']
+    },
+    {
+      id: 'the-strip',
+      name: 'The Strip', labelPos: 'below',
+      lat: 31.960720, lon: -83.261209,
+      mapsUrl: 'https://goo.gl/maps/RrUuU6j9bBKvkGNX6?g_st=ac',
+      note: 'Strip WSW to N of stand',
+      shortNote: 'Strip WSW–N', avoidText: 'Avoid E–S winds',
+      fieldDir: 'WNW',
+      facingDeg: 290,
+      facingDegs: [245, 290, 0],
+      badWinds: ['ENE', 'E', 'ESE', 'SE', 'SSE', 'S'],
+      cautionWinds: ['NE', 'SSW']
+    },
+    {
+      id: 'exposed-stand',
+      name: 'Exposed Stand', labelPos: 'right',
+      lat: 31.962423, lon: -83.262304,
+      mapsUrl: 'https://goo.gl/maps/69Xazqipw6RhQJN5A?g_st=ac',
+      note: 'Open SW\u2013E \u00b7 Backed to tree SE',
+      shortNote: 'Open SW\u2013E \u00b7 Backed to tree SE',
+      fieldDir: 'NNW',
+      facingDeg: 355,
+      facingDegs: [225, 270, 355, 30, 85],
+      facingArc: true,
+      badWinds: [],
+      cautionWinds: []
+    }
+  ];
+  var PERIODS = [
+    { key: 'morning', name: 'Morning' },
+    { key: 'evening', name: 'Afternoon / Eve' }
+  ];
+  // Sit windows tied to each day's sunrise/sunset (Astronomy Engine, local ET):
+  // Morning = sunrise - 1h .. sunrise + 3h; Afternoon/Eve = sunset - 3h .. sunset + 1h.
+  function fmtClock(ms) {
+    var p = new Intl.DateTimeFormat('en-US', { timeZone: TZ, hour: 'numeric', minute: '2-digit', hour12: true }).formatToParts(new Date(ms));
+    var o = {}; p.forEach(function (x) { o[x.type] = x.value; });
+    return { text: o.hour + ':' + o.minute, ap: o.dayPeriod.toUpperCase() };
+  }
+  function rangeText(a, b) {
+    var x = fmtClock(a), y = fmtClock(b);
+    return x.ap === y.ap ? x.text + '\u2013' + y.text + ' ' + y.ap : x.text + ' ' + x.ap + '\u2013' + y.text + ' ' + y.ap;
+  }
+  function sitWindows(a) {
+    var sr = new Date(a.sunrise).getTime(), ss = new Date(a.sunset).getTime();
+    return {
+      morning: { start: sr - 3600000, end: sr + 3 * 3600000 },
+      evening: { start: ss - 3 * 3600000, end: ss + 3600000 }
+    };
+  }
+  // local wall-clock ms for an Open-Meteo hourly stamp "YYYY-MM-DDTHH:MM" (already in ET)
+  function localStampMs(t) { return Date.parse(t + ':00Z'); }
+  function localMsOf(ms) {
+    var p = new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date(ms));
+    var o = {}; p.forEach(function (x) { o[x.type] = x.value; });
+    return Date.parse(o.year + '-' + o.month + '-' + o.day + 'T' + (o.hour === '24' ? '00' : o.hour) + ':' + o.minute + ':00Z');
+  }
+
+  var COMPASS16 = ['N', 'NNE', 'NE', 'ENE', 'E', 'ESE', 'SE', 'SSE', 'S', 'SSW', 'SW', 'WSW', 'W', 'WNW', 'NW', 'NNW'];
+  function compass16(deg) { return (deg === null || deg === undefined || isNaN(deg)) ? '' : COMPASS16[Math.round(((deg % 360) + 360) % 360 / 22.5) % 16]; }
+
+  // Speed-weighted vector mean of wind direction (350 and 10 average to 0). Falls back to plain circular mean if calm.
+  function vectorMeanDir(samples) {
+    var x = 0, y = 0, ux = 0, uy = 0, n = 0;
+    samples.forEach(function (s) {
+      if (s.dir === null || s.dir === undefined || isNaN(s.dir)) return;
+      var w = (s.speed !== null && s.speed !== undefined && !isNaN(s.speed)) ? s.speed : 0;
+      var a = s.dir * Math.PI / 180;
+      x += w * Math.sin(a); y += w * Math.cos(a);
+      ux += Math.sin(a); uy += Math.cos(a); n++;
+    });
+    if (!n) return null;
+    if (Math.abs(x) < 1e-9 && Math.abs(y) < 1e-9) { x = ux; y = uy; }
+    return (Math.atan2(x, y) * 180 / Math.PI + 360) % 360;
+  }
+
+  function windWindow(rows, ds, win) {
+    var s0 = localMsOf(win.start), e0 = localMsOf(win.end);
+    var sel = rows.filter(function (r) { var t = localStampMs(r.t); return t >= s0 && t <= e0; });
+    if (!sel.length) return null;
+    var dir = vectorMeanDir(sel.map(function (r) { return { dir: r.dir, speed: r.wind }; }));
+    var speeds = sel.map(function (r) { return r.wind; }).filter(function (v) { return v !== null && v !== undefined; });
+    var gusts = sel.map(function (r) { return r.gust; }).filter(function (v) { return v !== null && v !== undefined; });
+    var avg = speeds.length ? speeds.reduce(function (a, b) { return a + b; }, 0) / speeds.length : null;
+    var gust = gusts.length ? Math.max.apply(null, gusts) : null;
+    var down = dir === null ? null : (dir + 180) % 360;
+    return {
+      dir_deg: dir === null ? null : Math.round(dir),
+      dir: compass16(dir),
+      downwind_deg: down === null ? null : Math.round(down),
+      downwind: compass16(down),
+      avg_kt: avg === null ? null : Math.round(avg * 10) / 10,
+      avg_mph: avg === null ? null : Math.round(avg * KT_TO_MPH * 10) / 10,
+      gust_kt: gust === null ? null : Math.round(gust * 10) / 10,
+      gust_mph: gust === null ? null : Math.round(gust * KT_TO_MPH * 10) / 10,
+      hours: sel.length,
+      hourly: sel.map(function (r) { return { hour: r.hour, dir_deg: (r.dir === null || r.dir === undefined) ? null : Math.round(r.dir), dir: compass16(r.dir), kt: r.wind }; })
+    };
+  }
+  function angDiff(a, b) { var d = Math.abs(((a - b) % 360 + 360) % 360); return d > 180 ? 360 - d : d; }
+  // Wind shift across a sit: largest circular difference between any two hourly directions in the window.
+  function windShift(win) {
+    var hs = (win.hourly || []).filter(function (h) { return h.dir_deg !== null && h.dir_deg !== undefined; });
+    if (hs.length < 2) return null;
+    var best = 0, bi = 0, bj = 0;
+    for (var i = 0; i < hs.length; i++) for (var j = i + 1; j < hs.length; j++) {
+      var d = angDiff(hs[i].dir_deg, hs[j].dir_deg);
+      if (d > best + 1e-9) { best = d; bi = i; bj = j; }
+    }
+    var ends = angDiff(hs[0].dir_deg, hs[hs.length - 1].dir_deg);
+    var out = { max_change_deg: Math.round(best), start_end_change_deg: Math.round(ends), shift: best >= 45 || ends >= 45 };
+    if (out.shift) { out.from = hs[bi].dir; out.to = hs[bj].dir; out.text = 'Shifts ' + hs[bi].dir + ' → ' + hs[bj].dir; }
+    return out;
+  }
+
+  function standStatus(stand, win) {
+    var bad = stand.badWinds || [], caut = stand.cautionWinds || [];
+    if (!bad.length && !caut.length) return 'Neutral';
+    if (!win || !win.dir) return 'Unknown';
+    if (bad.indexOf(win.dir) >= 0) return 'Bad';
+    if (caut.indexOf(win.dir) >= 0) return 'Caution';
+    return 'Good';
+  }
+
+  var astroByDate = {};
+  function buildStands(rows, dates, astro) {
+    astroByDate = {};
+    (astro || []).forEach(function (a) { astroByDate[a.date] = a; });
+    return STANDS.map(function (st) {
+      var out = JSON.parse(JSON.stringify(st));
+      out.days = {};
+      dates.forEach(function (ds) {
+        out.days[ds] = {};
+        var a = astroByDate[ds];
+        var wins = sitWindows(a);
+        PERIODS.forEach(function (p) {
+          var w = windWindow(rows, ds, wins[p.key]);
+          if (w) {
+            w.status = standStatus(st, w);
+            w.base_status = w.status;
+            var sh = windShift(w);
+            w.shift = sh;
+            var bad = st.badWinds || [];
+            w.bad_hours = bad.length ? w.hourly.filter(function (h) { return bad.indexOf(h.dir) >= 0; }).map(function (h) { return h.dir; }) : [];
+            w.bad_hours_warning = w.bad_hours.length > 0 && w.status !== 'Bad' && w.status !== 'Neutral';
+            if (w.bad_hours_warning) w.status = 'Bad';
+          }
+          if (w) {
+            w.window_start = new Date(wins[p.key].start).toISOString();
+            w.window_end = new Date(wins[p.key].end).toISOString();
+            w.window_text = rangeText(wins[p.key].start, wins[p.key].end);
+          }
+          out.days[ds][p.key] = w;
+        });
+      });
+      return out;
+    });
+  }
+
   function buildRhine(input) {
     return C.withTZ(TZ, function () {
       var raw = input.raw;
@@ -141,12 +338,14 @@
         days: days,
         nws: raw.nws,
         notes: raw.notes || [],
-        tz: TZ
+        tz: TZ,
+        stands: buildStands(rows, dates, raw.astro),
+        stand_periods: PERIODS.map(function (p) { return { key: p.key, name: p.name }; })
       };
     });
   }
 
-  var api = { buildRhine: buildRhine, riverStatus: riverStatus, LAT: LAT, LON: LON, TZ: TZ, dateInTZ: dateInTZ, mph: mph };
+  var api = { buildRhine: buildRhine, riverStatus: riverStatus, LAT: LAT, LON: LON, TZ: TZ, STANDS: STANDS, compass16: compass16, vectorMeanDir: vectorMeanDir, dateInTZ: dateInTZ, mph: mph };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   root.RhineCore = api;
 })(typeof window !== 'undefined' ? window : globalThis);

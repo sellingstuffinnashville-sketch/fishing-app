@@ -1,7 +1,7 @@
 {
  "app": "Fishing App",
  "version": 3,
- "updated_label": "Sun Dec 20, 2026 3:13 PM CT",
+ "updated_label": "Mon Dec 21, 2026 7:53 AM CT",
  "linton": {
   "app": "Fishing App",
   "location": {
@@ -12,48 +12,43 @@
    "lon": -87.9105625,
    "coords_source": "Google Maps pin shared by Brian (Linton Park), plus code M3QQ+2Q Cadiz, Kentucky"
   },
-  "updated_iso": "2026-12-20T15:13:50-06:00",
-  "updated_label": "Sun Dec 20, 2026 3:13 PM CT",
+  "updated_iso": "2026-12-21T07:53:01-06:00",
+  "updated_label": "Mon Dec 21, 2026 7:53 AM CT",
   "water": {
    "sources": [
     "USACE CWMS Barkley Lock & Dam hourly pool (BAHK2)",
     "USACE CWMS Cumberland River at Dover TN gauge (DOVT1)"
    ],
    "dam_pool_ft": 354.7,
-   "dam_pool_time": "2026-12-20T00:00-06:00",
+   "dam_pool_time": "2026-12-21T06:00-06:00",
    "dam_change_24h_ft": 0.15,
-   "dam_change_7d_ft": -0.8,
-   "dam_7d_ago_ft": 355.5,
-   "dover_elev_ft": 354.3,
-   "dover_elev_time": "2026-12-20T05:30-06:00",
-   "dover_change_24h_ft": -0.07,
-   "dover_change_7d_ft": -0.75,
-   "dover_7d_ago_ft": 355.05,
+   "dam_change_7d_ft": 0,
+   "dam_7d_ago_ft": 354.7,
+   "dover_elev_ft": 354.46,
+   "dover_elev_time": "2026-12-21T07:30-06:00",
+   "dover_change_24h_ft": 0.01,
+   "dover_change_7d_ft": -0.25,
+   "dover_7d_ago_ft": 354.71,
    "dover_distance_mi": 14.2,
    "water_temp_f": 45.5,
-   "water_temp_time": "2026-12-20T05:30-06:00",
-   "water_temp_change_24h_f": -1.3,
+   "water_temp_time": "2026-12-21T07:30-06:00",
+   "water_temp_change_24h_f": 0,
    "water_temp_source": "USACE CWMS, Cumberland River at Dover, TN (DOVT1)",
    "water_temp_distance_mi": 14.2,
-   "outflow_cfs": 10700,
-   "outflow_time": "2026-12-20T00:00-06:00",
-   "outflow_24h_avg_cfs": 20150,
-   "inflow_24h_avg_cfs": 23714,
-   "inflow_time": "2026-12-20T00:00-06:00",
-   "tailwater_ft": 311.1,
-   "tailwater_time": "2026-12-20T00:00-06:00",
+   "outflow_cfs": 30200,
+   "outflow_time": "2026-12-21T06:00-06:00",
+   "outflow_24h_avg_cfs": 19625,
+   "inflow_24h_avg_cfs": 23189,
+   "inflow_time": "2026-12-21T06:00-06:00",
+   "tailwater_ft": 312.4,
+   "tailwater_time": "2026-12-21T06:00-06:00",
    "ekl": {
-    "pool_ft": 354.6,
-    "change_24h_ft": 0,
-    "tailwater_ft": 312.5,
-    "tailwater_change_24h_ft": -0.8,
+    "pool_ft": 354.7,
+    "change_24h_ft": 0.1,
+    "tailwater_ft": 312.4,
+    "tailwater_change_24h_ft": -0.1,
     "normal_pool_ft": 354,
     "generation": [
-     "12/20, Midnight - 3 AM CST: 1 generator",
-     "12/20, 3 AM - 11 AM CST: 2 or more generators",
-     "12/20, 11 AM - 4 PM CST: 1 generator",
-     "12/20, 4 PM - 10 PM CST: 2 or more generators",
-     "12/20, 10 PM - Midnight CST: 1 generator",
      "12/21, Midnight - 3 AM CST: 1 generator",
      "12/21, 3 AM - 11 AM CST: 2 or more generators",
      "12/21, 11 AM - 4 PM CST: 1 generator",
@@ -63,45 +58,41 @@
     "discharge_cfs": 30200,
     "discharge_rating": "Above Average",
     "clarity": "Muddy",
-    "as_of": "6 AM CST Dec. 20",
+    "as_of": "6 AM CST Dec. 21",
     "url": "https://www.explorekentuckylake.com/lake-levels/",
-    "fetched_at": "2026-12-20T15:13-06:00"
+    "fetched_at": "2026-12-21T07:53-06:00"
    },
-   "pool_ft": 354.3,
-   "pool_time": "2026-12-20T05:30-06:00",
+   "pool_ft": 354.46,
+   "pool_time": "2026-12-21T07:30-06:00",
    "pool_source": "USACE CWMS Cumberland River at Dover, TN gauge (DOVT1), Lake Barkley pool",
    "pool_source_short": "Dover gauge, 14.2 mi from Linton",
-   "change_24h_ft": -0.07,
-   "change_7d_ft": -0.75,
-   "lake_pool_ft": 354.6,
-   "lake_pool_source": "TVA reading via Explore Kentucky Lake (as of 6 AM CST Dec. 20)",
-   "lake_change_24h_ft": 0,
-   "lake_trend_24h": "Steady",
+   "change_24h_ft": 0.01,
+   "change_7d_ft": -0.25,
+   "lake_pool_ft": 354.7,
+   "lake_pool_source": "TVA reading via Explore Kentucky Lake (as of 6 AM CST Dec. 21)",
+   "lake_change_24h_ft": 0.1,
+   "lake_trend_24h": "Rising",
    "trend_24h": "Steady",
-   "trend_7d": "Falling"
+   "trend_7d": "Steady"
   },
   "water_assessment": {
    "normal_pool_ft": 354,
    "normal_pool_name": "winter pool",
-   "diff_from_normal_ft": 0.6,
+   "diff_from_normal_ft": 0.7,
    "level_status": "Normal",
-   "level_text": "Normal for winter pool (+0.60 ft vs 354.0 ft)",
+   "level_text": "Normal for winter pool (+0.70 ft vs 354.0 ft)",
    "discharge_cfs": 30200,
    "clarity_official": "Muddy",
    "clarity_risk": "Muddy",
    "clarity_why": [
-    "TVA clarity reading via Explore Kentucky Lake: Muddy (as of 6 AM CST Dec. 20)",
-    "Rain near Linton past 72 hrs: 0.14 in",
-    "Barkley discharge 30,200 cfs (above average)"
+    "TVA clarity reading via Explore Kentucky Lake: Muddy (as of 6 AM CST Dec. 21)",
+    "Rain near Linton past 72 hrs: 0.00 in",
+    "Barkley discharge 30,200 cfs (above average)",
+    "Rain forecast next 3 days: 0.98 in"
    ]
   },
   "rain": {
    "days": [
-    {
-     "date": "2026-12-17",
-     "label": "Thu Dec 17",
-     "precip_in": 0.14
-    },
     {
      "date": "2026-12-18",
      "label": "Fri Dec 18",
@@ -111,189 +102,18 @@
      "date": "2026-12-19",
      "label": "Sat Dec 19",
      "precip_in": 0
+    },
+    {
+     "date": "2026-12-20",
+     "label": "Sun Dec 20",
+     "precip_in": 0
     }
    ],
-   "total_72h_in": 0.14,
+   "total_72h_in": 0,
    "today_so_far_in": 0,
-   "forecast_next_3d_in": 0.22
+   "forecast_next_3d_in": 0.98
   },
   "days": [
-   {
-    "date": "2026-12-20",
-    "label": {
-     "weekday": "Sunday",
-     "short": "Sun Dec 20",
-     "date": "Dec 20"
-    },
-    "weather": {
-     "high_f": 57,
-     "low_f": 34,
-     "feels_high_f": 49,
-     "feels_low_f": 28,
-     "sky": "Clear",
-     "sky_worst": "Clear",
-     "worst_code": 0,
-     "wind_max_kt": 10,
-     "gust_max_kt": 21,
-     "wind_dir": "SW",
-     "wind_text": "SW 10 kt, gusts 21 kt",
-     "daylight_wind_kt": 10,
-     "daylight_gust_kt": 21,
-     "daylight_wind_dir": "SW",
-     "daylight_wind_text": "SW 10 kt, gusts 21 kt",
-     "precip_in": 0,
-     "pop_max": 0,
-     "cloud_avg": 0,
-     "humidity_avg": 63,
-     "pressure": {
-      "morning_inhg": 30.08,
-      "midday_inhg": 30.05,
-      "evening_inhg": 30.02,
-      "change_6a_6p_inhg": -0.06,
-      "trend": "Falling",
-      "change_24h_inhg": -0.05
-     },
-     "snapshots": [
-      {
-       "label": "Morning",
-       "temp_f": 35,
-       "feels_f": 29,
-       "wind_kt": 3,
-       "gust_kt": 8,
-       "wind_dir": "SE",
-       "wind_text": "SE 3 kt, gusts 8 kt",
-       "pop": 0,
-       "cloud": 0,
-       "pressure_inhg": 30.07,
-       "sky": "Clear"
-      },
-      {
-       "label": "Midday",
-       "temp_f": 54,
-       "feels_f": 46,
-       "wind_kt": 9,
-       "gust_kt": 20,
-       "wind_dir": "SW",
-       "wind_text": "SW 9 kt, gusts 20 kt",
-       "pop": 0,
-       "cloud": 0,
-       "pressure_inhg": 30.05,
-       "sky": "Clear"
-      },
-      {
-       "label": "Evening",
-       "temp_f": 50,
-       "feels_f": 44,
-       "wind_kt": 7,
-       "gust_kt": 17,
-       "wind_dir": "SSW",
-       "wind_text": "SSW 7 kt, gusts 17 kt",
-       "pop": 0,
-       "cloud": 0,
-       "pressure_inhg": 29.99,
-       "sky": "Clear"
-      }
-     ],
-     "sunrise": "2026-12-20T06:59-06:00",
-     "sunset": "2026-12-20T16:38-06:00"
-    },
-    "solunar": {
-     "phase_name": "Waxing Gibbous",
-     "illum_pct": 85,
-     "phase_note": "Full moon Wed 12/23 7:28 PM",
-     "moonrise": "2026-12-20T13:27-06:00",
-     "moonset": "2026-12-20T03:06-06:00",
-     "moonrise_label": "1:27 PM",
-     "moonset_label": "3:06 AM",
-     "sunrise_label": "6:59 AM",
-     "sunset_label": "4:38 PM",
-     "first_light_label": "6:30 AM",
-     "last_light_label": "5:07 PM",
-     "majors": [
-      {
-       "type": "Major",
-       "cause": "Moon underfoot",
-       "center": "2026-12-20T08:20-06:00",
-       "start": "2026-12-20T13:20:00.000Z",
-       "end": "2026-12-20T15:20:00.000Z",
-       "label": "7:20 AM - 9:20 AM",
-       "center_label": "8:20 AM"
-      },
-      {
-       "type": "Major",
-       "cause": "Moon overhead",
-       "center": "2026-12-20T20:48-06:00",
-       "start": "2026-12-21T01:48:00.000Z",
-       "end": "2026-12-21T03:48:00.000Z",
-       "label": "7:48 PM - 9:48 PM",
-       "center_label": "8:48 PM"
-      }
-     ],
-     "minors": [
-      {
-       "type": "Minor",
-       "cause": "Moonset",
-       "center": "2026-12-20T03:06-06:00",
-       "start": "2026-12-20T08:36:00.000Z",
-       "end": "2026-12-20T09:36:00.000Z",
-       "label": "2:36 AM - 3:36 AM",
-       "center_label": "3:06 AM"
-      },
-      {
-       "type": "Minor",
-       "cause": "Moonrise",
-       "center": "2026-12-20T13:27-06:00",
-       "start": "2026-12-20T18:57:00.000Z",
-       "end": "2026-12-20T19:57:00.000Z",
-       "label": "12:57 PM - 1:57 PM",
-       "center_label": "1:27 PM"
-      }
-     ],
-     "score": 67,
-     "rating": "Good",
-     "best": {
-      "label": "7:20 AM - 9:20 AM",
-      "cause": "Moon underfoot",
-      "overlaps_low_light": true
-     }
-    },
-    "astro": {
-     "date": "2026-12-20",
-     "sunrise": "2026-12-20T06:59-06:00",
-     "sunset": "2026-12-20T16:38-06:00",
-     "first_light": "2026-12-20T06:30-06:00",
-     "last_light": "2026-12-20T17:07-06:00",
-     "moonrise": "2026-12-20T13:27-06:00",
-     "moonset": "2026-12-20T03:06-06:00",
-     "moon_overhead": "2026-12-20T20:48-06:00",
-     "moon_underfoot": "2026-12-20T08:20-06:00",
-     "illum_pct": 84.5,
-     "phase_angle": 133.8,
-     "next_full_moon": "2026-12-23T19:28-06:00",
-     "next_new_moon": "2027-01-07T14:25-06:00",
-     "prev_full_moon": "2026-11-24T08:54-06:00",
-     "prev_new_moon": "2026-12-08T18:52-06:00"
-    },
-    "comfort": {
-     "score": 75,
-     "label": "Good",
-     "reasons": [
-      "feels like 28°F early"
-     ]
-    },
-    "fish": {
-     "score": 76,
-     "label": "Good",
-     "reasons": [
-      "level near winter pool",
-      "level steady",
-      "above-average current",
-      "muddy water",
-      "barometer falling slowly"
-     ]
-    },
-    "bottom_line": "Water 354.60 ft and steady (normal for winter pool) and muddy. Clear, 34°F to 57°F, wind SW 10 kt, gusts 21 kt. Best solunar window 7:20 AM - 9:20 AM (moon underfoot). Comfort good and fishing good."
-   },
    {
     "date": "2026-12-21",
     "label": {
@@ -302,71 +122,71 @@
      "date": "Dec 21"
     },
     "weather": {
-     "high_f": 58,
-     "low_f": 36,
+     "high_f": 59,
+     "low_f": 40,
      "feels_high_f": 54,
-     "feels_low_f": 30,
+     "feels_low_f": 34,
      "sky": "Clear",
-     "sky_worst": "Mostly clear",
-     "worst_code": 1,
-     "wind_max_kt": 6,
-     "gust_max_kt": 15,
+     "sky_worst": "Overcast",
+     "worst_code": 3,
+     "wind_max_kt": 7,
+     "gust_max_kt": 16,
      "wind_dir": "SSW",
-     "wind_text": "SSW 6 kt, gusts 15 kt",
-     "daylight_wind_kt": 6,
-     "daylight_gust_kt": 15,
+     "wind_text": "SSW 7 kt, gusts 16 kt",
+     "daylight_wind_kt": 7,
+     "daylight_gust_kt": 16,
      "daylight_wind_dir": "SSW",
-     "daylight_wind_text": "SSW 6 kt, gusts 15 kt",
+     "daylight_wind_text": "SSW 7 kt, gusts 16 kt",
      "precip_in": 0,
-     "pop_max": 1,
-     "cloud_avg": 3,
-     "humidity_avg": 78,
+     "pop_max": 0,
+     "cloud_avg": 1,
+     "humidity_avg": 66,
      "pressure": {
-      "morning_inhg": 30.06,
-      "midday_inhg": 30.07,
-      "evening_inhg": 30.03,
-      "change_6a_6p_inhg": -0.02,
+      "morning_inhg": 30.01,
+      "midday_inhg": 30.04,
+      "evening_inhg": 30,
+      "change_6a_6p_inhg": -0.01,
       "trend": "Steady",
       "change_24h_inhg": -0.03
      },
      "snapshots": [
       {
        "label": "Morning",
-       "temp_f": 37,
-       "feels_f": 32,
+       "temp_f": 41,
+       "feels_f": 35,
        "wind_kt": 4,
-       "gust_kt": 7,
-       "wind_dir": "S",
-       "wind_text": "S 4 kt, gusts 7 kt",
-       "pop": 1,
+       "gust_kt": 11,
+       "wind_dir": "SSE",
+       "wind_text": "SSE 4 kt, gusts 11 kt",
+       "pop": 0,
        "cloud": 0,
-       "pressure_inhg": 30.09,
+       "pressure_inhg": 30.06,
        "sky": "Clear"
       },
       {
        "label": "Midday",
-       "temp_f": 54,
-       "feels_f": 49,
+       "temp_f": 55,
+       "feels_f": 51,
        "wind_kt": 6,
-       "gust_kt": 14,
+       "gust_kt": 11,
        "wind_dir": "SSW",
-       "wind_text": "SSW 6 kt, gusts 14 kt",
+       "wind_text": "SSW 6 kt, gusts 11 kt",
        "pop": 0,
-       "cloud": 3,
-       "pressure_inhg": 30.07,
+       "cloud": 2,
+       "pressure_inhg": 30.04,
        "sky": "Clear"
       },
       {
        "label": "Evening",
-       "temp_f": 52,
+       "temp_f": 53,
        "feels_f": 49,
        "wind_kt": 5,
        "gust_kt": 14,
        "wind_dir": "SSW",
        "wind_text": "SSW 5 kt, gusts 14 kt",
        "pop": 0,
-       "cloud": 7,
-       "pressure_inhg": 30.01,
+       "cloud": 0,
+       "pressure_inhg": 30,
        "sky": "Clear"
       }
      ],
@@ -451,10 +271,10 @@
      "prev_new_moon": "2026-12-08T18:52-06:00"
     },
     "comfort": {
-     "score": 75,
-     "label": "Good",
+     "score": 88,
+     "label": "Great",
      "reasons": [
-      "feels like 30°F early"
+      "cold start, feels like 34°F"
      ]
     },
     "fish": {
@@ -468,7 +288,7 @@
       "steady barometer"
      ]
     },
-    "bottom_line": "Water 354.60 ft and steady (normal for winter pool) and muddy. Clear, 36°F to 58°F, wind SSW 6 kt, gusts 15 kt. Best solunar window 8:18 AM - 10:18 AM (moon underfoot). Comfort good and fishing good."
+    "bottom_line": "Water 354.70 ft and rising (normal for winter pool) and muddy. Clear, 40°F to 59°F, wind SSW 7 kt, gusts 16 kt. Best solunar window 8:18 AM - 10:18 AM (moon underfoot). Comfort great and fishing good."
    },
    {
     "date": "2026-12-22",
@@ -478,71 +298,71 @@
      "date": "Dec 22"
     },
     "weather": {
-     "high_f": 61,
+     "high_f": 64,
      "low_f": 42,
-     "feels_high_f": 54,
+     "feels_high_f": 59,
      "feels_low_f": 37,
-     "sky": "Clear, showers later",
-     "sky_worst": "Showers",
-     "worst_code": 81,
-     "wind_max_kt": 14,
+     "sky": "Clear, heavy rain later",
+     "sky_worst": "Heavy rain",
+     "worst_code": 65,
+     "wind_max_kt": 15,
      "gust_max_kt": 33,
      "wind_dir": "SSE",
-     "wind_text": "SSE 14 kt, gusts 33 kt",
-     "daylight_wind_kt": 11,
-     "daylight_gust_kt": 27,
-     "daylight_wind_dir": "SSE",
-     "daylight_wind_text": "SSE 11 kt, gusts 27 kt",
-     "precip_in": 0.22,
-     "pop_max": 93,
-     "cloud_avg": 29,
+     "wind_text": "SSE 15 kt, gusts 33 kt",
+     "daylight_wind_kt": 10,
+     "daylight_gust_kt": 23,
+     "daylight_wind_dir": "S",
+     "daylight_wind_text": "S 10 kt, gusts 23 kt",
+     "precip_in": 0.71,
+     "pop_max": 89,
+     "cloud_avg": 31,
      "humidity_avg": 75,
      "pressure": {
-      "morning_inhg": 29.99,
-      "midday_inhg": 29.93,
-      "evening_inhg": 29.85,
-      "change_6a_6p_inhg": -0.14,
+      "morning_inhg": 30,
+      "midday_inhg": 29.92,
+      "evening_inhg": 29.8,
+      "change_6a_6p_inhg": -0.2,
       "trend": "Falling",
-      "change_24h_inhg": null
+      "change_24h_inhg": -0.27
      },
      "snapshots": [
       {
        "label": "Morning",
        "temp_f": 43,
-       "feels_f": 39,
-       "wind_kt": 5,
-       "gust_kt": 15,
-       "wind_dir": "S",
-       "wind_text": "S 5 kt, gusts 15 kt",
+       "feels_f": 38,
+       "wind_kt": 4,
+       "gust_kt": 11,
+       "wind_dir": "SSE",
+       "wind_text": "SSE 4 kt, gusts 11 kt",
        "pop": 0,
-       "cloud": 8,
-       "pressure_inhg": 30,
+       "cloud": 0,
+       "pressure_inhg": 29.99,
        "sky": "Clear"
       },
       {
        "label": "Midday",
-       "temp_f": 59,
-       "feels_f": 53,
+       "temp_f": 60,
+       "feels_f": 56,
        "wind_kt": 10,
        "gust_kt": 21,
        "wind_dir": "S",
        "wind_text": "S 10 kt, gusts 21 kt",
-       "pop": 33,
-       "cloud": 12,
-       "pressure_inhg": 29.93,
-       "sky": "Overcast"
+       "pop": 1,
+       "cloud": 16,
+       "pressure_inhg": 29.92,
+       "sky": "Clear"
       },
       {
        "label": "Evening",
-       "temp_f": 56,
-       "feels_f": 49,
-       "wind_kt": 11,
-       "gust_kt": 27,
+       "temp_f": 59,
+       "feels_f": 55,
+       "wind_kt": 8,
+       "gust_kt": 21,
        "wind_dir": "SSE",
-       "wind_text": "SSE 11 kt, gusts 27 kt",
-       "pop": 33,
-       "cloud": 100,
-       "pressure_inhg": 29.85,
+       "wind_text": "SSE 8 kt, gusts 21 kt",
+       "pop": 8,
+       "cloud": 92,
+       "pressure_inhg": 29.81,
        "sky": "Overcast"
       }
      ],
@@ -627,78 +447,251 @@
      "prev_new_moon": "2026-12-08T18:52-06:00"
     },
     "comfort": {
-     "score": 45,
-     "label": "Bundle Up",
+     "score": 55,
+     "label": "Fair",
      "reasons": [
       "cold start, feels like 37°F",
-      "breeze 11 kt",
-      "gusts 27 kt",
-      "93% rain chance"
+      "gusts 23 kt",
+      "89% rain chance"
      ]
     },
     "fish": {
-     "score": 71,
-     "label": "Good",
+     "score": 59,
+     "label": "Fair",
+     "reasons": [
+      "level near winter pool",
+      "level steady",
+      "above-average current",
+      "muddy water",
+      "barometer falling fast",
+      "gusts 23 kt",
+      "heavy rain"
+     ]
+    },
+    "bottom_line": "Water 354.70 ft and rising (normal for winter pool) and muddy. Clear, heavy rain later, 42°F to 64°F, wind S 10 kt, gusts 23 kt, 89% rain chance. Best solunar window 9:22 AM - 11:22 AM (moon underfoot). Comfort fair and fishing fair."
+   },
+   {
+    "date": "2026-12-23",
+    "label": {
+     "weekday": "Wednesday",
+     "short": "Wed Dec 23",
+     "date": "Dec 23"
+    },
+    "weather": {
+     "high_f": 65,
+     "low_f": 43,
+     "feels_high_f": 61,
+     "feels_low_f": 33,
+     "sky": "Overcast, thunderstorms later",
+     "sky_worst": "Thunderstorms",
+     "worst_code": 95,
+     "wind_max_kt": 16,
+     "gust_max_kt": 36,
+     "wind_dir": "SSW",
+     "wind_text": "SSW 16 kt, gusts 36 kt",
+     "daylight_wind_kt": 16,
+     "daylight_gust_kt": 32,
+     "daylight_wind_dir": "SSW",
+     "daylight_wind_text": "SSW 16 kt, gusts 32 kt",
+     "precip_in": 0.27,
+     "pop_max": 96,
+     "cloud_avg": 90,
+     "humidity_avg": 83,
+     "pressure": {
+      "morning_inhg": 29.6,
+      "midday_inhg": 29.52,
+      "evening_inhg": 29.47,
+      "change_6a_6p_inhg": -0.13,
+      "trend": "Falling",
+      "change_24h_inhg": null
+     },
+     "snapshots": [
+      {
+       "label": "Morning",
+       "temp_f": 60,
+       "feels_f": 56,
+       "wind_kt": 15,
+       "gust_kt": 31,
+       "wind_dir": "S",
+       "wind_text": "S 15 kt, gusts 31 kt",
+       "pop": 96,
+       "cloud": 100,
+       "pressure_inhg": 29.61,
+       "sky": "Light drizzle"
+      },
+      {
+       "label": "Midday",
+       "temp_f": 63,
+       "feels_f": 60,
+       "wind_kt": 14,
+       "gust_kt": 27,
+       "wind_dir": "S",
+       "wind_text": "S 14 kt, gusts 27 kt",
+       "pop": 82,
+       "cloud": 100,
+       "pressure_inhg": 29.52,
+       "sky": "Overcast"
+      },
+      {
+       "label": "Evening",
+       "temp_f": 63,
+       "feels_f": 59,
+       "wind_kt": 15,
+       "gust_kt": 32,
+       "wind_dir": "S",
+       "wind_text": "S 15 kt, gusts 32 kt",
+       "pop": 82,
+       "cloud": 56,
+       "pressure_inhg": 29.43,
+       "sky": "Drizzle"
+      }
+     ],
+     "sunrise": "2026-12-23T07:01-06:00",
+     "sunset": "2026-12-23T16:40-06:00"
+    },
+    "solunar": {
+     "phase_name": "Full Moon",
+     "illum_pct": 100,
+     "phase_note": "Full moon Wed 12/23 7:28 PM",
+     "moonrise": "2026-12-23T16:12-06:00",
+     "moonset": "2026-12-23T06:47-06:00",
+     "moonrise_label": "4:12 PM",
+     "moonset_label": "6:47 AM",
+     "sunrise_label": "7:01 AM",
+     "sunset_label": "4:40 PM",
+     "first_light_label": "6:32 AM",
+     "last_light_label": "5:09 PM",
+     "majors": [
+      {
+       "type": "Major",
+       "cause": "Moon underfoot",
+       "center": "2026-12-23T11:29-06:00",
+       "start": "2026-12-23T16:29:00.000Z",
+       "end": "2026-12-23T18:29:00.000Z",
+       "label": "10:29 AM - 12:29 PM",
+       "center_label": "11:29 AM"
+      }
+     ],
+     "minors": [
+      {
+       "type": "Minor",
+       "cause": "Moonset",
+       "center": "2026-12-23T06:47-06:00",
+       "start": "2026-12-23T12:17:00.000Z",
+       "end": "2026-12-23T13:17:00.000Z",
+       "label": "6:17 AM - 7:17 AM",
+       "center_label": "6:47 AM"
+      },
+      {
+       "type": "Minor",
+       "cause": "Moonrise",
+       "center": "2026-12-23T16:12-06:00",
+       "start": "2026-12-23T21:42:00.000Z",
+       "end": "2026-12-23T22:42:00.000Z",
+       "label": "3:42 PM - 4:42 PM",
+       "center_label": "4:12 PM"
+      }
+     ],
+     "score": 76,
+     "rating": "Good",
+     "best": {
+      "label": "10:29 AM - 12:29 PM",
+      "cause": "Moon underfoot",
+      "overlaps_low_light": false
+     }
+    },
+    "astro": {
+     "date": "2026-12-23",
+     "sunrise": "2026-12-23T07:01-06:00",
+     "sunset": "2026-12-23T16:40-06:00",
+     "first_light": "2026-12-23T06:32-06:00",
+     "last_light": "2026-12-23T17:09-06:00",
+     "moonrise": "2026-12-23T16:12-06:00",
+     "moonset": "2026-12-23T06:47-06:00",
+     "moon_overhead": null,
+     "moon_underfoot": "2026-12-23T11:29-06:00",
+     "illum_pct": 99.7,
+     "phase_angle": 175.54,
+     "next_full_moon": "2026-12-23T19:28-06:00",
+     "next_new_moon": "2027-01-07T14:25-06:00",
+     "prev_full_moon": "2026-11-24T08:54-06:00",
+     "prev_new_moon": "2026-12-08T18:52-06:00"
+    },
+    "comfort": {
+     "score": 13,
+     "label": "Rough",
+     "reasons": [
+      "cold start, feels like 33°F",
+      "wind 16 kt",
+      "gusts 32 kt",
+      "96% rain chance",
+      "thunderstorms"
+     ]
+    },
+    "fish": {
+     "score": 58,
+     "label": "Fair",
      "reasons": [
       "level near winter pool",
       "level steady",
       "above-average current",
       "muddy water",
       "barometer falling slowly",
-      "gusts 27 kt"
+      "gusts 32 kt",
+      "thunderstorms"
      ]
     },
-    "bottom_line": "Water 354.60 ft and steady (normal for winter pool) and muddy. Clear, showers later, 42°F to 61°F, wind SSE 11 kt, gusts 27 kt, 93% rain chance. Best solunar window 9:22 AM - 11:22 AM (moon underfoot). Comfort bundle up and fishing good."
+    "bottom_line": "Water 354.70 ft and rising (normal for winter pool) and muddy. Overcast, thunderstorms later, 43°F to 65°F, wind SSW 16 kt, gusts 32 kt, 96% rain chance. Best solunar window 10:29 AM - 12:29 PM (moon underfoot). Comfort rough and fishing fair."
    }
   ],
   "nws": [
    {
-    "name": "This Afternoon",
-    "start": "2026-12-20T15:00:00-06:00",
-    "temp_f": 56,
-    "wind": "SSW 7 mph",
+    "name": "Today",
+    "start": "2026-12-21T07:00:00-06:00",
+    "temp_f": 60,
+    "wind": "S 5 mph",
     "short": "Sunny",
     "pop": 0
    },
    {
     "name": "Tonight",
-    "start": "2026-12-20T18:00:00-06:00",
-    "temp_f": 36,
-    "wind": "SSW 5 mph",
-    "short": "Clear",
-    "pop": 1
-   },
-   {
-    "name": "Monday",
-    "start": "2026-12-21T06:00:00-06:00",
-    "temp_f": 60,
-    "wind": "S 5 mph",
-    "short": "Sunny",
-    "pop": 1
-   },
-   {
-    "name": "Monday Night",
     "start": "2026-12-21T18:00:00-06:00",
     "temp_f": 43,
     "wind": "S 5 mph",
     "short": "Clear",
-    "pop": 1
+    "pop": 0
    },
    {
     "name": "Tuesday",
     "start": "2026-12-22T06:00:00-06:00",
-    "temp_f": 64,
+    "temp_f": 65,
     "wind": "SSE 5 to 8 mph",
-    "short": "Mostly Sunny then Rain Showers Likely",
-    "pop": 73
+    "short": "Sunny then Chance Rain Showers",
+    "pop": 31
    },
    {
     "name": "Tuesday Night",
     "start": "2026-12-22T18:00:00-06:00",
-    "temp_f": 53,
-    "wind": "SSE 7 to 12 mph",
-    "short": "Rain Showers",
+    "temp_f": 52,
+    "wind": "SSE 6 to 12 mph",
+    "short": "Showers And Thunderstorms",
     "pop": 100
+   },
+   {
+    "name": "Wednesday",
+    "start": "2026-12-23T06:00:00-06:00",
+    "temp_f": 66,
+    "wind": "S 9 to 13 mph",
+    "short": "Rain Showers",
+    "pop": 96
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2026-12-23T18:00:00-06:00",
+    "temp_f": 26,
+    "wind": "WSW 9 to 13 mph",
+    "short": "Slight Chance Rain Showers then Mostly Cloudy",
+    "pop": 19
    }
   ],
   "report": {
@@ -706,7 +699,7 @@
    "author": "The Insider's Cast",
    "date": "2026-12-11",
    "date_label": "December 11, 2026",
-   "age_days": 9,
+   "age_days": 10,
    "summary": "Kentucky Lake is stained, while Lake Barkley is muddy and also experiencing above-average discharge",
    "url": "https://www.explorekentuckylake.com/fishing/reports/insiders-cast/",
    "source": "Explore Kentucky Lake fishing reports"
@@ -717,7 +710,7 @@
   },
   "inputs": {
    "raw": {
-    "fetched_at": "2026-12-20T15:13:50-06:00",
+    "fetched_at": "2026-12-21T07:53:01-06:00",
     "location": {
      "name": "Linton Park (Linton Public Use Area) boat ramp",
      "address": "6511 Linton Rd, Cadiz, KY 42211",
@@ -729,7 +722,7 @@
     "open_meteo": {
      "latitude": 36.69376,
      "longitude": -87.90478,
-     "generationtime_ms": 0.45561790466308594,
+     "generationtime_ms": 0.4729032516479492,
      "utc_offset_seconds": -21600,
      "timezone": "America/Chicago",
      "timezone_abbreviation": "GMT-6",
@@ -750,30 +743,6 @@
      },
      "hourly": {
       "time": [
-       "2026-12-16T00:00",
-       "2026-12-16T01:00",
-       "2026-12-16T02:00",
-       "2026-12-16T03:00",
-       "2026-12-16T04:00",
-       "2026-12-16T05:00",
-       "2026-12-16T06:00",
-       "2026-12-16T07:00",
-       "2026-12-16T08:00",
-       "2026-12-16T09:00",
-       "2026-12-16T10:00",
-       "2026-12-16T11:00",
-       "2026-12-16T12:00",
-       "2026-12-16T13:00",
-       "2026-12-16T14:00",
-       "2026-12-16T15:00",
-       "2026-12-16T16:00",
-       "2026-12-16T17:00",
-       "2026-12-16T18:00",
-       "2026-12-16T19:00",
-       "2026-12-16T20:00",
-       "2026-12-16T21:00",
-       "2026-12-16T22:00",
-       "2026-12-16T23:00",
        "2026-12-17T00:00",
        "2026-12-17T01:00",
        "2026-12-17T02:00",
@@ -917,33 +886,33 @@
        "2026-12-22T20:00",
        "2026-12-22T21:00",
        "2026-12-22T22:00",
-       "2026-12-22T23:00"
+       "2026-12-22T23:00",
+       "2026-12-23T00:00",
+       "2026-12-23T01:00",
+       "2026-12-23T02:00",
+       "2026-12-23T03:00",
+       "2026-12-23T04:00",
+       "2026-12-23T05:00",
+       "2026-12-23T06:00",
+       "2026-12-23T07:00",
+       "2026-12-23T08:00",
+       "2026-12-23T09:00",
+       "2026-12-23T10:00",
+       "2026-12-23T11:00",
+       "2026-12-23T12:00",
+       "2026-12-23T13:00",
+       "2026-12-23T14:00",
+       "2026-12-23T15:00",
+       "2026-12-23T16:00",
+       "2026-12-23T17:00",
+       "2026-12-23T18:00",
+       "2026-12-23T19:00",
+       "2026-12-23T20:00",
+       "2026-12-23T21:00",
+       "2026-12-23T22:00",
+       "2026-12-23T23:00"
       ],
       "temperature_2m": [
-       30.1,
-       29.6,
-       29.3,
-       29,
-       27.9,
-       26,
-       25.7,
-       25.8,
-       28.1,
-       32.2,
-       35.7,
-       39.3,
-       42.6,
-       45.2,
-       46.9,
-       47.4,
-       47,
-       42.4,
-       40.7,
-       40.3,
-       39.5,
-       40,
-       39.5,
-       39.8,
        39.1,
        39.1,
        40.5,
@@ -1030,90 +999,90 @@
        51.3,
        54.5,
        56.7,
-       55.9,
-       55.7,
-       53.1,
-       49.5,
-       47.3,
-       46.1,
+       57.8,
+       58.1,
+       56,
+       53.2,
+       51.5,
+       50,
+       48.4,
+       48.3,
+       48.4,
+       47.1,
+       46.4,
+       45,
+       44.3,
+       43.3,
+       42.3,
+       41.7,
+       40.5,
+       39.6,
+       42.2,
+       46.7,
+       49.4,
+       52.6,
+       55.4,
+       57.7,
+       58.8,
+       58.9,
+       57,
+       52.6,
+       50.1,
+       48.4,
+       47.5,
+       47.4,
+       47.5,
+       47.9,
+       45.7,
        45.2,
-       45.5,
        44.8,
-       43.5,
-       42.2,
-       41.1,
-       40,
-       38.8,
-       38.1,
-       37.5,
-       37,
-       36.2,
-       38.3,
-       44.4,
-       48.2,
-       51.2,
-       53.8,
-       56.2,
-       57.9,
-       58,
-       55.7,
-       51.1,
-       48.6,
-       46.9,
-       46.6,
-       46.5,
-       45.9,
-       45.3,
-       44.6,
-       43.7,
-       43.1,
-       42.4,
-       42.1,
-       42.2,
-       42.1,
-       42.5,
-       45.8,
-       51.3,
+       44.3,
+       43.4,
+       42.9,
+       42.6,
+       42.3,
+       44.7,
+       50.5,
        55.2,
-       57.6,
-       59.4,
-       61,
+       58.1,
+       60.6,
+       62.1,
+       63.5,
+       63.2,
        61.3,
+       58.8,
+       58.1,
+       59,
+       54.4,
+       51.9,
+       54.3,
+       55.6,
+       56.3,
+       56.6,
+       57.6,
+       57.8,
+       58.5,
        59.9,
-       56.7,
-       55.1,
-       55.3,
-       55.4,
-       54.7,
-       55.3,
-       55.4,
-       55
+       60.8,
+       59.6,
+       59,
+       60.4,
+       61.7,
+       62.6,
+       63.3,
+       63.7,
+       64.8,
+       64.4,
+       63.7,
+       63.3,
+       62,
+       55.9,
+       51.1,
+       47.6,
+       46,
+       43.3
       ],
       "apparent_temperature": [
-       24.6,
-       23.5,
-       23.6,
-       22.9,
-       21.7,
-       19.5,
-       19.3,
-       19.5,
-       22.1,
-       25.7,
-       28.5,
-       32.5,
-       35.1,
-       37.9,
-       39.5,
-       40.6,
-       40.6,
-       36.2,
-       34.3,
-       34.3,
-       33.2,
-       33.8,
-       33.2,
-       32.5,
        32.1,
        31.9,
        33.8,
@@ -1200,90 +1169,90 @@
        43.5,
        46.3,
        49.3,
-       47.7,
-       48.2,
-       46.6,
-       43,
-       41.5,
-       40,
-       38.8,
-       38.7,
-       39,
-       37.4,
-       36.4,
-       35.2,
-       33.7,
-       32.9,
-       32.4,
-       31.7,
-       31.1,
-       30.2,
-       33.5,
-       39.4,
-       43,
-       46.3,
-       49.2,
-       52,
-       54,
-       54,
-       52.5,
-       47.9,
-       45.4,
-       43,
-       42.7,
-       42.3,
-       41.6,
-       40.6,
-       39.5,
-       38.6,
-       37.8,
-       36.9,
-       37,
-       37.2,
-       37.3,
-       37.7,
-       41.5,
-       46.6,
-       50.4,
-       52.5,
-       53.5,
-       54.1,
-       54.4,
-       52.7,
-       49.4,
+       50.1,
+       50.1,
        48,
-       48.5,
-       48.6,
-       48.8,
-       49.9,
-       49.2,
-       49.3
+       46.9,
+       45.6,
+       43.7,
+       42.2,
+       41.8,
+       41.5,
+       40.9,
+       40.3,
+       38.9,
+       37.1,
+       36.8,
+       35.9,
+       36,
+       34.6,
+       33.8,
+       37.1,
+       40.5,
+       44,
+       48.1,
+       51.1,
+       53.3,
+       54.2,
+       54.3,
+       53,
+       48.9,
+       46.4,
+       44.5,
+       43.3,
+       43.3,
+       42.6,
+       43,
+       40.7,
+       40.3,
+       39.8,
+       39.4,
+       38.5,
+       37.7,
+       37.4,
+       37.2,
+       40.2,
+       45.3,
+       50.6,
+       53.5,
+       56.2,
+       57.9,
+       59,
+       59.2,
+       57,
+       54.5,
+       53.1,
+       51,
+       45.8,
+       45,
+       48.7,
+       49.3,
+       50,
+       50.4,
+       51.3,
+       52.4,
+       54.1,
+       56.6,
+       55.9,
+       55.7,
+       55.1,
+       57.3,
+       58.8,
+       59.5,
+       60.5,
+       60.2,
+       60.9,
+       60.1,
+       59.6,
+       59.1,
+       56.8,
+       46.5,
+       41.7,
+       37.5,
+       35.8,
+       32.5
       ],
       "precipitation_probability": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
        0,
        3,
        5,
@@ -1387,73 +1356,73 @@
        0,
        0,
        0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
        1,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       33,
-       33,
-       33,
-       33,
-       33,
-       33,
-       93,
-       93,
-       93,
-       93,
-       93
+       3,
+       6,
+       7,
+       8,
+       8,
+       89,
+       89,
+       89,
+       89,
+       89,
+       89,
+       96,
+       96,
+       96,
+       96,
+       96,
+       96,
+       73,
+       73,
+       73,
+       73,
+       73,
+       73,
+       82,
+       82,
+       82,
+       82,
+       82,
+       82,
+       38,
+       38,
+       38,
+       38,
+       38
       ],
       "precipitation": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
        0,
        0,
        0,
@@ -1593,37 +1562,37 @@
        0,
        0,
        0,
-       0.004,
+       0,
+       0.283,
+       0.354,
+       0.042,
+       0.028,
+       0.044,
+       0.012,
+       0,
+       0,
+       0,
+       0.016,
+       0.02,
        0.004,
        0.024,
-       0.067,
-       0.122
+       0,
+       0,
+       0,
+       0,
+       0,
+       0.012,
+       0.051,
+       0.059,
+       0.024,
+       0.008,
+       0,
+       0,
+       0,
+       0,
+       0
       ],
       "wind_speed_10m": [
-       1.8,
-       2.5,
-       1.6,
-       2.2,
-       2.5,
-       3.1,
-       2.6,
-       2.8,
-       2.5,
-       4.2,
-       5.7,
-       4.7,
-       6,
-       6.2,
-       6.3,
-       5,
-       3.6,
-       3.9,
-       4.6,
-       4,
-       4.2,
-       3.6,
-       4.1,
-       5.4,
        4.8,
        5.1,
        4.8,
@@ -1710,90 +1679,90 @@
        8.5,
        9,
        8.3,
-       9.7,
-       9.1,
-       6.6,
-       6.7,
-       5.2,
-       5.6,
-       6,
-       7,
-       4.8,
-       4.9,
-       4.1,
-       4.3,
-       4.8,
-       4.4,
-       4.1,
-       4,
-       4.1,
-       4.2,
-       3.1,
-       4.7,
-       5.7,
-       6.1,
-       6.1,
-       6,
-       6,
-       6.4,
-       5,
-       4.3,
-       3.9,
-       4.4,
-       4.9,
+       8.9,
+       8.9,
+       9.2,
        5.3,
-       5.1,
-       5.3,
-       5.3,
-       4.9,
-       4.9,
-       4.9,
-       4.3,
-       4.4,
        4.3,
        4.5,
+       4.4,
+       5,
        5.3,
-       8.6,
+       3.6,
+       3.6,
+       3.2,
+       5.5,
+       4.3,
+       4,
+       3.2,
+       4.1,
+       3.8,
+       3.3,
+       6.1,
+       5.5,
+       4.6,
+       5,
+       6,
+       6.6,
+       6.7,
+       5.3,
+       4.1,
+       4.1,
+       4.3,
+       4.9,
+       5.3,
+       6,
+       6.2,
+       5.7,
+       5.1,
+       5.3,
+       4.7,
+       4.1,
+       4.4,
+       4.3,
+       4.2,
+       4.2,
+       7.4,
+       8.4,
        9.6,
-       9.6,
-       10.1,
-       10.3,
-       9.8,
+       9.7,
        9.5,
        9.3,
-       9.8,
-       10.6,
+       8.6,
+       8.3,
+       7.4,
+       8,
+       11.6,
+       14,
        12.3,
+       12.3,
+       14.6,
+       15.1,
+       15,
+       15.3,
+       14.4,
+       13,
        11.9,
-       11.9,
+       15.2,
+       13.1,
+       12.6,
+       11.7,
+       12,
+       12.7,
+       12.4,
        13.9,
-       13.6
+       15,
+       15.7,
+       14.9,
+       14,
+       14.2,
+       15.2,
+       13.9,
+       13.9,
+       14.3,
+       15.2
       ],
       "wind_gusts_10m": [
-       4.9,
-       5.1,
-       3.9,
-       5.1,
-       3.3,
-       5.1,
-       6.6,
-       3.9,
-       6.6,
-       7.8,
-       8.7,
-       7.2,
-       10.9,
-       12.1,
-       12.1,
-       10.1,
-       10.7,
-       8.2,
-       10.5,
-       11.9,
-       12.1,
-       11.3,
-       11.7,
-       12.8,
        11.7,
        11.7,
        11.7,
@@ -1880,90 +1849,90 @@
        20.4,
        19.6,
        19,
+       19.2,
        20.2,
-       21.2,
-       16.7,
-       13.6,
-       11.9,
-       12.2,
-       13,
-       14.6,
-       11.3,
-       9.9,
-       8.9,
-       9.5,
-       8.9,
-       8.4,
-       7.8,
-       6.4,
-       4.7,
-       6.2,
-       7,
-       11.7,
+       20.4,
+       15.4,
        11.1,
-       12.6,
-       13.2,
-       14.4,
-       14.6,
-       14.8,
-       14.4,
+       10.9,
+       10.1,
+       10.9,
+       15,
+       8.7,
        9.1,
-       9.3,
-       9.3,
-       12.1,
-       12.4,
-       12.1,
-       12.2,
-       12.1,
-       11.1,
+       6.8,
+       6.4,
+       6.2,
+       8,
+       7.4,
+       8.2,
+       6.8,
        10.7,
-       11.5,
-       11.1,
+       16.3,
+       13.4,
        11.3,
-       11.5,
+       9.7,
+       10.5,
+       13,
+       14.4,
+       14.2,
+       9.7,
+       10.3,
+       10.3,
+       11.9,
+       12.6,
+       13.4,
+       13.6,
+       12.8,
        12.2,
-       14.8,
-       24.5,
-       24.4,
-       21.3,
-       19.7,
-       18.3,
-       17.7,
-       20,
+       11.7,
+       10.9,
+       10.3,
+       10.5,
+       10.9,
+       10.7,
+       10.3,
+       23.1,
+       22,
        20.6,
-       24.1,
-       27.2,
+       20,
+       18.3,
+       18.7,
+       17.7,
+       20.6,
+       13.8,
+       14.4,
+       27.4,
+       33.4,
+       29.2,
+       29.8,
+       32.9,
+       33.7,
+       36,
+       35.2,
+       34.2,
+       31.9,
+       30.7,
        29.7,
+       29.5,
+       30.7,
+       28.2,
+       27.4,
+       27.2,
+       25.9,
+       26.8,
+       30.5,
        31.3,
-       30.1,
-       32.1,
-       33
+       31.5,
+       26.6,
+       26.4,
+       28.6,
+       29.5,
+       29.4,
+       28,
+       29.7
       ],
       "wind_direction_10m": [
-       244,
-       225,
-       216,
-       213,
-       190,
-       156,
-       150,
-       152,
-       114,
-       173,
-       164,
-       148,
-       153,
-       142,
-       152,
-       155,
-       164,
-       133,
-       136,
-       157,
-       158,
-       150,
-       141,
-       142,
        143,
        143,
        154,
@@ -2050,90 +2019,90 @@
        218,
        214,
        210,
-       219,
        215,
-       220,
-       208,
-       213,
        206,
-       207,
-       209,
-       198,
-       184,
+       208,
+       203,
+       191,
+       196,
+       215,
+       202,
        178,
-       176,
-       172,
-       173,
+       164,
+       170,
+       134,
+       141,
+       135,
+       157,
+       148,
        167,
-       147,
-       145,
-       173,
-       186,
-       205,
-       214,
-       213,
+       162,
+       193,
+       226,
+       228,
+       222,
        217,
        211,
-       211,
-       211,
        207,
-       194,
-       206,
-       173,
+       208,
+       205,
+       181,
+       181,
+       178,
+       181,
+       184,
        184,
        190,
-       179,
-       178,
-       175,
-       170,
-       170,
-       168,
-       168,
-       165,
-       168,
-       168,
-       175,
-       182,
-       183,
-       182,
-       180,
        176,
-       166,
-       160,
-       154,
-       150,
-       148,
-       153,
+       175,
+       175,
+       169,
+       167,
+       163,
+       168,
+       170,
+       173,
+       183,
+       183,
+       181,
+       183,
+       184,
+       175,
+       165,
+       156,
        145,
-       148,
-       147,
-       149
+       141,
+       145,
+       167,
+       157,
+       157,
+       153,
+       156,
+       161,
+       158,
+       159,
+       163,
+       176,
+       170,
+       165,
+       153,
+       169,
+       171,
+       168,
+       171,
+       174,
+       174,
+       192,
+       187,
+       207,
+       226,
+       231,
+       234,
+       234,
+       233,
+       242
       ],
       "pressure_msl": [
-       1018.7,
-       1019,
-       1019.6,
-       1020,
-       1020.1,
-       1020.8,
-       1021.6,
-       1022.2,
-       1022.3,
-       1022.8,
-       1023.4,
-       1023.1,
-       1021.7,
-       1020.6,
-       1019.5,
-       1019.9,
-       1019.7,
-       1019.4,
-       1019.7,
-       1020.5,
-       1020.7,
-       1020.8,
-       1020.6,
-       1020.1,
        1019.4,
        1018.9,
        1018.8,
@@ -2220,90 +2189,90 @@
        1018.8,
        1017.7,
        1016.1,
-       1015.3,
-       1016,
-       1016.8,
-       1015.5,
-       1016.6,
-       1017.2,
-       1017.1,
-       1017.5,
-       1017.1,
-       1017.2,
-       1017,
-       1017.5,
-       1017.3,
-       1016.7,
-       1016.7,
-       1016.7,
-       1017.8,
-       1019.1,
-       1019.2,
-       1019.6,
-       1020.1,
-       1019.4,
-       1018.3,
-       1017.7,
-       1017.3,
-       1016.9,
-       1016.3,
-       1016.4,
-       1017,
-       1017.1,
-       1016.9,
-       1016.8,
-       1016.7,
-       1016.2,
-       1016,
-       1015.7,
-       1015.3,
+       1015.4,
        1015.1,
-       1014.8,
        1015,
+       1015.2,
+       1014.9,
+       1015.8,
+       1016.4,
+       1016.4,
+       1016.6,
+       1016.6,
+       1016.6,
+       1016,
+       1016.3,
+       1016.6,
+       1016.4,
+       1016.5,
+       1016.3,
+       1017.9,
+       1017.6,
+       1018.5,
+       1018,
+       1017.4,
+       1017.2,
+       1017.1,
+       1016.2,
+       1015.5,
+       1015.5,
+       1015.9,
+       1015.8,
+       1015.8,
        1015.7,
        1015.8,
-       1015.9,
        1015.7,
+       1015.7,
+       1015.7,
+       1015.5,
        1015.4,
+       1015.3,
+       1015.1,
+       1015.4,
+       1015.8,
+       1015.7,
+       1016.1,
+       1016.1,
+       1016,
        1014.5,
-       1013.5,
+       1013.2,
        1012.5,
-       1011.8,
-       1011.4,
-       1011.1,
-       1010.7,
-       1010.8,
-       1010.6,
-       1009.7,
-       1008.7,
-       1007.6,
-       1007.3
+       1012,
+       1011,
+       1009.9,
+       1009.5,
+       1009.1,
+       1008.6,
+       1009,
+       1008.3,
+       1007.8,
+       1006.7,
+       1006.4,
+       1006.1,
+       1005.3,
+       1004.4,
+       1003.8,
+       1003,
+       1002.4,
+       1002.6,
+       1002.3,
+       1002.2,
+       1001.9,
+       1001,
+       999.5,
+       998.4,
+       997.1,
+       997.2,
+       996.4,
+       996.7,
+       998,
+       1000,
+       1000.9,
+       1001.8,
+       1002.8,
+       1004.1
       ],
       "cloud_cover": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       9,
-       17,
-       22,
-       23,
-       35,
-       11,
-       8,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
        0,
        38,
        100,
@@ -2400,80 +2369,80 @@
        0,
        0,
        0,
-       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
        0,
        1,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1,
-       3,
-       3,
-       3,
        2,
-       3,
+       2,
        2,
        1,
-       6,
-       13,
-       8,
+       0,
+       0,
+       0,
        1,
-       29,
+       3,
        6,
-       1,
+       87,
+       33,
+       24,
+       21,
+       7,
        4,
-       5,
-       3,
-       0,
-       0,
-       0,
        1,
+       0,
+       2,
+       0,
+       0,
+       0,
+       2,
+       9,
+       9,
+       16,
+       24,
+       8,
+       54,
+       88,
+       100,
+       88,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
        13,
-       11,
-       12,
-       11,
-       10,
-       25,
+       56,
+       68,
        0,
        0,
        0,
-       100,
-       100,
-       100,
-       100,
-       100,
-       100,
-       100,
-       100
+       5
       ],
       "relative_humidity_2m": [
-       86,
-       79,
-       78,
-       78,
-       83,
-       88,
-       88,
-       90,
-       89,
-       82,
-       71,
-       61,
-       54,
-       52,
-       48,
-       47,
-       44,
-       58,
-       64,
-       67,
-       66,
-       61,
-       64,
-       57,
        59,
        58,
        62,
@@ -2560,90 +2529,90 @@
        49,
        43,
        43,
-       44,
+       42,
+       39,
+       43,
+       46,
        48,
-       51,
-       58,
-       62,
-       64,
-       66,
-       64,
-       65,
-       66,
-       67,
-       69,
-       72,
-       78,
-       81,
-       80,
-       80,
-       81,
-       89,
-       80,
-       74,
-       71,
-       68,
-       67,
-       65,
-       66,
-       72,
-       81,
-       87,
-       86,
-       90,
-       89,
-       88,
-       86,
-       81,
-       81,
-       80,
-       79,
-       81,
-       84,
-       87,
-       88,
-       90,
-       88,
-       80,
-       71,
-       62,
-       51,
-       47,
        46,
        50,
-       57,
+       50,
+       45,
+       46,
+       48,
+       49,
+       50,
+       54,
+       56,
+       63,
+       70,
+       72,
+       72,
+       65,
+       65,
        64,
-       73,
+       62,
+       61,
+       60,
+       60,
+       63,
+       71,
+       76,
+       80,
        83,
+       87,
+       81,
+       82,
+       82,
+       83,
+       82,
+       81,
+       80,
+       78,
+       78,
+       81,
+       82,
+       78,
+       77,
+       75,
+       71,
+       68,
+       62,
+       63,
+       64,
+       66,
+       64,
+       50,
+       65,
+       81,
+       90,
+       90,
+       90,
+       90,
+       87,
+       90,
+       92,
+       92,
+       89,
+       92,
+       93,
+       91,
+       90,
+       89,
+       87,
+       87,
+       85,
+       85,
        86,
-       88,
-       92
+       82,
+       79,
+       59,
+       63,
+       62,
+       67,
+       72
       ],
       "weather_code": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1,
-       1,
-       1,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
        0,
        1,
        3,
@@ -2761,33 +2730,57 @@
        0,
        0,
        0,
-       1,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1,
        3,
+       1,
+       1,
+       1,
        0,
        0,
        0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       2,
+       3,
+       3,
+       3,
+       3,
+       63,
+       65,
        3,
        3,
        3,
        51,
+       3,
+       3,
+       3,
        51,
        53,
-       80,
-       81
+       51,
+       53,
+       3,
+       3,
+       3,
+       3,
+       3,
+       51,
+       95,
+       95,
+       53,
+       51,
+       2,
+       0,
+       0,
+       0,
+       0
       ]
      },
      "daily_units": {
@@ -2798,40 +2791,40 @@
      },
      "daily": {
       "time": [
-       "2026-12-16",
        "2026-12-17",
        "2026-12-18",
        "2026-12-19",
        "2026-12-20",
        "2026-12-21",
-       "2026-12-22"
+       "2026-12-22",
+       "2026-12-23"
       ],
       "sunrise": [
-       "2026-12-16T06:57",
        "2026-12-17T06:58",
        "2026-12-18T06:58",
        "2026-12-19T06:59",
        "2026-12-20T06:59",
        "2026-12-21T07:00",
-       "2026-12-22T07:00"
+       "2026-12-22T07:00",
+       "2026-12-23T07:01"
       ],
       "sunset": [
-       "2026-12-16T16:37",
        "2026-12-17T16:37",
        "2026-12-18T16:37",
        "2026-12-19T16:38",
        "2026-12-20T16:38",
        "2026-12-21T16:39",
-       "2026-12-22T16:39"
+       "2026-12-22T16:39",
+       "2026-12-23T16:40"
       ],
       "weather_code": [
-       1,
        63,
        3,
        3,
        0,
-       1,
-       81
+       3,
+       65,
+       95
       ]
      }
     },
@@ -2840,70 +2833,6 @@
       "name": "BAHK2-BARKLEY.Elev-Pool.Inst.1Hour.0.man-rev",
       "units": "ft",
       "values": [
-       [
-        1797026400000,
-        355.79999999999995
-       ],
-       [
-        1797030000000,
-        355.79999999999995
-       ],
-       [
-        1797033600000,
-        355.79999999999995
-       ],
-       [
-        1797037200000,
-        355.79999999999995
-       ],
-       [
-        1797040800000,
-        355.79999999999995
-       ],
-       [
-        1797044400000,
-        355.79999999999995
-       ],
-       [
-        1797048000000,
-        355.7
-       ],
-       [
-        1797051600000,
-        355.74999999999994
-       ],
-       [
-        1797055200000,
-        355.74999999999994
-       ],
-       [
-        1797058800000,
-        355.79999999999995
-       ],
-       [
-        1797062400000,
-        355.79999999999995
-       ],
-       [
-        1797066000000,
-        355.79999999999995
-       ],
-       [
-        1797069600000,
-        355.74999999999994
-       ],
-       [
-        1797073200000,
-        355.74999999999994
-       ],
-       [
-        1797076800000,
-        355.74999999999994
-       ],
-       [
-        1797080400000,
-        355.74999999999994
-       ],
        [
         1797084000000,
         355.74999999999994
@@ -3643,6 +3572,126 @@
        [
         1797746400000,
         354.7
+       ],
+       [
+        1797750000000,
+        354.7
+       ],
+       [
+        1797753600000,
+        354.74999999999994
+       ],
+       [
+        1797757200000,
+        354.74999999999994
+       ],
+       [
+        1797760800000,
+        354.7
+       ],
+       [
+        1797764400000,
+        354.65
+       ],
+       [
+        1797768000000,
+        354.54999999999995
+       ],
+       [
+        1797771600000,
+        354.54999999999995
+       ],
+       [
+        1797775200000,
+        354.54999999999995
+       ],
+       [
+        1797778800000,
+        354.65
+       ],
+       [
+        1797782400000,
+        354.65
+       ],
+       [
+        1797786000000,
+        354.65
+       ],
+       [
+        1797789600000,
+        354.7
+       ],
+       [
+        1797793200000,
+        354.74999999999994
+       ],
+       [
+        1797796800000,
+        354.74999999999994
+       ],
+       [
+        1797800400000,
+        354.74999999999994
+       ],
+       [
+        1797804000000,
+        354.79999999999995
+       ],
+       [
+        1797807600000,
+        354.74999999999994
+       ],
+       [
+        1797811200000,
+        354.65
+       ],
+       [
+        1797814800000,
+        354.7
+       ],
+       [
+        1797818400000,
+        354.7
+       ],
+       [
+        1797822000000,
+        354.65
+       ],
+       [
+        1797825600000,
+        354.74999999999994
+       ],
+       [
+        1797829200000,
+        354.79999999999995
+       ],
+       [
+        1797832800000,
+        354.79999999999995
+       ],
+       [
+        1797836400000,
+        354.7
+       ],
+       [
+        1797840000000,
+        354.65
+       ],
+       [
+        1797843600000,
+        354.59999999999997
+       ],
+       [
+        1797847200000,
+        354.7
+       ],
+       [
+        1797850800000,
+        354.7
+       ],
+       [
+        1797854400000,
+        354.7
        ]
       ]
      },
@@ -3650,70 +3699,6 @@
       "name": "BAHK2-BARKLEY.Flow.Ave.1Hour.1Hour.man-rev",
       "units": "cfs",
       "values": [
-       [
-        1797026400000,
-        37500.00000000001
-       ],
-       [
-        1797030000000,
-        37199.99999991525
-       ],
-       [
-        1797033600000,
-        37500.00000000001
-       ],
-       [
-        1797037200000,
-        37399.99999997175
-       ],
-       [
-        1797040800000,
-        36799.99999980224
-       ],
-       [
-        1797044400000,
-        37500.00000000001
-       ],
-       [
-        1797048000000,
-        36799.99999980224
-       ],
-       [
-        1797051600000,
-        36799.99999980224
-       ],
-       [
-        1797055200000,
-        37500.00000000001
-       ],
-       [
-        1797058800000,
-        37500.00000000001
-       ],
-       [
-        1797062400000,
-        37199.99999991525
-       ],
-       [
-        1797066000000,
-        37099.999999887004
-       ],
-       [
-        1797069600000,
-        37199.99999991525
-       ],
-       [
-        1797073200000,
-        37500.00000000001
-       ],
-       [
-        1797076800000,
-        36799.99999980224
-       ],
-       [
-        1797080400000,
-        37500.00000000001
-       ],
        [
         1797084000000,
         38099.99999981637
@@ -4453,6 +4438,126 @@
        [
         1797746400000,
         10699.999999844616
+       ],
+       [
+        1797750000000,
+        10600.000000169512
+       ],
+       [
+        1797753600000,
+        10600.000000169512
+       ],
+       [
+        1797757200000,
+        10600.000000169512
+       ],
+       [
+        1797760800000,
+        18499.999999929372
+       ],
+       [
+        1797764400000,
+        18599.999999957625
+       ],
+       [
+        1797768000000,
+        30200.000000056505
+       ],
+       [
+        1797771600000,
+        30500.000000141266
+       ],
+       [
+        1797775200000,
+        30699.99999984462
+       ],
+       [
+        1797778800000,
+        30200.000000056505
+       ],
+       [
+        1797782400000,
+        18800.000000014126
+       ],
+       [
+        1797786000000,
+        18800.000000014126
+       ],
+       [
+        1797789600000,
+        10600.000000169512
+       ],
+       [
+        1797793200000,
+        10500.000000141259
+       ],
+       [
+        1797796800000,
+        10600.000000169512
+       ],
+       [
+        1797800400000,
+        10500.000000141259
+       ],
+       [
+        1797804000000,
+        10500.000000141259
+       ],
+       [
+        1797807600000,
+        18499.999999929372
+       ],
+       [
+        1797811200000,
+        30200.000000056505
+       ],
+       [
+        1797814800000,
+        30400.000000113007
+       ],
+       [
+        1797818400000,
+        30400.000000113007
+       ],
+       [
+        1797822000000,
+        30500.000000141266
+       ],
+       [
+        1797825600000,
+        18699.999999985874
+       ],
+       [
+        1797829200000,
+        10600.000000169512
+       ],
+       [
+        1797832800000,
+        10500.000000141259
+       ],
+       [
+        1797836400000,
+        10500.000000141259
+       ],
+       [
+        1797840000000,
+        10500.000000141259
+       ],
+       [
+        1797843600000,
+        10500.000000141259
+       ],
+       [
+        1797847200000,
+        17900.000000113007
+       ],
+       [
+        1797850800000,
+        29899.99999997175
+       ],
+       [
+        1797854400000,
+        30200.000000056505
        ]
       ]
      },
@@ -4460,70 +4565,6 @@
       "name": "BAHK2-BARKLEY.Flow-In.Ave.1Hour.1Hour.man-rev",
       "units": "cfs",
       "values": [
-       [
-        1797026400000,
-        37500.00000000001
-       ],
-       [
-        1797030000000,
-        37199.99999991525
-       ],
-       [
-        1797033600000,
-        37500.00000000001
-       ],
-       [
-        1797037200000,
-        37399.99999997175
-       ],
-       [
-        1797040800000,
-        36799.99999980224
-       ],
-       [
-        1797044400000,
-        37500.00000000001
-       ],
-       [
-        1797048000000,
-        -23677.34531978976
-       ],
-       [
-        1797051600000,
-        67038.67265958135
-       ],
-       [
-        1797055200000,
-        37500.00000000001
-       ],
-       [
-        1797058800000,
-        67738.6726598129
-       ],
-       [
-        1797062400000,
-        37199.99999991525
-       ],
-       [
-        1797066000000,
-        37099.999999887004
-       ],
-       [
-        1797069600000,
-        6961.327340102347
-       ],
-       [
-        1797073200000,
-        37500.00000000001
-       ],
-       [
-        1797076800000,
-        36799.99999980224
-       ],
-       [
-        1797080400000,
-        37500.00000000001
-       ],
        [
         1797084000000,
         38099.99999981637
@@ -5263,6 +5304,126 @@
        [
         1797746400000,
         67724.05526420678
+       ],
+       [
+        1797750000000,
+        10600.000000169512
+       ],
+       [
+        1797753600000,
+        39112.02763231749
+       ],
+       [
+        1797757200000,
+        10600.000000169512
+       ],
+       [
+        1797760800000,
+        -10012.027632218606
+       ],
+       [
+        1797764400000,
+        -9912.027632224163
+       ],
+       [
+        1797768000000,
+        -26824.055264305658
+       ],
+       [
+        1797771600000,
+        30500.000000141266
+       ],
+       [
+        1797775200000,
+        30699.99999984462
+       ],
+       [
+        1797778800000,
+        87224.05526441867
+       ],
+       [
+        1797782400000,
+        18800.000000014126
+       ],
+       [
+        1797786000000,
+        18800.000000014126
+       ],
+       [
+        1797789600000,
+        39112.0276323513
+       ],
+       [
+        1797793200000,
+        39012.02763228924
+       ],
+       [
+        1797796800000,
+        10600.000000169512
+       ],
+       [
+        1797800400000,
+        10500.000000141259
+       ],
+       [
+        1797804000000,
+        39012.02763232163
+       ],
+       [
+        1797807600000,
+        -10012.027632251004
+       ],
+       [
+        1797811200000,
+        -26824.055264273265
+       ],
+       [
+        1797814800000,
+        58912.0276322948
+       ],
+       [
+        1797818400000,
+        30400.000000113007
+       ],
+       [
+        1797822000000,
+        1987.972367959477
+       ],
+       [
+        1797825600000,
+        75724.05526431564
+       ],
+       [
+        1797829200000,
+        39112.027632349884
+       ],
+       [
+        1797832800000,
+        10500.000000141259
+       ],
+       [
+        1797836400000,
+        -46524.0552641871
+       ],
+       [
+        1797840000000,
+        -18012.02763204053
+       ],
+       [
+        1797843600000,
+        -18012.027632039117
+       ],
+       [
+        1797847200000,
+        74924.05526447516
+       ],
+       [
+        1797850800000,
+        29899.99999997175
+       ],
+       [
+        1797854400000,
+        30200.000000056505
        ]
       ]
      },
@@ -5270,70 +5431,6 @@
       "name": "BAHK2-BARKLEY.Elev-Tail.Inst.1Hour.0.man-rev",
       "units": "ft",
       "values": [
-       [
-        1797026400000,
-        316.1999999999999
-       ],
-       [
-        1797030000000,
-        316.1999999999999
-       ],
-       [
-        1797033600000,
-        316.1999999999999
-       ],
-       [
-        1797037200000,
-        316.09999999999997
-       ],
-       [
-        1797040800000,
-        316.1999999999999
-       ],
-       [
-        1797044400000,
-        316.1999999999999
-       ],
-       [
-        1797048000000,
-        316.1999999999999
-       ],
-       [
-        1797051600000,
-        316.15
-       ],
-       [
-        1797055200000,
-        316.15
-       ],
-       [
-        1797058800000,
-        316.1999999999999
-       ],
-       [
-        1797062400000,
-        316.1999999999999
-       ],
-       [
-        1797066000000,
-        316.1999999999999
-       ],
-       [
-        1797069600000,
-        316.24999999999994
-       ],
-       [
-        1797073200000,
-        316.24999999999994
-       ],
-       [
-        1797076800000,
-        316.15
-       ],
-       [
-        1797080400000,
-        316.24999999999994
-       ],
        [
         1797084000000,
         316.34999999999997
@@ -6073,6 +6170,126 @@
        [
         1797746400000,
         311.09999999999997
+       ],
+       [
+        1797750000000,
+        310.9
+       ],
+       [
+        1797753600000,
+        310.84999999999997
+       ],
+       [
+        1797757200000,
+        310.84999999999997
+       ],
+       [
+        1797760800000,
+        311.3
+       ],
+       [
+        1797764400000,
+        311.4499999999999
+       ],
+       [
+        1797768000000,
+        312.4499999999999
+       ],
+       [
+        1797771600000,
+        312.74999999999994
+       ],
+       [
+        1797775200000,
+        312.84999999999997
+       ],
+       [
+        1797778800000,
+        312.34999999999997
+       ],
+       [
+        1797782400000,
+        311.9499999999999
+       ],
+       [
+        1797786000000,
+        311.74999999999994
+       ],
+       [
+        1797789600000,
+        310.8
+       ],
+       [
+        1797793200000,
+        310.65
+       ],
+       [
+        1797796800000,
+        310.74999999999994
+       ],
+       [
+        1797800400000,
+        310.55
+       ],
+       [
+        1797804000000,
+        310.59999999999997
+       ],
+       [
+        1797807600000,
+        311.15
+       ],
+       [
+        1797811200000,
+        312.34999999999997
+       ],
+       [
+        1797814800000,
+        312.6999999999999
+       ],
+       [
+        1797818400000,
+        312.6999999999999
+       ],
+       [
+        1797822000000,
+        312.74999999999994
+       ],
+       [
+        1797825600000,
+        311.65
+       ],
+       [
+        1797829200000,
+        310.9
+       ],
+       [
+        1797832800000,
+        310.59999999999997
+       ],
+       [
+        1797836400000,
+        310.49999999999994
+       ],
+       [
+        1797840000000,
+        310.34999999999997
+       ],
+       [
+        1797843600000,
+        310.3
+       ],
+       [
+        1797847200000,
+        310.8
+       ],
+       [
+        1797850800000,
+        312.09999999999997
+       ],
+       [
+        1797854400000,
+        312.4
        ]
       ]
      },
@@ -6080,138 +6297,6 @@
       "name": "DOVT1-CumberlandR-DoverTN.Elev.Inst.30Minutes.0.dcp-rev",
       "units": "ft",
       "values": [
-       [
-        1797024600000,
-        355.69
-       ],
-       [
-        1797026400000,
-        355.7
-       ],
-       [
-        1797028200000,
-        355.69
-       ],
-       [
-        1797030000000,
-        355.69
-       ],
-       [
-        1797031800000,
-        355.69
-       ],
-       [
-        1797033600000,
-        355.7
-       ],
-       [
-        1797035400000,
-        355.69
-       ],
-       [
-        1797037200000,
-        355.7
-       ],
-       [
-        1797039000000,
-        355.7
-       ],
-       [
-        1797040800000,
-        355.69
-       ],
-       [
-        1797042600000,
-        355.69
-       ],
-       [
-        1797044400000,
-        355.67999999999995
-       ],
-       [
-        1797046200000,
-        355.67999999999995
-       ],
-       [
-        1797048000000,
-        355.6599999999999
-       ],
-       [
-        1797049800000,
-        355.65
-       ],
-       [
-        1797051600000,
-        355.6599999999999
-       ],
-       [
-        1797053400000,
-        355.6599999999999
-       ],
-       [
-        1797055200000,
-        355.6599999999999
-       ],
-       [
-        1797057000000,
-        355.6599999999999
-       ],
-       [
-        1797058800000,
-        355.6599999999999
-       ],
-       [
-        1797060600000,
-        355.6599999999999
-       ],
-       [
-        1797062400000,
-        355.62999999999994
-       ],
-       [
-        1797064200000,
-        355.62999999999994
-       ],
-       [
-        1797066000000,
-        355.58
-       ],
-       [
-        1797067800000,
-        355.53
-       ],
-       [
-        1797069600000,
-        355.51
-       ],
-       [
-        1797071400000,
-        355.5
-       ],
-       [
-        1797073200000,
-        355.46999999999997
-       ],
-       [
-        1797075000000,
-        355.4599999999999
-       ],
-       [
-        1797076800000,
-        355.45
-       ],
-       [
-        1797078600000,
-        355.42999999999995
-       ],
-       [
-        1797080400000,
-        355.42999999999995
-       ],
-       [
-        1797082200000,
-        355.46999999999997
-       ],
        [
         1797084000000,
         355.5
@@ -7723,6 +7808,214 @@
        [
         1797766200000,
         354.3
+       ],
+       [
+        1797768000000,
+        354.31
+       ],
+       [
+        1797769800000,
+        354.39
+       ],
+       [
+        1797771600000,
+        354.44
+       ],
+       [
+        1797773400000,
+        354.45
+       ],
+       [
+        1797775200000,
+        354.4599999999999
+       ],
+       [
+        1797777000000,
+        354.42999999999995
+       ],
+       [
+        1797778800000,
+        354.45
+       ],
+       [
+        1797780600000,
+        354.47999999999996
+       ],
+       [
+        1797782400000,
+        354.51
+       ],
+       [
+        1797784200000,
+        354.53
+       ],
+       [
+        1797786000000,
+        354.51
+       ],
+       [
+        1797787800000,
+        354.5
+       ],
+       [
+        1797789600000,
+        354.49
+       ],
+       [
+        1797791400000,
+        354.5
+       ],
+       [
+        1797793200000,
+        354.51
+       ],
+       [
+        1797795000000,
+        354.46999999999997
+       ],
+       [
+        1797796800000,
+        354.49
+       ],
+       [
+        1797798600000,
+        354.47999999999996
+       ],
+       [
+        1797800400000,
+        354.44
+       ],
+       [
+        1797802200000,
+        354.39
+       ],
+       [
+        1797804000000,
+        354.36999999999995
+       ],
+       [
+        1797805800000,
+        354.34
+       ],
+       [
+        1797807600000,
+        354.31999999999994
+       ],
+       [
+        1797809400000,
+        354.33
+       ],
+       [
+        1797811200000,
+        354.31999999999994
+       ],
+       [
+        1797813000000,
+        354.33
+       ],
+       [
+        1797814800000,
+        354.36999999999995
+       ],
+       [
+        1797816600000,
+        354.38
+       ],
+       [
+        1797818400000,
+        354.36999999999995
+       ],
+       [
+        1797820200000,
+        354.44
+       ],
+       [
+        1797822000000,
+        354.47999999999996
+       ],
+       [
+        1797823800000,
+        354.5
+       ],
+       [
+        1797825600000,
+        354.47999999999996
+       ],
+       [
+        1797827400000,
+        354.46999999999997
+       ],
+       [
+        1797829200000,
+        354.46999999999997
+       ],
+       [
+        1797831000000,
+        354.49
+       ],
+       [
+        1797832800000,
+        354.46999999999997
+       ],
+       [
+        1797834600000,
+        354.46999999999997
+       ],
+       [
+        1797836400000,
+        354.47999999999996
+       ],
+       [
+        1797838200000,
+        354.46999999999997
+       ],
+       [
+        1797840000000,
+        354.47999999999996
+       ],
+       [
+        1797841800000,
+        354.42999999999995
+       ],
+       [
+        1797843600000,
+        354.4099999999999
+       ],
+       [
+        1797845400000,
+        354.39
+       ],
+       [
+        1797847200000,
+        354.38
+       ],
+       [
+        1797849000000,
+        354.36999999999995
+       ],
+       [
+        1797850800000,
+        354.34
+       ],
+       [
+        1797852600000,
+        354.31999999999994
+       ],
+       [
+        1797854400000,
+        354.36
+       ],
+       [
+        1797856200000,
+        354.4099999999999
+       ],
+       [
+        1797858000000,
+        354.4599999999999
+       ],
+       [
+        1797859800000,
+        354.4599999999999
        ]
       ]
      },
@@ -7730,138 +8023,6 @@
       "name": "DOVT1-CumberlandR-DoverTN.Temp-Water.Inst.30Minutes.0.dcp-rev",
       "units": "F",
       "values": [
-       [
-        1797024600000,
-        49.1
-       ],
-       [
-        1797026400000,
-        49.1
-       ],
-       [
-        1797028200000,
-        49.1
-       ],
-       [
-        1797030000000,
-        49.1
-       ],
-       [
-        1797031800000,
-        49.1
-       ],
-       [
-        1797033600000,
-        49.1
-       ],
-       [
-        1797035400000,
-        49.1
-       ],
-       [
-        1797037200000,
-        49.1
-       ],
-       [
-        1797039000000,
-        48.92
-       ],
-       [
-        1797040800000,
-        48.92
-       ],
-       [
-        1797042600000,
-        48.92
-       ],
-       [
-        1797044400000,
-        48.92
-       ],
-       [
-        1797046200000,
-        48.92
-       ],
-       [
-        1797048000000,
-        48.74
-       ],
-       [
-        1797049800000,
-        48.74
-       ],
-       [
-        1797051600000,
-        48.74
-       ],
-       [
-        1797053400000,
-        48.56
-       ],
-       [
-        1797055200000,
-        48.56
-       ],
-       [
-        1797057000000,
-        48.56
-       ],
-       [
-        1797058800000,
-        48.56
-       ],
-       [
-        1797060600000,
-        48.379999999999995
-       ],
-       [
-        1797062400000,
-        48.379999999999995
-       ],
-       [
-        1797064200000,
-        48.379999999999995
-       ],
-       [
-        1797066000000,
-        48.379999999999995
-       ],
-       [
-        1797067800000,
-        48.379999999999995
-       ],
-       [
-        1797069600000,
-        48.379999999999995
-       ],
-       [
-        1797071400000,
-        48.379999999999995
-       ],
-       [
-        1797073200000,
-        48.379999999999995
-       ],
-       [
-        1797075000000,
-        48.379999999999995
-       ],
-       [
-        1797076800000,
-        48.2
-       ],
-       [
-        1797078600000,
-        48.2
-       ],
-       [
-        1797080400000,
-        48.2
-       ],
-       [
-        1797082200000,
-        48.2
-       ],
        [
         1797084000000,
         48.2
@@ -9373,78 +9534,269 @@
        [
         1797766200000,
         45.5
+       ],
+       [
+        1797768000000,
+        45.5
+       ],
+       [
+        1797769800000,
+        45.5
+       ],
+       [
+        1797771600000,
+        45.5
+       ],
+       [
+        1797773400000,
+        45.5
+       ],
+       [
+        1797775200000,
+        45.5
+       ],
+       [
+        1797777000000,
+        45.5
+       ],
+       [
+        1797778800000,
+        45.5
+       ],
+       [
+        1797780600000,
+        45.68
+       ],
+       [
+        1797782400000,
+        45.68
+       ],
+       [
+        1797784200000,
+        45.68
+       ],
+       [
+        1797786000000,
+        45.68
+       ],
+       [
+        1797787800000,
+        45.86
+       ],
+       [
+        1797789600000,
+        45.86
+       ],
+       [
+        1797791400000,
+        46.04
+       ],
+       [
+        1797793200000,
+        46.04
+       ],
+       [
+        1797795000000,
+        46.22
+       ],
+       [
+        1797796800000,
+        46.22
+       ],
+       [
+        1797798600000,
+        46.22
+       ],
+       [
+        1797800400000,
+        46.22
+       ],
+       [
+        1797802200000,
+        46.04
+       ],
+       [
+        1797804000000,
+        46.04
+       ],
+       [
+        1797805800000,
+        45.86
+       ],
+       [
+        1797807600000,
+        45.86
+       ],
+       [
+        1797809400000,
+        45.86
+       ],
+       [
+        1797811200000,
+        45.86
+       ],
+       [
+        1797813000000,
+        45.86
+       ],
+       [
+        1797814800000,
+        45.86
+       ],
+       [
+        1797816600000,
+        45.68
+       ],
+       [
+        1797818400000,
+        45.68
+       ],
+       [
+        1797820200000,
+        45.68
+       ],
+       [
+        1797822000000,
+        45.68
+       ],
+       [
+        1797823800000,
+        45.68
+       ],
+       [
+        1797825600000,
+        45.68
+       ],
+       [
+        1797827400000,
+        45.68
+       ],
+       [
+        1797829200000,
+        45.68
+       ],
+       [
+        1797831000000,
+        45.68
+       ],
+       [
+        1797832800000,
+        45.68
+       ],
+       [
+        1797834600000,
+        45.68
+       ],
+       [
+        1797836400000,
+        45.86
+       ],
+       [
+        1797838200000,
+        45.86
+       ],
+       [
+        1797840000000,
+        45.86
+       ],
+       [
+        1797841800000,
+        45.86
+       ],
+       [
+        1797843600000,
+        45.68
+       ],
+       [
+        1797845400000,
+        45.68
+       ],
+       [
+        1797847200000,
+        45.68
+       ],
+       [
+        1797849000000,
+        45.68
+       ],
+       [
+        1797850800000,
+        45.68
+       ],
+       [
+        1797852600000,
+        45.68
+       ],
+       [
+        1797854400000,
+        45.68
+       ],
+       [
+        1797856200000,
+        45.5
+       ],
+       [
+        1797858000000,
+        45.5
+       ],
+       [
+        1797859800000,
+        45.5
        ]
       ]
      }
     },
     "nws": [
      {
-      "name": "This Afternoon",
-      "start": "2026-12-20T15:00:00-06:00",
-      "temp_f": 56,
-      "wind": "SSW 7 mph",
+      "name": "Today",
+      "start": "2026-12-21T07:00:00-06:00",
+      "temp_f": 60,
+      "wind": "S 5 mph",
       "short": "Sunny",
       "pop": 0
      },
      {
       "name": "Tonight",
-      "start": "2026-12-20T18:00:00-06:00",
-      "temp_f": 36,
-      "wind": "SSW 5 mph",
-      "short": "Clear",
-      "pop": 1
-     },
-     {
-      "name": "Monday",
-      "start": "2026-12-21T06:00:00-06:00",
-      "temp_f": 60,
-      "wind": "S 5 mph",
-      "short": "Sunny",
-      "pop": 1
-     },
-     {
-      "name": "Monday Night",
       "start": "2026-12-21T18:00:00-06:00",
       "temp_f": 43,
       "wind": "S 5 mph",
       "short": "Clear",
-      "pop": 1
+      "pop": 0
      },
      {
       "name": "Tuesday",
       "start": "2026-12-22T06:00:00-06:00",
-      "temp_f": 64,
+      "temp_f": 65,
       "wind": "SSE 5 to 8 mph",
-      "short": "Mostly Sunny then Rain Showers Likely",
-      "pop": 73
+      "short": "Sunny then Chance Rain Showers",
+      "pop": 31
      },
      {
       "name": "Tuesday Night",
       "start": "2026-12-22T18:00:00-06:00",
-      "temp_f": 53,
-      "wind": "SSE 7 to 12 mph",
-      "short": "Rain Showers",
+      "temp_f": 52,
+      "wind": "SSE 6 to 12 mph",
+      "short": "Showers And Thunderstorms",
       "pop": 100
+     },
+     {
+      "name": "Wednesday",
+      "start": "2026-12-23T06:00:00-06:00",
+      "temp_f": 66,
+      "wind": "S 9 to 13 mph",
+      "short": "Rain Showers",
+      "pop": 96
+     },
+     {
+      "name": "Wednesday Night",
+      "start": "2026-12-23T18:00:00-06:00",
+      "temp_f": 26,
+      "wind": "WSW 9 to 13 mph",
+      "short": "Slight Chance Rain Showers then Mostly Cloudy",
+      "pop": 19
      }
     ],
     "astro": [
-     {
-      "date": "2026-12-20",
-      "sunrise": "2026-12-20T06:59-06:00",
-      "sunset": "2026-12-20T16:38-06:00",
-      "first_light": "2026-12-20T06:30-06:00",
-      "last_light": "2026-12-20T17:07-06:00",
-      "moonrise": "2026-12-20T13:27-06:00",
-      "moonset": "2026-12-20T03:06-06:00",
-      "moon_overhead": "2026-12-20T20:48-06:00",
-      "moon_underfoot": "2026-12-20T08:20-06:00",
-      "illum_pct": 84.5,
-      "phase_angle": 133.8,
-      "next_full_moon": "2026-12-23T19:28-06:00",
-      "next_new_moon": "2027-01-07T14:25-06:00",
-      "prev_full_moon": "2026-11-24T08:54-06:00",
-      "prev_new_moon": "2026-12-08T18:52-06:00"
-     },
      {
       "date": "2026-12-21",
       "sunrise": "2026-12-21T07:00-06:00",
@@ -9478,12 +9830,29 @@
       "next_new_moon": "2027-01-07T14:25-06:00",
       "prev_full_moon": "2026-11-24T08:54-06:00",
       "prev_new_moon": "2026-12-08T18:52-06:00"
+     },
+     {
+      "date": "2026-12-23",
+      "sunrise": "2026-12-23T07:01-06:00",
+      "sunset": "2026-12-23T16:40-06:00",
+      "first_light": "2026-12-23T06:32-06:00",
+      "last_light": "2026-12-23T17:09-06:00",
+      "moonrise": "2026-12-23T16:12-06:00",
+      "moonset": "2026-12-23T06:47-06:00",
+      "moon_overhead": null,
+      "moon_underfoot": "2026-12-23T11:29-06:00",
+      "illum_pct": 99.7,
+      "phase_angle": 175.54,
+      "next_full_moon": "2026-12-23T19:28-06:00",
+      "next_new_moon": "2027-01-07T14:25-06:00",
+      "prev_full_moon": "2026-11-24T08:54-06:00",
+      "prev_new_moon": "2026-12-08T18:52-06:00"
      }
     ],
     "dates": [
-     "2026-12-20",
      "2026-12-21",
-     "2026-12-22"
+     "2026-12-22",
+     "2026-12-23"
     ],
     "cwms_water": {
      "sources": [
@@ -9491,40 +9860,35 @@
       "USACE CWMS Cumberland River at Dover TN gauge (DOVT1)"
      ],
      "dam_pool_ft": 354.7,
-     "dam_pool_time": "2026-12-20T00:00-06:00",
+     "dam_pool_time": "2026-12-21T06:00-06:00",
      "dam_change_24h_ft": 0.15,
-     "dam_change_7d_ft": -0.8,
-     "dam_7d_ago_ft": 355.5,
-     "dover_elev_ft": 354.3,
-     "dover_elev_time": "2026-12-20T05:30-06:00",
-     "dover_change_24h_ft": -0.07,
-     "dover_change_7d_ft": -0.75,
-     "dover_7d_ago_ft": 355.05,
+     "dam_change_7d_ft": 0,
+     "dam_7d_ago_ft": 354.7,
+     "dover_elev_ft": 354.46,
+     "dover_elev_time": "2026-12-21T07:30-06:00",
+     "dover_change_24h_ft": 0.01,
+     "dover_change_7d_ft": -0.25,
+     "dover_7d_ago_ft": 354.71,
      "dover_distance_mi": 14.2,
      "water_temp_f": 45.5,
-     "water_temp_time": "2026-12-20T05:30-06:00",
-     "water_temp_change_24h_f": -1.3,
+     "water_temp_time": "2026-12-21T07:30-06:00",
+     "water_temp_change_24h_f": 0,
      "water_temp_source": "USACE CWMS, Cumberland River at Dover, TN (DOVT1)",
      "water_temp_distance_mi": 14.2,
-     "outflow_cfs": 10700,
-     "outflow_time": "2026-12-20T00:00-06:00",
-     "outflow_24h_avg_cfs": 20150,
-     "inflow_24h_avg_cfs": 23714,
-     "inflow_time": "2026-12-20T00:00-06:00",
-     "tailwater_ft": 311.1,
-     "tailwater_time": "2026-12-20T00:00-06:00",
+     "outflow_cfs": 30200,
+     "outflow_time": "2026-12-21T06:00-06:00",
+     "outflow_24h_avg_cfs": 19625,
+     "inflow_24h_avg_cfs": 23189,
+     "inflow_time": "2026-12-21T06:00-06:00",
+     "tailwater_ft": 312.4,
+     "tailwater_time": "2026-12-21T06:00-06:00",
      "ekl": {
-      "pool_ft": 354.6,
-      "change_24h_ft": 0,
-      "tailwater_ft": 312.5,
-      "tailwater_change_24h_ft": -0.8,
+      "pool_ft": 354.7,
+      "change_24h_ft": 0.1,
+      "tailwater_ft": 312.4,
+      "tailwater_change_24h_ft": -0.1,
       "normal_pool_ft": 354,
       "generation": [
-       "12/20, Midnight - 3 AM CST: 1 generator",
-       "12/20, 3 AM - 11 AM CST: 2 or more generators",
-       "12/20, 11 AM - 4 PM CST: 1 generator",
-       "12/20, 4 PM - 10 PM CST: 2 or more generators",
-       "12/20, 10 PM - Midnight CST: 1 generator",
        "12/21, Midnight - 3 AM CST: 1 generator",
        "12/21, 3 AM - 11 AM CST: 2 or more generators",
        "12/21, 11 AM - 4 PM CST: 1 generator",
@@ -9534,22 +9898,22 @@
       "discharge_cfs": 30200,
       "discharge_rating": "Above Average",
       "clarity": "Muddy",
-      "as_of": "6 AM CST Dec. 20",
+      "as_of": "6 AM CST Dec. 21",
       "url": "https://www.explorekentuckylake.com/lake-levels/",
-      "fetched_at": "2026-12-20T15:13-06:00"
+      "fetched_at": "2026-12-21T07:53-06:00"
      },
-     "pool_ft": 354.3,
-     "pool_time": "2026-12-20T05:30-06:00",
+     "pool_ft": 354.46,
+     "pool_time": "2026-12-21T07:30-06:00",
      "pool_source": "USACE CWMS Cumberland River at Dover, TN gauge (DOVT1), Lake Barkley pool",
      "pool_source_short": "Dover gauge, 14.2 mi from Linton",
-     "change_24h_ft": -0.07,
-     "change_7d_ft": -0.75,
-     "lake_pool_ft": 354.6,
-     "lake_pool_source": "TVA reading via Explore Kentucky Lake (as of 6 AM CST Dec. 20)",
-     "lake_change_24h_ft": 0,
-     "lake_trend_24h": "Steady",
+     "change_24h_ft": 0.01,
+     "change_7d_ft": -0.25,
+     "lake_pool_ft": 354.7,
+     "lake_pool_source": "TVA reading via Explore Kentucky Lake (as of 6 AM CST Dec. 21)",
+     "lake_change_24h_ft": 0.1,
+     "lake_trend_24h": "Rising",
      "trend_24h": "Steady",
-     "trend_7d": "Falling"
+     "trend_7d": "Steady"
     },
     "notes": []
    },
@@ -9558,13 +9922,13 @@
     "author": "The Insider's Cast",
     "date": "2026-12-11",
     "date_label": "December 11, 2026",
-    "age_days": 9,
+    "age_days": 10,
     "summary": "Kentucky Lake is stained, while Lake Barkley is muddy and also experiencing above-average discharge",
     "url": "https://www.explorekentuckylake.com/fishing/reports/insiders-cast/",
     "source": "Explore Kentucky Lake fishing reports"
    },
-   "updated_iso": "2026-12-20T15:13:50-06:00",
-   "updated_label": "Sun Dec 20, 2026 3:13 PM CT"
+   "updated_iso": "2026-12-21T07:53:01-06:00",
+   "updated_label": "Mon Dec 21, 2026 7:53 AM CT"
   }
  },
  "rhine": {
@@ -9576,8 +9940,8 @@
    "lon": -83.2754341,
    "tz": "America/New_York"
   },
-  "updated_iso": "2026-12-20T16:14:14-05:00",
-  "updated_label": "Sun Dec 20, 2026 4:14 PM ET",
+  "updated_iso": "2026-12-21T08:53:07-05:00",
+  "updated_label": "Mon Dec 21, 2026 8:53 AM ET",
   "river": {
    "gauge_id": "02215260",
    "nwps_lid": "ABBG1",
@@ -9585,15 +9949,15 @@
    "gauge_lat": 31.99666667,
    "gauge_lon": -83.2790278,
    "distance_mi": 2,
-   "stage_ft": 4.75,
-   "stage_time": "2026-12-20T15:45-05:00",
-   "change_24h_ft": 0,
-   "change_7d_ft": -0.33,
-   "stage_7d_ago_ft": 5.08,
-   "trend_24h": "Steady",
+   "stage_ft": 4.42,
+   "stage_time": "2026-12-21T07:45-05:00",
+   "change_24h_ft": -0.39,
+   "change_7d_ft": -0.65,
+   "stage_7d_ago_ft": 5.07,
+   "trend_24h": "Falling",
    "trend_7d": "Falling",
-   "discharge_cfs": 3030,
-   "discharge_time": "2026-12-20T15:45-05:00",
+   "discharge_cfs": 2840,
+   "discharge_time": "2026-12-21T07:45-05:00",
    "water_temp_f": null,
    "flood": {
     "action": 10,
@@ -9606,16 +9970,11 @@
   },
   "river_status": {
    "status": "Normal",
-   "status_text": "Below action stage (10.0 ft) by 5.25 ft",
-   "to_flood_ft": 7.25
+   "status_text": "Below action stage (10.0 ft) by 5.58 ft",
+   "to_flood_ft": 7.58
   },
   "rain": {
    "days": [
-    {
-     "date": "2026-12-17",
-     "label": "Thu Dec 17",
-     "precip_in": 0
-    },
     {
      "date": "2026-12-18",
      "label": "Fri Dec 18",
@@ -9625,191 +9984,18 @@
      "date": "2026-12-19",
      "label": "Sat Dec 19",
      "precip_in": 0
+    },
+    {
+     "date": "2026-12-20",
+     "label": "Sun Dec 20",
+     "precip_in": 0
     }
    ],
    "total_72h_in": 0,
    "today_so_far_in": 0,
-   "forecast_next_3d_in": 0.08
+   "forecast_next_3d_in": 0.91
   },
   "days": [
-   {
-    "date": "2026-12-20",
-    "label": {
-     "weekday": "Sunday",
-     "short": "Sun Dec 20",
-     "date": "Dec 20"
-    },
-    "weather": {
-     "high_f": 56,
-     "low_f": 29,
-     "feels_high_f": 52,
-     "feels_low_f": 24,
-     "sky": "Overcast",
-     "sky_worst": "Overcast",
-     "worst_code": 3,
-     "wind_max_kt": 5,
-     "gust_max_kt": 8,
-     "wind_dir": "SSE",
-     "wind_text": "SSE 5 kt, gusts 8 kt",
-     "daylight_wind_kt": 5,
-     "daylight_gust_kt": 7,
-     "daylight_wind_dir": "SSE",
-     "daylight_wind_text": "SSE 5 kt, gusts 7 kt",
-     "precip_in": 0,
-     "pop_max": 0,
-     "cloud_avg": 71,
-     "humidity_avg": 71,
-     "pressure": {
-      "morning_inhg": 30.17,
-      "midday_inhg": 30.23,
-      "evening_inhg": 30.14,
-      "change_6a_6p_inhg": -0.04,
-      "trend": "Falling",
-      "change_24h_inhg": 0
-     },
-     "snapshots": [
-      {
-       "label": "Morning",
-       "temp_f": 30,
-       "feels_f": 25,
-       "wind_kt": 4,
-       "gust_kt": 4,
-       "wind_dir": "SW",
-       "wind_text": "SW 4 kt, gusts 4 kt",
-       "pop": 0,
-       "cloud": 43,
-       "pressure_inhg": 30.19,
-       "sky": "Clear"
-      },
-      {
-       "label": "Midday",
-       "temp_f": 50,
-       "feels_f": 47,
-       "wind_kt": 1,
-       "gust_kt": 3,
-       "wind_dir": "ENE",
-       "wind_text": "ENE 1 kt, gusts 3 kt",
-       "pop": 0,
-       "cloud": 51,
-       "pressure_inhg": 30.23,
-       "sky": "Mostly clear"
-      },
-      {
-       "label": "Evening",
-       "temp_f": 53,
-       "feels_f": 47,
-       "wind_kt": 5,
-       "gust_kt": 7,
-       "wind_dir": "SSE",
-       "wind_text": "SSE 5 kt, gusts 7 kt",
-       "pop": 0,
-       "cloud": 100,
-       "pressure_inhg": 30.16,
-       "sky": "Overcast"
-      }
-     ],
-     "sunrise": "2026-12-20T07:29-05:00",
-     "sunset": "2026-12-20T17:32-05:00",
-     "daylight_wind_mph": 6,
-     "daylight_gust_mph": 8,
-     "daylight_wind_text_ktmph": "SSE 5 kt (6 mph), gusts 7 kt (8 mph)"
-    },
-    "solunar": {
-     "phase_name": "Waxing Gibbous",
-     "illum_pct": 84,
-     "phase_note": "Full moon Wed 12/23 8:28 PM",
-     "moonrise": "2026-12-20T14:19-05:00",
-     "moonset": "2026-12-20T03:37-05:00",
-     "moonrise_label": "2:19 PM",
-     "moonset_label": "3:37 AM",
-     "sunrise_label": "7:29 AM",
-     "sunset_label": "5:32 PM",
-     "first_light_label": "7:01 AM",
-     "last_light_label": "5:59 PM",
-     "majors": [
-      {
-       "type": "Major",
-       "cause": "Moon underfoot",
-       "center": "2026-12-20T09:01-05:00",
-       "start": "2026-12-20T13:01:00.000Z",
-       "end": "2026-12-20T15:01:00.000Z",
-       "label": "8:01 AM - 10:01 AM",
-       "center_label": "9:01 AM"
-      },
-      {
-       "type": "Major",
-       "cause": "Moon overhead",
-       "center": "2026-12-20T21:29-05:00",
-       "start": "2026-12-21T01:29:00.000Z",
-       "end": "2026-12-21T03:29:00.000Z",
-       "label": "8:29 PM - 10:29 PM",
-       "center_label": "9:29 PM"
-      }
-     ],
-     "minors": [
-      {
-       "type": "Minor",
-       "cause": "Moonset",
-       "center": "2026-12-20T03:37-05:00",
-       "start": "2026-12-20T08:07:00.000Z",
-       "end": "2026-12-20T09:07:00.000Z",
-       "label": "3:07 AM - 4:07 AM",
-       "center_label": "3:37 AM"
-      },
-      {
-       "type": "Minor",
-       "cause": "Moonrise",
-       "center": "2026-12-20T14:19-05:00",
-       "start": "2026-12-20T18:49:00.000Z",
-       "end": "2026-12-20T19:49:00.000Z",
-       "label": "1:49 PM - 2:49 PM",
-       "center_label": "2:19 PM"
-      }
-     ],
-     "score": 66,
-     "rating": "Good",
-     "best": {
-      "label": "8:01 AM - 10:01 AM",
-      "cause": "Moon underfoot",
-      "overlaps_low_light": true
-     }
-    },
-    "astro": {
-     "date": "2026-12-20",
-     "sunrise": "2026-12-20T07:29-05:00",
-     "sunset": "2026-12-20T17:32-05:00",
-     "first_light": "2026-12-20T07:01-05:00",
-     "last_light": "2026-12-20T17:59-05:00",
-     "moonrise": "2026-12-20T14:19-05:00",
-     "moonset": "2026-12-20T03:37-05:00",
-     "moon_overhead": "2026-12-20T21:29-05:00",
-     "moon_underfoot": "2026-12-20T09:01-05:00",
-     "illum_pct": 84.2,
-     "phase_angle": 133.24,
-     "next_full_moon": "2026-12-23T20:28-05:00",
-     "next_new_moon": "2027-01-07T15:25-05:00",
-     "prev_full_moon": "2026-11-24T09:54-05:00",
-     "prev_new_moon": "2026-12-08T19:52-05:00"
-    },
-    "prev_high_f": 55,
-    "comfort": {
-     "score": 75,
-     "label": "Good",
-     "reasons": [
-      "feels like 24°F early"
-     ]
-    },
-    "hunt": {
-     "score": 84,
-     "label": "Good",
-     "reasons": [
-      "steady light wind 5 kt",
-      "barometer falling",
-      "river normal, bottomlands accessible"
-     ]
-    },
-    "bottom_line": "Ocmulgee River 4.75 ft and steady (normal), bottomlands accessible. Overcast, 29°F to 56°F, wind SSE 5 kt (6 mph), gusts 7 kt (8 mph). Best solunar window 8:01 AM - 10:01 AM (moon underfoot). Comfort good and hunting good."
-   },
    {
     "date": "2026-12-21",
     "label": {
@@ -9818,79 +10004,79 @@
      "date": "Dec 21"
     },
     "weather": {
-     "high_f": 63,
+     "high_f": 64,
      "low_f": 32,
      "feels_high_f": 58,
      "feels_low_f": 26,
-     "sky": "Clear",
-     "sky_worst": "Overcast",
-     "worst_code": 3,
+     "sky": "Overcast",
+     "sky_worst": "Fog",
+     "worst_code": 45,
      "wind_max_kt": 5,
      "gust_max_kt": 7,
-     "wind_dir": "SSE",
-     "wind_text": "SSE 5 kt, gusts 7 kt",
-     "daylight_wind_kt": 3,
+     "wind_dir": "ENE",
+     "wind_text": "ENE 5 kt, gusts 7 kt",
+     "daylight_wind_kt": 4,
      "daylight_gust_kt": 7,
-     "daylight_wind_dir": "WNW",
-     "daylight_wind_text": "WNW 3 kt, gusts 7 kt",
+     "daylight_wind_dir": "SW",
+     "daylight_wind_text": "SW 4 kt, gusts 7 kt",
      "precip_in": 0,
      "pop_max": 0,
-     "cloud_avg": 7,
-     "humidity_avg": 54,
+     "cloud_avg": 94,
+     "humidity_avg": 61,
      "pressure": {
       "morning_inhg": 30.15,
-      "midday_inhg": 30.19,
-      "evening_inhg": 30.13,
-      "change_6a_6p_inhg": -0.01,
+      "midday_inhg": 30.14,
+      "evening_inhg": 30.12,
+      "change_6a_6p_inhg": -0.02,
       "trend": "Steady",
-      "change_24h_inhg": 0.03
+      "change_24h_inhg": 0
      },
      "snapshots": [
       {
        "label": "Morning",
        "temp_f": 32,
-       "feels_f": 26,
+       "feels_f": 27,
        "wind_kt": 3,
        "gust_kt": 4,
-       "wind_dir": "SSW",
-       "wind_text": "SSW 3 kt, gusts 4 kt",
+       "wind_dir": "WSW",
+       "wind_text": "WSW 3 kt, gusts 4 kt",
        "pop": 0,
-       "cloud": 28,
+       "cloud": 81,
        "pressure_inhg": 30.18,
-       "sky": "Clear"
+       "sky": "Overcast"
       },
       {
        "label": "Midday",
        "temp_f": 58,
        "feels_f": 53,
        "wind_kt": 3,
-       "gust_kt": 7,
-       "wind_dir": "WNW",
-       "wind_text": "WNW 3 kt, gusts 7 kt",
+       "gust_kt": 6,
+       "wind_dir": "WSW",
+       "wind_text": "WSW 3 kt, gusts 6 kt",
        "pop": 0,
-       "cloud": 1,
-       "pressure_inhg": 30.19,
-       "sky": "Clear"
+       "cloud": 97,
+       "pressure_inhg": 30.14,
+       "sky": "Overcast"
       },
       {
        "label": "Evening",
-       "temp_f": 59,
-       "feels_f": 53,
-       "wind_kt": 2,
-       "gust_kt": 3,
-       "wind_dir": "S",
-       "wind_text": "S 2 kt, gusts 3 kt",
+       "temp_f": 60,
+       "feels_f": 54,
+       "wind_kt": 4,
+       "gust_kt": 4,
+       "wind_dir": "SW",
+       "wind_text": "SW 4 kt, gusts 4 kt",
        "pop": 0,
-       "cloud": 0,
-       "pressure_inhg": 30.12,
-       "sky": "Clear"
+       "cloud": 96,
+       "pressure_inhg": 30.11,
+       "sky": "Overcast"
       }
      ],
      "sunrise": "2026-12-21T07:29-05:00",
      "sunset": "2026-12-21T17:33-05:00",
-     "daylight_wind_mph": 3,
+     "daylight_wind_mph": 5,
      "daylight_gust_mph": 8,
-     "daylight_wind_text_ktmph": "WNW 3 kt (3 mph), gusts 7 kt (8 mph)"
+     "daylight_wind_text_ktmph": "SW 4 kt (5 mph), gusts 7 kt (8 mph)"
     },
     "solunar": {
      "phase_name": "Waxing Gibbous",
@@ -9969,7 +10155,7 @@
      "prev_full_moon": "2026-11-24T09:54-05:00",
      "prev_new_moon": "2026-12-08T19:52-05:00"
     },
-    "prev_high_f": 56,
+    "prev_high_f": 57,
     "comfort": {
      "score": 75,
      "label": "Good",
@@ -9981,11 +10167,11 @@
      "score": 81,
      "label": "Good",
      "reasons": [
-      "steady light wind 3 kt",
+      "steady light wind 4 kt",
       "river normal, bottomlands accessible"
      ]
     },
-    "bottom_line": "Ocmulgee River 4.75 ft and steady (normal), bottomlands accessible. Clear, 32°F to 63°F, wind WNW 3 kt (3 mph), gusts 7 kt (8 mph). Best solunar window 8:59 AM - 10:59 AM (moon underfoot). Comfort good and hunting good."
+    "bottom_line": "Ocmulgee River 4.42 ft and falling (normal), bottomlands accessible. Overcast, 32°F to 64°F, wind SW 4 kt (5 mph), gusts 7 kt (8 mph). Best solunar window 8:59 AM - 10:59 AM (moon underfoot). Comfort good and hunting good."
    },
    {
     "date": "2026-12-22",
@@ -9995,79 +10181,79 @@
      "date": "Dec 22"
     },
     "weather": {
-     "high_f": 68,
+     "high_f": 65,
      "low_f": 33,
-     "feels_high_f": 65,
-     "feels_low_f": 28,
-     "sky": "Clear, light rain later",
-     "sky_worst": "Light rain",
-     "worst_code": 61,
-     "wind_max_kt": 10,
-     "gust_max_kt": 26,
-     "wind_dir": "E",
-     "wind_text": "E 10 kt, gusts 26 kt",
-     "daylight_wind_kt": 9,
-     "daylight_gust_kt": 19,
+     "feels_high_f": 63,
+     "feels_low_f": 27,
+     "sky": "Clear",
+     "sky_worst": "Overcast",
+     "worst_code": 3,
+     "wind_max_kt": 7,
+     "gust_max_kt": 22,
+     "wind_dir": "ESE",
+     "wind_text": "ESE 7 kt, gusts 22 kt",
+     "daylight_wind_kt": 6,
+     "daylight_gust_kt": 13,
      "daylight_wind_dir": "ESE",
-     "daylight_wind_text": "ESE 9 kt, gusts 19 kt",
-     "precip_in": 0.08,
-     "pop_max": 64,
+     "daylight_wind_text": "ESE 6 kt, gusts 13 kt",
+     "precip_in": 0,
+     "pop_max": 36,
      "cloud_avg": 46,
      "humidity_avg": 74,
      "pressure": {
-      "morning_inhg": 30.14,
+      "morning_inhg": 30.13,
       "midday_inhg": 30.14,
-      "evening_inhg": 30.03,
-      "change_6a_6p_inhg": -0.12,
+      "evening_inhg": 30.07,
+      "change_6a_6p_inhg": -0.06,
       "trend": "Falling",
-      "change_24h_inhg": null
+      "change_24h_inhg": -0.1
      },
      "snapshots": [
       {
        "label": "Morning",
-       "temp_f": 34,
-       "feels_f": 29,
+       "temp_f": 33,
+       "feels_f": 28,
        "wind_kt": 2,
        "gust_kt": 4,
-       "wind_dir": "NNW",
-       "wind_text": "NNW 2 kt, gusts 4 kt",
-       "pop": 1,
-       "cloud": 10,
-       "pressure_inhg": 30.16,
+       "wind_dir": "E",
+       "wind_text": "E 2 kt, gusts 4 kt",
+       "pop": 0,
+       "cloud": 13,
+       "pressure_inhg": 30.15,
        "sky": "Clear"
       },
       {
        "label": "Midday",
-       "temp_f": 62,
-       "feels_f": 59,
-       "wind_kt": 7,
-       "gust_kt": 13,
+       "temp_f": 61,
+       "feels_f": 58,
+       "wind_kt": 6,
+       "gust_kt": 12,
        "wind_dir": "ESE",
-       "wind_text": "ESE 7 kt, gusts 13 kt",
+       "wind_text": "ESE 6 kt, gusts 12 kt",
        "pop": 1,
-       "cloud": 45,
+       "cloud": 33,
        "pressure_inhg": 30.14,
        "sky": "Clear"
       },
       {
        "label": "Evening",
-       "temp_f": 64,
-       "feels_f": 62,
-       "wind_kt": 8,
-       "gust_kt": 19,
+       "temp_f": 61,
+       "feels_f": 60,
+       "wind_kt": 5,
+       "gust_kt": 12,
        "wind_dir": "E",
-       "wind_text": "E 8 kt, gusts 19 kt",
-       "pop": 13,
-       "cloud": 100,
-       "pressure_inhg": 30.03,
+       "wind_text": "E 5 kt, gusts 12 kt",
+       "pop": 7,
+       "cloud": 86,
+       "pressure_inhg": 30.07,
        "sky": "Overcast"
       }
      ],
      "sunrise": "2026-12-22T07:30-05:00",
      "sunset": "2026-12-22T17:33-05:00",
-     "daylight_wind_mph": 10,
-     "daylight_gust_mph": 22,
-     "daylight_wind_text_ktmph": "ESE 9 kt (10 mph), gusts 19 kt (22 mph)"
+     "daylight_wind_mph": 7,
+     "daylight_gust_mph": 15,
+     "daylight_wind_text_ktmph": "ESE 6 kt (7 mph), gusts 13 kt (15 mph)"
     },
     "solunar": {
      "phase_name": "Waxing Gibbous",
@@ -10146,59 +10332,214 @@
      "prev_full_moon": "2026-11-24T09:54-05:00",
      "prev_new_moon": "2026-12-08T19:52-05:00"
     },
-    "prev_high_f": 63,
+    "prev_high_f": 64,
     "comfort": {
-     "score": 63,
-     "label": "Fair",
+     "score": 70,
+     "label": "Good",
      "reasons": [
-      "feels like 28°F early",
-      "64% rain chance"
+      "feels like 27°F early"
      ]
     },
     "hunt": {
-     "score": 80,
-     "label": "Good",
+     "score": 86,
+     "label": "Prime",
      "reasons": [
-      "steady light wind 9 kt",
+      "steady light wind 6 kt",
       "barometer falling",
-      "64% rain chance",
       "river normal, bottomlands accessible"
      ]
     },
-    "bottom_line": "Ocmulgee River 4.75 ft and steady (normal), bottomlands accessible. Clear, light rain later, 33°F to 68°F, wind ESE 9 kt (10 mph), gusts 19 kt (22 mph), 64% rain chance. Best solunar window 10:02 AM - 12:02 PM (moon underfoot). Comfort fair and hunting good."
+    "bottom_line": "Ocmulgee River 4.42 ft and falling (normal), bottomlands accessible. Clear, 33°F to 65°F, wind ESE 6 kt (7 mph), gusts 13 kt (15 mph), 36% rain chance. Best solunar window 10:02 AM - 12:02 PM (moon underfoot). Comfort good and hunting prime."
+   },
+   {
+    "date": "2026-12-23",
+    "label": {
+     "weekday": "Wednesday",
+     "short": "Wed Dec 23",
+     "date": "Dec 23"
+    },
+    "weather": {
+     "high_f": 69,
+     "low_f": 60,
+     "feels_high_f": 69,
+     "feels_low_f": 58,
+     "sky": "Light showers, showers later",
+     "sky_worst": "Showers",
+     "worst_code": 81,
+     "wind_max_kt": 14,
+     "gust_max_kt": 33,
+     "wind_dir": "SSE",
+     "wind_text": "SSE 14 kt, gusts 33 kt",
+     "daylight_wind_kt": 14,
+     "daylight_gust_kt": 33,
+     "daylight_wind_dir": "SSE",
+     "daylight_wind_text": "SSE 14 kt, gusts 33 kt",
+     "precip_in": 0.91,
+     "pop_max": 98,
+     "cloud_avg": 100,
+     "humidity_avg": 93,
+     "pressure": {
+      "morning_inhg": 29.92,
+      "midday_inhg": 29.87,
+      "evening_inhg": 29.76,
+      "change_6a_6p_inhg": -0.16,
+      "trend": "Falling",
+      "change_24h_inhg": null
+     },
+     "snapshots": [
+      {
+       "label": "Morning",
+       "temp_f": 64,
+       "feels_f": 61,
+       "wind_kt": 14,
+       "gust_kt": 32,
+       "wind_dir": "SE",
+       "wind_text": "SE 14 kt, gusts 32 kt",
+       "pop": 93,
+       "cloud": 100,
+       "pressure_inhg": 29.92,
+       "sky": "Light drizzle"
+      },
+      {
+       "label": "Midday",
+       "temp_f": 66,
+       "feels_f": 65,
+       "wind_kt": 13,
+       "gust_kt": 30,
+       "wind_dir": "SSE",
+       "wind_text": "SSE 13 kt, gusts 30 kt",
+       "pop": 93,
+       "cloud": 100,
+       "pressure_inhg": 29.87,
+       "sky": "Light showers"
+      },
+      {
+       "label": "Evening",
+       "temp_f": 68,
+       "feels_f": 69,
+       "wind_kt": 14,
+       "gust_kt": 33,
+       "wind_dir": "SSE",
+       "wind_text": "SSE 14 kt, gusts 33 kt",
+       "pop": 97,
+       "cloud": 100,
+       "pressure_inhg": 29.78,
+       "sky": "Heavy drizzle"
+      }
+     ],
+     "sunrise": "2026-12-23T07:30-05:00",
+     "sunset": "2026-12-23T17:34-05:00",
+     "daylight_wind_mph": 16,
+     "daylight_gust_mph": 38,
+     "daylight_wind_text_ktmph": "SSE 14 kt (16 mph), gusts 33 kt (38 mph)"
+    },
+    "solunar": {
+     "phase_name": "Full Moon",
+     "illum_pct": 100,
+     "phase_note": "Full moon Wed 12/23 8:28 PM",
+     "moonrise": "2026-12-23T17:09-05:00",
+     "moonset": "2026-12-23T07:12-05:00",
+     "moonrise_label": "5:09 PM",
+     "moonset_label": "7:12 AM",
+     "sunrise_label": "7:30 AM",
+     "sunset_label": "5:34 PM",
+     "first_light_label": "7:03 AM",
+     "last_light_label": "6:01 PM",
+     "majors": [
+      {
+       "type": "Major",
+       "cause": "Moon underfoot",
+       "center": "2026-12-23T12:10-05:00",
+       "start": "2026-12-23T16:10:00.000Z",
+       "end": "2026-12-23T18:10:00.000Z",
+       "label": "11:10 AM - 1:10 PM",
+       "center_label": "12:10 PM"
+      }
+     ],
+     "minors": [
+      {
+       "type": "Minor",
+       "cause": "Moonset",
+       "center": "2026-12-23T07:12-05:00",
+       "start": "2026-12-23T11:42:00.000Z",
+       "end": "2026-12-23T12:42:00.000Z",
+       "label": "6:42 AM - 7:42 AM",
+       "center_label": "7:12 AM"
+      },
+      {
+       "type": "Minor",
+       "cause": "Moonrise",
+       "center": "2026-12-23T17:09-05:00",
+       "start": "2026-12-23T21:39:00.000Z",
+       "end": "2026-12-23T22:39:00.000Z",
+       "label": "4:39 PM - 5:39 PM",
+       "center_label": "5:09 PM"
+      }
+     ],
+     "score": 76,
+     "rating": "Good",
+     "best": {
+      "label": "11:10 AM - 1:10 PM",
+      "cause": "Moon underfoot",
+      "overlaps_low_light": false
+     }
+    },
+    "astro": {
+     "date": "2026-12-23",
+     "sunrise": "2026-12-23T07:30-05:00",
+     "sunset": "2026-12-23T17:34-05:00",
+     "first_light": "2026-12-23T07:03-05:00",
+     "last_light": "2026-12-23T18:01-05:00",
+     "moonrise": "2026-12-23T17:09-05:00",
+     "moonset": "2026-12-23T07:12-05:00",
+     "moon_overhead": null,
+     "moon_underfoot": "2026-12-23T12:10-05:00",
+     "illum_pct": 99.7,
+     "phase_angle": 174.95,
+     "next_full_moon": "2026-12-23T20:28-05:00",
+     "next_new_moon": "2027-01-07T15:25-05:00",
+     "prev_full_moon": "2026-11-24T09:54-05:00",
+     "prev_new_moon": "2026-12-08T19:52-05:00"
+    },
+    "prev_high_f": 65,
+    "comfort": {
+     "score": 50,
+     "label": "Fair",
+     "reasons": [
+      "breeze 14 kt",
+      "gusts 33 kt",
+      "98% rain chance"
+     ]
+    },
+    "hunt": {
+     "score": 56,
+     "label": "Fair",
+     "reasons": [
+      "wind 14 kt",
+      "gusts 33 kt",
+      "barometer falling fast",
+      "98% rain chance",
+      "river normal, bottomlands accessible"
+     ]
+    },
+    "bottom_line": "Ocmulgee River 4.42 ft and falling (normal), bottomlands accessible. Light showers, showers later, 60°F to 69°F, wind SSE 14 kt (16 mph), gusts 33 kt (38 mph), 98% rain chance. Best solunar window 11:10 AM - 1:10 PM (moon underfoot). Comfort fair and hunting fair."
    }
   ],
   "nws": [
    {
-    "name": "This Afternoon",
-    "start": "2026-12-20T16:00:00-05:00",
-    "temp_f": 56,
+    "name": "Today",
+    "start": "2026-12-21T08:00:00-05:00",
+    "temp_f": 63,
     "wind": " 0 mph",
-    "short": "Partly Sunny",
+    "short": "Mostly Sunny",
     "pop": 0
    },
    {
     "name": "Tonight",
-    "start": "2026-12-20T18:00:00-05:00",
-    "temp_f": 33,
-    "wind": " 0 mph",
-    "short": "Mostly Cloudy",
-    "pop": 0
-   },
-   {
-    "name": "Monday",
-    "start": "2026-12-21T06:00:00-05:00",
-    "temp_f": 64,
-    "wind": " 0 mph",
-    "short": "Partly Sunny",
-    "pop": 0
-   },
-   {
-    "name": "Monday Night",
     "start": "2026-12-21T18:00:00-05:00",
-    "temp_f": 40,
+    "temp_f": 36,
     "wind": " 0 mph",
-    "short": "Mostly Cloudy",
+    "short": "Clear",
     "pop": 0
    },
    {
@@ -10206,20 +10547,1774 @@
     "start": "2026-12-22T06:00:00-05:00",
     "temp_f": 70,
     "wind": "E 0 to 5 mph",
-    "short": "Partly Sunny then Chance Rain Showers",
-    "pop": 37
+    "short": "Sunny",
+    "pop": 9
    },
    {
     "name": "Tuesday Night",
     "start": "2026-12-22T18:00:00-05:00",
-    "temp_f": 61,
+    "temp_f": 60,
     "wind": "SE 5 to 10 mph",
     "short": "Rain Showers",
-    "pop": 95
+    "pop": 96
+   },
+   {
+    "name": "Wednesday",
+    "start": "2026-12-23T06:00:00-05:00",
+    "temp_f": 72,
+    "wind": "S 10 to 15 mph",
+    "short": "Showers And Thunderstorms",
+    "pop": 100
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2026-12-23T18:00:00-05:00",
+    "temp_f": 55,
+    "wind": "S 10 to 15 mph",
+    "short": "Showers And Thunderstorms",
+    "pop": 100
    }
   ],
   "notes": [],
   "tz": "America/New_York",
+  "stands": [
+   {
+    "id": "bent-pine",
+    "name": "Bent Pine",
+    "lat": 31.970293,
+    "lon": -83.259761,
+    "mapsUrl": "https://goo.gl/maps/3KVHzUU9jGX8SkLm6?g_st=ac",
+    "note": "Field NE of stand",
+    "shortNote": "Field NE",
+    "fieldDir": "NE",
+    "facingDeg": 40,
+    "badWinds": [
+     "S",
+     "SSW",
+     "SW",
+     "WSW",
+     "W"
+    ],
+    "cautionWinds": [
+     "SSE",
+     "WNW"
+    ],
+    "days": {
+     "2026-12-21": {
+      "morning": {
+       "dir_deg": 277,
+       "dir": "W",
+       "downwind_deg": 97,
+       "downwind": "E",
+       "avg_kt": 2.2,
+       "avg_mph": 2.5,
+       "gust_kt": 6.6,
+       "gust_mph": 7.6,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 7,
+         "dir_deg": 255,
+         "dir": "WSW",
+         "kt": 3.4
+        },
+        {
+         "hour": 8,
+         "dir_deg": 275,
+         "dir": "W",
+         "kt": 2.7
+        },
+        {
+         "hour": 9,
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 0.4
+        },
+        {
+         "hour": 10,
+         "dir_deg": 317,
+         "dir": "NW",
+         "kt": 2.2
+        }
+       ],
+       "status": "Bad",
+       "base_status": "Bad",
+       "shift": {
+        "max_change_deg": 62,
+        "start_end_change_deg": 62,
+        "shift": true,
+        "from": "WSW",
+        "to": "NW",
+        "text": "Shifts WSW → NW"
+       },
+       "bad_hours": [
+        "WSW",
+        "W",
+        "W"
+       ],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-21T11:29:00.000Z",
+       "window_end": "2026-12-21T15:29:00.000Z",
+       "window_text": "6:29–10:29 AM"
+      },
+      "evening": {
+       "dir_deg": 276,
+       "dir": "W",
+       "downwind_deg": 96,
+       "downwind": "E",
+       "avg_kt": 2.9,
+       "avg_mph": 3.4,
+       "gust_kt": 5.2,
+       "gust_mph": 6,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 15,
+         "dir_deg": 294,
+         "dir": "WNW",
+         "kt": 3.8
+        },
+        {
+         "hour": 16,
+         "dir_deg": 315,
+         "dir": "NW",
+         "kt": 2.6
+        },
+        {
+         "hour": 17,
+         "dir_deg": 310,
+         "dir": "NW",
+         "kt": 1.1
+        },
+        {
+         "hour": 18,
+         "dir_deg": 223,
+         "dir": "SW",
+         "kt": 4.2
+        }
+       ],
+       "status": "Bad",
+       "base_status": "Bad",
+       "shift": {
+        "max_change_deg": 92,
+        "start_end_change_deg": 71,
+        "shift": true,
+        "from": "NW",
+        "to": "SW",
+        "text": "Shifts NW → SW"
+       },
+       "bad_hours": [
+        "SW"
+       ],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-21T19:33:00.000Z",
+       "window_end": "2026-12-21T23:33:00.000Z",
+       "window_text": "2:33–6:33 PM"
+      }
+     },
+     "2026-12-22": {
+      "morning": {
+       "dir_deg": 89,
+       "dir": "E",
+       "downwind_deg": 269,
+       "downwind": "W",
+       "avg_kt": 1.7,
+       "avg_mph": 2,
+       "gust_kt": 10.7,
+       "gust_mph": 12.3,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 7,
+         "dir_deg": 106,
+         "dir": "ESE",
+         "kt": 1.6
+        },
+        {
+         "hour": 8,
+         "dir_deg": 26,
+         "dir": "NNE",
+         "kt": 2
+        },
+        {
+         "hour": 9,
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 0
+        },
+        {
+         "hour": 10,
+         "dir_deg": 113,
+         "dir": "ESE",
+         "kt": 3.2
+        }
+       ],
+       "status": "Bad",
+       "base_status": "Good",
+       "shift": {
+        "max_change_deg": 173,
+        "start_end_change_deg": 7,
+        "shift": true,
+        "from": "ESE",
+        "to": "W",
+        "text": "Shifts ESE → W"
+       },
+       "bad_hours": [
+        "W"
+       ],
+       "bad_hours_warning": true,
+       "window_start": "2026-12-22T11:30:00.000Z",
+       "window_end": "2026-12-22T15:30:00.000Z",
+       "window_text": "6:30–10:30 AM"
+      },
+      "evening": {
+       "dir_deg": 109,
+       "dir": "ESE",
+       "downwind_deg": 289,
+       "downwind": "WNW",
+       "avg_kt": 4.9,
+       "avg_mph": 5.7,
+       "gust_kt": 12.8,
+       "gust_mph": 14.7,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 15,
+         "dir_deg": 113,
+         "dir": "ESE",
+         "kt": 6.4
+        },
+        {
+         "hour": 16,
+         "dir_deg": 107,
+         "dir": "ESE",
+         "kt": 4.3
+        },
+        {
+         "hour": 17,
+         "dir_deg": 112,
+         "dir": "ESE",
+         "kt": 4.2
+        },
+        {
+         "hour": 18,
+         "dir_deg": 101,
+         "dir": "E",
+         "kt": 4.9
+        }
+       ],
+       "status": "Good",
+       "base_status": "Good",
+       "shift": {
+        "max_change_deg": 12,
+        "start_end_change_deg": 12,
+        "shift": false
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-22T19:33:00.000Z",
+       "window_end": "2026-12-22T23:33:00.000Z",
+       "window_text": "2:33–6:33 PM"
+      }
+     },
+     "2026-12-23": {
+      "morning": {
+       "dir_deg": 149,
+       "dir": "SSE",
+       "downwind_deg": 329,
+       "downwind": "NNW",
+       "avg_kt": 13,
+       "avg_mph": 15,
+       "gust_kt": 31.9,
+       "gust_mph": 36.7,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 7,
+         "dir_deg": 142,
+         "dir": "SE",
+         "kt": 13.3
+        },
+        {
+         "hour": 8,
+         "dir_deg": 141,
+         "dir": "SE",
+         "kt": 13.3
+        },
+        {
+         "hour": 9,
+         "dir_deg": 151,
+         "dir": "SSE",
+         "kt": 12.3
+        },
+        {
+         "hour": 10,
+         "dir_deg": 162,
+         "dir": "SSE",
+         "kt": 13.1
+        }
+       ],
+       "status": "Caution",
+       "base_status": "Caution",
+       "shift": {
+        "max_change_deg": 21,
+        "start_end_change_deg": 20,
+        "shift": false
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-23T11:30:00.000Z",
+       "window_end": "2026-12-23T15:30:00.000Z",
+       "window_text": "6:30–10:30 AM"
+      },
+      "evening": {
+       "dir_deg": 167,
+       "dir": "SSE",
+       "downwind_deg": 347,
+       "downwind": "NNW",
+       "avg_kt": 12.8,
+       "avg_mph": 14.7,
+       "gust_kt": 32.7,
+       "gust_mph": 37.6,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 15,
+         "dir_deg": 173,
+         "dir": "S",
+         "kt": 12.7
+        },
+        {
+         "hour": 16,
+         "dir_deg": 157,
+         "dir": "SSE",
+         "kt": 12
+        },
+        {
+         "hour": 17,
+         "dir_deg": 168,
+         "dir": "SSE",
+         "kt": 13.7
+        },
+        {
+         "hour": 18,
+         "dir_deg": 169,
+         "dir": "S",
+         "kt": 12.7
+        }
+       ],
+       "status": "Bad",
+       "base_status": "Caution",
+       "shift": {
+        "max_change_deg": 16,
+        "start_end_change_deg": 4,
+        "shift": false
+       },
+       "bad_hours": [
+        "S",
+        "S"
+       ],
+       "bad_hours_warning": true,
+       "window_start": "2026-12-23T19:34:00.000Z",
+       "window_end": "2026-12-23T23:34:00.000Z",
+       "window_text": "2:34–6:34 PM"
+      }
+     }
+    }
+   },
+   {
+    "id": "quad",
+    "name": "Quad",
+    "labelPos": "left",
+    "lat": 31.964705,
+    "lon": -83.263309,
+    "mapsUrl": "https://goo.gl/maps/1Ydt7atbcCTVrpnG7?g_st=ac",
+    "note": "Plot WNW of stand",
+    "shortNote": "Plot WNW",
+    "fieldDir": "WNW",
+    "facingDeg": 285,
+    "badWinds": [
+     "E",
+     "ESE",
+     "SE"
+    ],
+    "cautionWinds": [
+     "ENE",
+     "SSE"
+    ],
+    "days": {
+     "2026-12-21": {
+      "morning": {
+       "dir_deg": 277,
+       "dir": "W",
+       "downwind_deg": 97,
+       "downwind": "E",
+       "avg_kt": 2.2,
+       "avg_mph": 2.5,
+       "gust_kt": 6.6,
+       "gust_mph": 7.6,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 7,
+         "dir_deg": 255,
+         "dir": "WSW",
+         "kt": 3.4
+        },
+        {
+         "hour": 8,
+         "dir_deg": 275,
+         "dir": "W",
+         "kt": 2.7
+        },
+        {
+         "hour": 9,
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 0.4
+        },
+        {
+         "hour": 10,
+         "dir_deg": 317,
+         "dir": "NW",
+         "kt": 2.2
+        }
+       ],
+       "status": "Good",
+       "base_status": "Good",
+       "shift": {
+        "max_change_deg": 62,
+        "start_end_change_deg": 62,
+        "shift": true,
+        "from": "WSW",
+        "to": "NW",
+        "text": "Shifts WSW → NW"
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-21T11:29:00.000Z",
+       "window_end": "2026-12-21T15:29:00.000Z",
+       "window_text": "6:29–10:29 AM"
+      },
+      "evening": {
+       "dir_deg": 276,
+       "dir": "W",
+       "downwind_deg": 96,
+       "downwind": "E",
+       "avg_kt": 2.9,
+       "avg_mph": 3.4,
+       "gust_kt": 5.2,
+       "gust_mph": 6,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 15,
+         "dir_deg": 294,
+         "dir": "WNW",
+         "kt": 3.8
+        },
+        {
+         "hour": 16,
+         "dir_deg": 315,
+         "dir": "NW",
+         "kt": 2.6
+        },
+        {
+         "hour": 17,
+         "dir_deg": 310,
+         "dir": "NW",
+         "kt": 1.1
+        },
+        {
+         "hour": 18,
+         "dir_deg": 223,
+         "dir": "SW",
+         "kt": 4.2
+        }
+       ],
+       "status": "Good",
+       "base_status": "Good",
+       "shift": {
+        "max_change_deg": 92,
+        "start_end_change_deg": 71,
+        "shift": true,
+        "from": "NW",
+        "to": "SW",
+        "text": "Shifts NW → SW"
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-21T19:33:00.000Z",
+       "window_end": "2026-12-21T23:33:00.000Z",
+       "window_text": "2:33–6:33 PM"
+      }
+     },
+     "2026-12-22": {
+      "morning": {
+       "dir_deg": 89,
+       "dir": "E",
+       "downwind_deg": 269,
+       "downwind": "W",
+       "avg_kt": 1.7,
+       "avg_mph": 2,
+       "gust_kt": 10.7,
+       "gust_mph": 12.3,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 7,
+         "dir_deg": 106,
+         "dir": "ESE",
+         "kt": 1.6
+        },
+        {
+         "hour": 8,
+         "dir_deg": 26,
+         "dir": "NNE",
+         "kt": 2
+        },
+        {
+         "hour": 9,
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 0
+        },
+        {
+         "hour": 10,
+         "dir_deg": 113,
+         "dir": "ESE",
+         "kt": 3.2
+        }
+       ],
+       "status": "Bad",
+       "base_status": "Bad",
+       "shift": {
+        "max_change_deg": 173,
+        "start_end_change_deg": 7,
+        "shift": true,
+        "from": "ESE",
+        "to": "W",
+        "text": "Shifts ESE → W"
+       },
+       "bad_hours": [
+        "ESE",
+        "ESE"
+       ],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-22T11:30:00.000Z",
+       "window_end": "2026-12-22T15:30:00.000Z",
+       "window_text": "6:30–10:30 AM"
+      },
+      "evening": {
+       "dir_deg": 109,
+       "dir": "ESE",
+       "downwind_deg": 289,
+       "downwind": "WNW",
+       "avg_kt": 4.9,
+       "avg_mph": 5.7,
+       "gust_kt": 12.8,
+       "gust_mph": 14.7,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 15,
+         "dir_deg": 113,
+         "dir": "ESE",
+         "kt": 6.4
+        },
+        {
+         "hour": 16,
+         "dir_deg": 107,
+         "dir": "ESE",
+         "kt": 4.3
+        },
+        {
+         "hour": 17,
+         "dir_deg": 112,
+         "dir": "ESE",
+         "kt": 4.2
+        },
+        {
+         "hour": 18,
+         "dir_deg": 101,
+         "dir": "E",
+         "kt": 4.9
+        }
+       ],
+       "status": "Bad",
+       "base_status": "Bad",
+       "shift": {
+        "max_change_deg": 12,
+        "start_end_change_deg": 12,
+        "shift": false
+       },
+       "bad_hours": [
+        "ESE",
+        "ESE",
+        "ESE",
+        "E"
+       ],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-22T19:33:00.000Z",
+       "window_end": "2026-12-22T23:33:00.000Z",
+       "window_text": "2:33–6:33 PM"
+      }
+     },
+     "2026-12-23": {
+      "morning": {
+       "dir_deg": 149,
+       "dir": "SSE",
+       "downwind_deg": 329,
+       "downwind": "NNW",
+       "avg_kt": 13,
+       "avg_mph": 15,
+       "gust_kt": 31.9,
+       "gust_mph": 36.7,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 7,
+         "dir_deg": 142,
+         "dir": "SE",
+         "kt": 13.3
+        },
+        {
+         "hour": 8,
+         "dir_deg": 141,
+         "dir": "SE",
+         "kt": 13.3
+        },
+        {
+         "hour": 9,
+         "dir_deg": 151,
+         "dir": "SSE",
+         "kt": 12.3
+        },
+        {
+         "hour": 10,
+         "dir_deg": 162,
+         "dir": "SSE",
+         "kt": 13.1
+        }
+       ],
+       "status": "Bad",
+       "base_status": "Caution",
+       "shift": {
+        "max_change_deg": 21,
+        "start_end_change_deg": 20,
+        "shift": false
+       },
+       "bad_hours": [
+        "SE",
+        "SE"
+       ],
+       "bad_hours_warning": true,
+       "window_start": "2026-12-23T11:30:00.000Z",
+       "window_end": "2026-12-23T15:30:00.000Z",
+       "window_text": "6:30–10:30 AM"
+      },
+      "evening": {
+       "dir_deg": 167,
+       "dir": "SSE",
+       "downwind_deg": 347,
+       "downwind": "NNW",
+       "avg_kt": 12.8,
+       "avg_mph": 14.7,
+       "gust_kt": 32.7,
+       "gust_mph": 37.6,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 15,
+         "dir_deg": 173,
+         "dir": "S",
+         "kt": 12.7
+        },
+        {
+         "hour": 16,
+         "dir_deg": 157,
+         "dir": "SSE",
+         "kt": 12
+        },
+        {
+         "hour": 17,
+         "dir_deg": 168,
+         "dir": "SSE",
+         "kt": 13.7
+        },
+        {
+         "hour": 18,
+         "dir_deg": 169,
+         "dir": "S",
+         "kt": 12.7
+        }
+       ],
+       "status": "Caution",
+       "base_status": "Caution",
+       "shift": {
+        "max_change_deg": 16,
+        "start_end_change_deg": 4,
+        "shift": false
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-23T19:34:00.000Z",
+       "window_end": "2026-12-23T23:34:00.000Z",
+       "window_text": "2:34–6:34 PM"
+      }
+     }
+    }
+   },
+   {
+    "id": "river-plot",
+    "name": "River Plot",
+    "labelPos": "left",
+    "lat": 31.961737,
+    "lon": -83.268571,
+    "mapsUrl": "https://goo.gl/maps/K6BdVZ3ALnJevPzt5?g_st=ac",
+    "note": "Lane NW of stand",
+    "shortNote": "Lane NW",
+    "fieldDir": "NW",
+    "facingDeg": 325,
+    "badWinds": [
+     "ESE",
+     "SE",
+     "SSE"
+    ],
+    "cautionWinds": [
+     "E",
+     "S"
+    ],
+    "days": {
+     "2026-12-21": {
+      "morning": {
+       "dir_deg": 277,
+       "dir": "W",
+       "downwind_deg": 97,
+       "downwind": "E",
+       "avg_kt": 2.2,
+       "avg_mph": 2.5,
+       "gust_kt": 6.6,
+       "gust_mph": 7.6,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 7,
+         "dir_deg": 255,
+         "dir": "WSW",
+         "kt": 3.4
+        },
+        {
+         "hour": 8,
+         "dir_deg": 275,
+         "dir": "W",
+         "kt": 2.7
+        },
+        {
+         "hour": 9,
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 0.4
+        },
+        {
+         "hour": 10,
+         "dir_deg": 317,
+         "dir": "NW",
+         "kt": 2.2
+        }
+       ],
+       "status": "Good",
+       "base_status": "Good",
+       "shift": {
+        "max_change_deg": 62,
+        "start_end_change_deg": 62,
+        "shift": true,
+        "from": "WSW",
+        "to": "NW",
+        "text": "Shifts WSW → NW"
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-21T11:29:00.000Z",
+       "window_end": "2026-12-21T15:29:00.000Z",
+       "window_text": "6:29–10:29 AM"
+      },
+      "evening": {
+       "dir_deg": 276,
+       "dir": "W",
+       "downwind_deg": 96,
+       "downwind": "E",
+       "avg_kt": 2.9,
+       "avg_mph": 3.4,
+       "gust_kt": 5.2,
+       "gust_mph": 6,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 15,
+         "dir_deg": 294,
+         "dir": "WNW",
+         "kt": 3.8
+        },
+        {
+         "hour": 16,
+         "dir_deg": 315,
+         "dir": "NW",
+         "kt": 2.6
+        },
+        {
+         "hour": 17,
+         "dir_deg": 310,
+         "dir": "NW",
+         "kt": 1.1
+        },
+        {
+         "hour": 18,
+         "dir_deg": 223,
+         "dir": "SW",
+         "kt": 4.2
+        }
+       ],
+       "status": "Good",
+       "base_status": "Good",
+       "shift": {
+        "max_change_deg": 92,
+        "start_end_change_deg": 71,
+        "shift": true,
+        "from": "NW",
+        "to": "SW",
+        "text": "Shifts NW → SW"
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-21T19:33:00.000Z",
+       "window_end": "2026-12-21T23:33:00.000Z",
+       "window_text": "2:33–6:33 PM"
+      }
+     },
+     "2026-12-22": {
+      "morning": {
+       "dir_deg": 89,
+       "dir": "E",
+       "downwind_deg": 269,
+       "downwind": "W",
+       "avg_kt": 1.7,
+       "avg_mph": 2,
+       "gust_kt": 10.7,
+       "gust_mph": 12.3,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 7,
+         "dir_deg": 106,
+         "dir": "ESE",
+         "kt": 1.6
+        },
+        {
+         "hour": 8,
+         "dir_deg": 26,
+         "dir": "NNE",
+         "kt": 2
+        },
+        {
+         "hour": 9,
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 0
+        },
+        {
+         "hour": 10,
+         "dir_deg": 113,
+         "dir": "ESE",
+         "kt": 3.2
+        }
+       ],
+       "status": "Bad",
+       "base_status": "Caution",
+       "shift": {
+        "max_change_deg": 173,
+        "start_end_change_deg": 7,
+        "shift": true,
+        "from": "ESE",
+        "to": "W",
+        "text": "Shifts ESE → W"
+       },
+       "bad_hours": [
+        "ESE",
+        "ESE"
+       ],
+       "bad_hours_warning": true,
+       "window_start": "2026-12-22T11:30:00.000Z",
+       "window_end": "2026-12-22T15:30:00.000Z",
+       "window_text": "6:30–10:30 AM"
+      },
+      "evening": {
+       "dir_deg": 109,
+       "dir": "ESE",
+       "downwind_deg": 289,
+       "downwind": "WNW",
+       "avg_kt": 4.9,
+       "avg_mph": 5.7,
+       "gust_kt": 12.8,
+       "gust_mph": 14.7,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 15,
+         "dir_deg": 113,
+         "dir": "ESE",
+         "kt": 6.4
+        },
+        {
+         "hour": 16,
+         "dir_deg": 107,
+         "dir": "ESE",
+         "kt": 4.3
+        },
+        {
+         "hour": 17,
+         "dir_deg": 112,
+         "dir": "ESE",
+         "kt": 4.2
+        },
+        {
+         "hour": 18,
+         "dir_deg": 101,
+         "dir": "E",
+         "kt": 4.9
+        }
+       ],
+       "status": "Bad",
+       "base_status": "Bad",
+       "shift": {
+        "max_change_deg": 12,
+        "start_end_change_deg": 12,
+        "shift": false
+       },
+       "bad_hours": [
+        "ESE",
+        "ESE",
+        "ESE"
+       ],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-22T19:33:00.000Z",
+       "window_end": "2026-12-22T23:33:00.000Z",
+       "window_text": "2:33–6:33 PM"
+      }
+     },
+     "2026-12-23": {
+      "morning": {
+       "dir_deg": 149,
+       "dir": "SSE",
+       "downwind_deg": 329,
+       "downwind": "NNW",
+       "avg_kt": 13,
+       "avg_mph": 15,
+       "gust_kt": 31.9,
+       "gust_mph": 36.7,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 7,
+         "dir_deg": 142,
+         "dir": "SE",
+         "kt": 13.3
+        },
+        {
+         "hour": 8,
+         "dir_deg": 141,
+         "dir": "SE",
+         "kt": 13.3
+        },
+        {
+         "hour": 9,
+         "dir_deg": 151,
+         "dir": "SSE",
+         "kt": 12.3
+        },
+        {
+         "hour": 10,
+         "dir_deg": 162,
+         "dir": "SSE",
+         "kt": 13.1
+        }
+       ],
+       "status": "Bad",
+       "base_status": "Bad",
+       "shift": {
+        "max_change_deg": 21,
+        "start_end_change_deg": 20,
+        "shift": false
+       },
+       "bad_hours": [
+        "SE",
+        "SE",
+        "SSE",
+        "SSE"
+       ],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-23T11:30:00.000Z",
+       "window_end": "2026-12-23T15:30:00.000Z",
+       "window_text": "6:30–10:30 AM"
+      },
+      "evening": {
+       "dir_deg": 167,
+       "dir": "SSE",
+       "downwind_deg": 347,
+       "downwind": "NNW",
+       "avg_kt": 12.8,
+       "avg_mph": 14.7,
+       "gust_kt": 32.7,
+       "gust_mph": 37.6,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 15,
+         "dir_deg": 173,
+         "dir": "S",
+         "kt": 12.7
+        },
+        {
+         "hour": 16,
+         "dir_deg": 157,
+         "dir": "SSE",
+         "kt": 12
+        },
+        {
+         "hour": 17,
+         "dir_deg": 168,
+         "dir": "SSE",
+         "kt": 13.7
+        },
+        {
+         "hour": 18,
+         "dir_deg": 169,
+         "dir": "S",
+         "kt": 12.7
+        }
+       ],
+       "status": "Bad",
+       "base_status": "Bad",
+       "shift": {
+        "max_change_deg": 16,
+        "start_end_change_deg": 4,
+        "shift": false
+       },
+       "bad_hours": [
+        "SSE",
+        "SSE"
+       ],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-23T19:34:00.000Z",
+       "window_end": "2026-12-23T23:34:00.000Z",
+       "window_text": "2:34–6:34 PM"
+      }
+     }
+    }
+   },
+   {
+    "id": "the-strip",
+    "name": "The Strip",
+    "labelPos": "below",
+    "lat": 31.96072,
+    "lon": -83.261209,
+    "mapsUrl": "https://goo.gl/maps/RrUuU6j9bBKvkGNX6?g_st=ac",
+    "note": "Strip WSW to N of stand",
+    "shortNote": "Strip WSW–N",
+    "avoidText": "Avoid E–S winds",
+    "fieldDir": "WNW",
+    "facingDeg": 290,
+    "facingDegs": [
+     245,
+     290,
+     0
+    ],
+    "badWinds": [
+     "ENE",
+     "E",
+     "ESE",
+     "SE",
+     "SSE",
+     "S"
+    ],
+    "cautionWinds": [
+     "NE",
+     "SSW"
+    ],
+    "days": {
+     "2026-12-21": {
+      "morning": {
+       "dir_deg": 277,
+       "dir": "W",
+       "downwind_deg": 97,
+       "downwind": "E",
+       "avg_kt": 2.2,
+       "avg_mph": 2.5,
+       "gust_kt": 6.6,
+       "gust_mph": 7.6,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 7,
+         "dir_deg": 255,
+         "dir": "WSW",
+         "kt": 3.4
+        },
+        {
+         "hour": 8,
+         "dir_deg": 275,
+         "dir": "W",
+         "kt": 2.7
+        },
+        {
+         "hour": 9,
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 0.4
+        },
+        {
+         "hour": 10,
+         "dir_deg": 317,
+         "dir": "NW",
+         "kt": 2.2
+        }
+       ],
+       "status": "Good",
+       "base_status": "Good",
+       "shift": {
+        "max_change_deg": 62,
+        "start_end_change_deg": 62,
+        "shift": true,
+        "from": "WSW",
+        "to": "NW",
+        "text": "Shifts WSW → NW"
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-21T11:29:00.000Z",
+       "window_end": "2026-12-21T15:29:00.000Z",
+       "window_text": "6:29–10:29 AM"
+      },
+      "evening": {
+       "dir_deg": 276,
+       "dir": "W",
+       "downwind_deg": 96,
+       "downwind": "E",
+       "avg_kt": 2.9,
+       "avg_mph": 3.4,
+       "gust_kt": 5.2,
+       "gust_mph": 6,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 15,
+         "dir_deg": 294,
+         "dir": "WNW",
+         "kt": 3.8
+        },
+        {
+         "hour": 16,
+         "dir_deg": 315,
+         "dir": "NW",
+         "kt": 2.6
+        },
+        {
+         "hour": 17,
+         "dir_deg": 310,
+         "dir": "NW",
+         "kt": 1.1
+        },
+        {
+         "hour": 18,
+         "dir_deg": 223,
+         "dir": "SW",
+         "kt": 4.2
+        }
+       ],
+       "status": "Good",
+       "base_status": "Good",
+       "shift": {
+        "max_change_deg": 92,
+        "start_end_change_deg": 71,
+        "shift": true,
+        "from": "NW",
+        "to": "SW",
+        "text": "Shifts NW → SW"
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-21T19:33:00.000Z",
+       "window_end": "2026-12-21T23:33:00.000Z",
+       "window_text": "2:33–6:33 PM"
+      }
+     },
+     "2026-12-22": {
+      "morning": {
+       "dir_deg": 89,
+       "dir": "E",
+       "downwind_deg": 269,
+       "downwind": "W",
+       "avg_kt": 1.7,
+       "avg_mph": 2,
+       "gust_kt": 10.7,
+       "gust_mph": 12.3,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 7,
+         "dir_deg": 106,
+         "dir": "ESE",
+         "kt": 1.6
+        },
+        {
+         "hour": 8,
+         "dir_deg": 26,
+         "dir": "NNE",
+         "kt": 2
+        },
+        {
+         "hour": 9,
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 0
+        },
+        {
+         "hour": 10,
+         "dir_deg": 113,
+         "dir": "ESE",
+         "kt": 3.2
+        }
+       ],
+       "status": "Bad",
+       "base_status": "Bad",
+       "shift": {
+        "max_change_deg": 173,
+        "start_end_change_deg": 7,
+        "shift": true,
+        "from": "ESE",
+        "to": "W",
+        "text": "Shifts ESE → W"
+       },
+       "bad_hours": [
+        "ESE",
+        "ESE"
+       ],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-22T11:30:00.000Z",
+       "window_end": "2026-12-22T15:30:00.000Z",
+       "window_text": "6:30–10:30 AM"
+      },
+      "evening": {
+       "dir_deg": 109,
+       "dir": "ESE",
+       "downwind_deg": 289,
+       "downwind": "WNW",
+       "avg_kt": 4.9,
+       "avg_mph": 5.7,
+       "gust_kt": 12.8,
+       "gust_mph": 14.7,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 15,
+         "dir_deg": 113,
+         "dir": "ESE",
+         "kt": 6.4
+        },
+        {
+         "hour": 16,
+         "dir_deg": 107,
+         "dir": "ESE",
+         "kt": 4.3
+        },
+        {
+         "hour": 17,
+         "dir_deg": 112,
+         "dir": "ESE",
+         "kt": 4.2
+        },
+        {
+         "hour": 18,
+         "dir_deg": 101,
+         "dir": "E",
+         "kt": 4.9
+        }
+       ],
+       "status": "Bad",
+       "base_status": "Bad",
+       "shift": {
+        "max_change_deg": 12,
+        "start_end_change_deg": 12,
+        "shift": false
+       },
+       "bad_hours": [
+        "ESE",
+        "ESE",
+        "ESE",
+        "E"
+       ],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-22T19:33:00.000Z",
+       "window_end": "2026-12-22T23:33:00.000Z",
+       "window_text": "2:33–6:33 PM"
+      }
+     },
+     "2026-12-23": {
+      "morning": {
+       "dir_deg": 149,
+       "dir": "SSE",
+       "downwind_deg": 329,
+       "downwind": "NNW",
+       "avg_kt": 13,
+       "avg_mph": 15,
+       "gust_kt": 31.9,
+       "gust_mph": 36.7,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 7,
+         "dir_deg": 142,
+         "dir": "SE",
+         "kt": 13.3
+        },
+        {
+         "hour": 8,
+         "dir_deg": 141,
+         "dir": "SE",
+         "kt": 13.3
+        },
+        {
+         "hour": 9,
+         "dir_deg": 151,
+         "dir": "SSE",
+         "kt": 12.3
+        },
+        {
+         "hour": 10,
+         "dir_deg": 162,
+         "dir": "SSE",
+         "kt": 13.1
+        }
+       ],
+       "status": "Bad",
+       "base_status": "Bad",
+       "shift": {
+        "max_change_deg": 21,
+        "start_end_change_deg": 20,
+        "shift": false
+       },
+       "bad_hours": [
+        "SE",
+        "SE",
+        "SSE",
+        "SSE"
+       ],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-23T11:30:00.000Z",
+       "window_end": "2026-12-23T15:30:00.000Z",
+       "window_text": "6:30–10:30 AM"
+      },
+      "evening": {
+       "dir_deg": 167,
+       "dir": "SSE",
+       "downwind_deg": 347,
+       "downwind": "NNW",
+       "avg_kt": 12.8,
+       "avg_mph": 14.7,
+       "gust_kt": 32.7,
+       "gust_mph": 37.6,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 15,
+         "dir_deg": 173,
+         "dir": "S",
+         "kt": 12.7
+        },
+        {
+         "hour": 16,
+         "dir_deg": 157,
+         "dir": "SSE",
+         "kt": 12
+        },
+        {
+         "hour": 17,
+         "dir_deg": 168,
+         "dir": "SSE",
+         "kt": 13.7
+        },
+        {
+         "hour": 18,
+         "dir_deg": 169,
+         "dir": "S",
+         "kt": 12.7
+        }
+       ],
+       "status": "Bad",
+       "base_status": "Bad",
+       "shift": {
+        "max_change_deg": 16,
+        "start_end_change_deg": 4,
+        "shift": false
+       },
+       "bad_hours": [
+        "S",
+        "SSE",
+        "SSE",
+        "S"
+       ],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-23T19:34:00.000Z",
+       "window_end": "2026-12-23T23:34:00.000Z",
+       "window_text": "2:34–6:34 PM"
+      }
+     }
+    }
+   },
+   {
+    "id": "exposed-stand",
+    "name": "Exposed Stand",
+    "labelPos": "right",
+    "lat": 31.962423,
+    "lon": -83.262304,
+    "mapsUrl": "https://goo.gl/maps/69Xazqipw6RhQJN5A?g_st=ac",
+    "note": "Open SW–E · Backed to tree SE",
+    "shortNote": "Open SW–E · Backed to tree SE",
+    "fieldDir": "NNW",
+    "facingDeg": 355,
+    "facingDegs": [
+     225,
+     270,
+     355,
+     30,
+     85
+    ],
+    "facingArc": true,
+    "badWinds": [],
+    "cautionWinds": [],
+    "days": {
+     "2026-12-21": {
+      "morning": {
+       "dir_deg": 277,
+       "dir": "W",
+       "downwind_deg": 97,
+       "downwind": "E",
+       "avg_kt": 2.2,
+       "avg_mph": 2.5,
+       "gust_kt": 6.6,
+       "gust_mph": 7.6,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 7,
+         "dir_deg": 255,
+         "dir": "WSW",
+         "kt": 3.4
+        },
+        {
+         "hour": 8,
+         "dir_deg": 275,
+         "dir": "W",
+         "kt": 2.7
+        },
+        {
+         "hour": 9,
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 0.4
+        },
+        {
+         "hour": 10,
+         "dir_deg": 317,
+         "dir": "NW",
+         "kt": 2.2
+        }
+       ],
+       "status": "Neutral",
+       "base_status": "Neutral",
+       "shift": {
+        "max_change_deg": 62,
+        "start_end_change_deg": 62,
+        "shift": true,
+        "from": "WSW",
+        "to": "NW",
+        "text": "Shifts WSW → NW"
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-21T11:29:00.000Z",
+       "window_end": "2026-12-21T15:29:00.000Z",
+       "window_text": "6:29–10:29 AM"
+      },
+      "evening": {
+       "dir_deg": 276,
+       "dir": "W",
+       "downwind_deg": 96,
+       "downwind": "E",
+       "avg_kt": 2.9,
+       "avg_mph": 3.4,
+       "gust_kt": 5.2,
+       "gust_mph": 6,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 15,
+         "dir_deg": 294,
+         "dir": "WNW",
+         "kt": 3.8
+        },
+        {
+         "hour": 16,
+         "dir_deg": 315,
+         "dir": "NW",
+         "kt": 2.6
+        },
+        {
+         "hour": 17,
+         "dir_deg": 310,
+         "dir": "NW",
+         "kt": 1.1
+        },
+        {
+         "hour": 18,
+         "dir_deg": 223,
+         "dir": "SW",
+         "kt": 4.2
+        }
+       ],
+       "status": "Neutral",
+       "base_status": "Neutral",
+       "shift": {
+        "max_change_deg": 92,
+        "start_end_change_deg": 71,
+        "shift": true,
+        "from": "NW",
+        "to": "SW",
+        "text": "Shifts NW → SW"
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-21T19:33:00.000Z",
+       "window_end": "2026-12-21T23:33:00.000Z",
+       "window_text": "2:33–6:33 PM"
+      }
+     },
+     "2026-12-22": {
+      "morning": {
+       "dir_deg": 89,
+       "dir": "E",
+       "downwind_deg": 269,
+       "downwind": "W",
+       "avg_kt": 1.7,
+       "avg_mph": 2,
+       "gust_kt": 10.7,
+       "gust_mph": 12.3,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 7,
+         "dir_deg": 106,
+         "dir": "ESE",
+         "kt": 1.6
+        },
+        {
+         "hour": 8,
+         "dir_deg": 26,
+         "dir": "NNE",
+         "kt": 2
+        },
+        {
+         "hour": 9,
+         "dir_deg": 279,
+         "dir": "W",
+         "kt": 0
+        },
+        {
+         "hour": 10,
+         "dir_deg": 113,
+         "dir": "ESE",
+         "kt": 3.2
+        }
+       ],
+       "status": "Neutral",
+       "base_status": "Neutral",
+       "shift": {
+        "max_change_deg": 173,
+        "start_end_change_deg": 7,
+        "shift": true,
+        "from": "ESE",
+        "to": "W",
+        "text": "Shifts ESE → W"
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-22T11:30:00.000Z",
+       "window_end": "2026-12-22T15:30:00.000Z",
+       "window_text": "6:30–10:30 AM"
+      },
+      "evening": {
+       "dir_deg": 109,
+       "dir": "ESE",
+       "downwind_deg": 289,
+       "downwind": "WNW",
+       "avg_kt": 4.9,
+       "avg_mph": 5.7,
+       "gust_kt": 12.8,
+       "gust_mph": 14.7,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 15,
+         "dir_deg": 113,
+         "dir": "ESE",
+         "kt": 6.4
+        },
+        {
+         "hour": 16,
+         "dir_deg": 107,
+         "dir": "ESE",
+         "kt": 4.3
+        },
+        {
+         "hour": 17,
+         "dir_deg": 112,
+         "dir": "ESE",
+         "kt": 4.2
+        },
+        {
+         "hour": 18,
+         "dir_deg": 101,
+         "dir": "E",
+         "kt": 4.9
+        }
+       ],
+       "status": "Neutral",
+       "base_status": "Neutral",
+       "shift": {
+        "max_change_deg": 12,
+        "start_end_change_deg": 12,
+        "shift": false
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-22T19:33:00.000Z",
+       "window_end": "2026-12-22T23:33:00.000Z",
+       "window_text": "2:33–6:33 PM"
+      }
+     },
+     "2026-12-23": {
+      "morning": {
+       "dir_deg": 149,
+       "dir": "SSE",
+       "downwind_deg": 329,
+       "downwind": "NNW",
+       "avg_kt": 13,
+       "avg_mph": 15,
+       "gust_kt": 31.9,
+       "gust_mph": 36.7,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 7,
+         "dir_deg": 142,
+         "dir": "SE",
+         "kt": 13.3
+        },
+        {
+         "hour": 8,
+         "dir_deg": 141,
+         "dir": "SE",
+         "kt": 13.3
+        },
+        {
+         "hour": 9,
+         "dir_deg": 151,
+         "dir": "SSE",
+         "kt": 12.3
+        },
+        {
+         "hour": 10,
+         "dir_deg": 162,
+         "dir": "SSE",
+         "kt": 13.1
+        }
+       ],
+       "status": "Neutral",
+       "base_status": "Neutral",
+       "shift": {
+        "max_change_deg": 21,
+        "start_end_change_deg": 20,
+        "shift": false
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-23T11:30:00.000Z",
+       "window_end": "2026-12-23T15:30:00.000Z",
+       "window_text": "6:30–10:30 AM"
+      },
+      "evening": {
+       "dir_deg": 167,
+       "dir": "SSE",
+       "downwind_deg": 347,
+       "downwind": "NNW",
+       "avg_kt": 12.8,
+       "avg_mph": 14.7,
+       "gust_kt": 32.7,
+       "gust_mph": 37.6,
+       "hours": 4,
+       "hourly": [
+        {
+         "hour": 15,
+         "dir_deg": 173,
+         "dir": "S",
+         "kt": 12.7
+        },
+        {
+         "hour": 16,
+         "dir_deg": 157,
+         "dir": "SSE",
+         "kt": 12
+        },
+        {
+         "hour": 17,
+         "dir_deg": 168,
+         "dir": "SSE",
+         "kt": 13.7
+        },
+        {
+         "hour": 18,
+         "dir_deg": 169,
+         "dir": "S",
+         "kt": 12.7
+        }
+       ],
+       "status": "Neutral",
+       "base_status": "Neutral",
+       "shift": {
+        "max_change_deg": 16,
+        "start_end_change_deg": 4,
+        "shift": false
+       },
+       "bad_hours": [],
+       "bad_hours_warning": false,
+       "window_start": "2026-12-23T19:34:00.000Z",
+       "window_end": "2026-12-23T23:34:00.000Z",
+       "window_text": "2:34–6:34 PM"
+      }
+     }
+    }
+   }
+  ],
+  "stand_periods": [
+   {
+    "key": "morning",
+    "name": "Morning"
+   },
+   {
+    "key": "evening",
+    "name": "Afternoon / Eve"
+   }
+  ],
   "inputs": {
    "raw": {
     "location": {
@@ -10233,7 +12328,7 @@
     "open_meteo": {
      "latitude": 31.961187,
      "longitude": -83.2618,
-     "generationtime_ms": 24.137020111083984,
+     "generationtime_ms": 0.48339366912841797,
      "utc_offset_seconds": -18000,
      "timezone": "America/New_York",
      "timezone_abbreviation": "GMT-5",
@@ -10254,30 +12349,6 @@
      },
      "hourly": {
       "time": [
-       "2026-12-16T00:00",
-       "2026-12-16T01:00",
-       "2026-12-16T02:00",
-       "2026-12-16T03:00",
-       "2026-12-16T04:00",
-       "2026-12-16T05:00",
-       "2026-12-16T06:00",
-       "2026-12-16T07:00",
-       "2026-12-16T08:00",
-       "2026-12-16T09:00",
-       "2026-12-16T10:00",
-       "2026-12-16T11:00",
-       "2026-12-16T12:00",
-       "2026-12-16T13:00",
-       "2026-12-16T14:00",
-       "2026-12-16T15:00",
-       "2026-12-16T16:00",
-       "2026-12-16T17:00",
-       "2026-12-16T18:00",
-       "2026-12-16T19:00",
-       "2026-12-16T20:00",
-       "2026-12-16T21:00",
-       "2026-12-16T22:00",
-       "2026-12-16T23:00",
        "2026-12-17T00:00",
        "2026-12-17T01:00",
        "2026-12-17T02:00",
@@ -10421,33 +12492,33 @@
        "2026-12-22T20:00",
        "2026-12-22T21:00",
        "2026-12-22T22:00",
-       "2026-12-22T23:00"
+       "2026-12-22T23:00",
+       "2026-12-23T00:00",
+       "2026-12-23T01:00",
+       "2026-12-23T02:00",
+       "2026-12-23T03:00",
+       "2026-12-23T04:00",
+       "2026-12-23T05:00",
+       "2026-12-23T06:00",
+       "2026-12-23T07:00",
+       "2026-12-23T08:00",
+       "2026-12-23T09:00",
+       "2026-12-23T10:00",
+       "2026-12-23T11:00",
+       "2026-12-23T12:00",
+       "2026-12-23T13:00",
+       "2026-12-23T14:00",
+       "2026-12-23T15:00",
+       "2026-12-23T16:00",
+       "2026-12-23T17:00",
+       "2026-12-23T18:00",
+       "2026-12-23T19:00",
+       "2026-12-23T20:00",
+       "2026-12-23T21:00",
+       "2026-12-23T22:00",
+       "2026-12-23T23:00"
       ],
       "temperature_2m": [
-       36.8,
-       36.2,
-       35.4,
-       34.5,
-       33.7,
-       32.7,
-       32.2,
-       31.8,
-       32.3,
-       37.4,
-       41.7,
-       45.6,
-       48.2,
-       50.4,
-       51.7,
-       52.4,
-       52,
-       50.7,
-       46.7,
-       44.3,
-       41.4,
-       39.1,
-       36.8,
-       34.5,
        33,
        31.9,
        31.8,
@@ -10535,89 +12606,89 @@
        50.7,
        54.3,
        56.3,
-       56.1,
+       56.8,
        55.9,
-       53.4,
-       48.6,
-       46,
-       44.1,
+       53.6,
+       48.4,
+       45.3,
        42.6,
-       41.4,
-       40.2,
-       39.2,
-       38,
-       36.9,
-       35.6,
-       34.4,
-       33.4,
-       32.7,
-       31.9,
-       31.9,
-       37.7,
-       47.7,
-       54.3,
-       58.1,
-       60.6,
-       62.3,
-       62.9,
-       62.6,
-       59.7,
-       53.7,
-       48.8,
-       45.9,
-       43.8,
-       42.1,
-       40.7,
+       40.9,
        39.1,
-       38.4,
-       37.2,
-       35.8,
-       35.1,
-       34.2,
+       38.6,
+       37.7,
+       37,
+       36,
+       35.5,
+       33.4,
        33.8,
        33.3,
-       33.9,
-       41.1,
-       51.2,
-       58.2,
-       62.6,
-       66,
-       67.9,
-       67.9,
-       65.9,
+       32,
+       31.8,
+       37.2,
+       47.2,
+       54,
+       58.7,
+       61.9,
+       63.6,
        64.3,
-       63.2,
+       63.5,
+       60.4,
+       55.1,
+       51,
+       46.4,
+       44.2,
+       42.6,
+       41.2,
+       39.2,
+       38.3,
+       36.9,
+       35.7,
+       34.8,
+       34.1,
+       33.5,
+       32.9,
+       32.7,
+       39.5,
+       50.9,
+       57.2,
+       60.9,
+       64.1,
+       64.2,
+       65.3,
+       63.5,
        61.5,
-       60.3,
-       59.1,
-       59,
-       59.5
+       59.2,
+       58.8,
+       58,
+       57.9,
+       57.7,
+       58,
+       59.5,
+       60.6,
+       62,
+       62.3,
+       62.5,
+       63.1,
+       63.2,
+       63.6,
+       64.1,
+       64.8,
+       65.4,
+       65.7,
+       65.9,
+       66.1,
+       66.6,
+       67.7,
+       68.1,
+       68.8,
+       68.6,
+       68.9,
+       69,
+       68.6,
+       68.9,
+       68.9
       ],
       "apparent_temperature": [
-       31.8,
-       30.6,
-       30.5,
-       29.7,
-       29.5,
-       28,
-       27.3,
-       26.9,
-       27.6,
-       32.4,
-       35,
-       37.5,
-       40,
-       43,
-       44.8,
-       45.9,
-       46.2,
-       44.7,
-       41.8,
-       38.3,
-       35.6,
-       34.6,
-       32.7,
-       29.8,
        28.7,
        26.3,
        25.8,
@@ -10705,63 +12776,87 @@
        47.2,
        51.1,
        52.3,
-       51.2,
-       50.5,
-       48.1,
-       42.5,
-       40,
-       38.6,
-       37.2,
-       36.2,
-       34.7,
-       33.4,
-       31.8,
-       30.7,
-       30.4,
-       29,
-       27.9,
-       26.5,
-       25.6,
-       26.5,
-       32.8,
-       42.7,
-       48.9,
-       53.1,
-       56,
-       57.3,
-       57.7,
-       57.6,
-       54.1,
-       48.2,
-       42.8,
-       40.5,
-       38,
+       52.6,
+       50.9,
+       48.7,
+       43.1,
+       39.6,
+       38.2,
        36.3,
-       35.9,
-       34.7,
+       34.4,
+       33.3,
        33,
-       32,
-       30.8,
-       29.4,
-       28.8,
-       28.6,
-       28.1,
-       28.8,
-       37.5,
-       46.3,
-       54.2,
-       59.2,
-       63.3,
-       64.9,
-       64.7,
-       63.7,
-       62,
-       60.5,
+       33.1,
+       30.7,
+       29.8,
+       29.2,
+       27.9,
+       28.7,
+       26.1,
+       26.4,
+       33.3,
+       42.3,
+       48.2,
+       53.1,
+       56.6,
+       57.7,
        58.2,
-       57.2,
-       56.9,
-       57.1,
-       57.3
+       58,
+       55.5,
+       48.3,
+       45.5,
+       41.8,
+       40.1,
+       37.6,
+       35,
+       34.5,
+       32.3,
+       31.9,
+       31.2,
+       30.1,
+       29.6,
+       27.9,
+       27.6,
+       27.4,
+       36.1,
+       46.8,
+       53.4,
+       58.1,
+       62.1,
+       62,
+       62.8,
+       62.3,
+       60.1,
+       57.3,
+       57.3,
+       56.6,
+       55.7,
+       56.2,
+       56.3,
+       58.1,
+       59.3,
+       59.8,
+       59.9,
+       59.7,
+       60,
+       60.4,
+       61.1,
+       61.9,
+       63.4,
+       63.9,
+       64.9,
+       64.9,
+       66.2,
+       66.1,
+       67.6,
+       68.6,
+       68.6,
+       69,
+       69.3,
+       69.4,
+       69.1,
+       69.4,
+       69.2
       ],
       "precipitation_probability": [
        0,
@@ -10776,31 +12871,10 @@
        0,
        0,
        0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
        1,
+       0,
+       0,
+       0,
        0,
        0,
        0,
@@ -10919,19 +12993,40 @@
        1,
        1,
        1,
-       1,
-       1,
-       1,
-       13,
-       13,
-       13,
-       13,
-       13,
-       13,
-       64,
-       64,
-       64,
-       64
+       2,
+       3,
+       4,
+       6,
+       7,
+       9,
+       36,
+       36,
+       36,
+       36,
+       36,
+       36,
+       80,
+       80,
+       80,
+       80,
+       80,
+       80,
+       93,
+       93,
+       93,
+       93,
+       93,
+       93,
+       97,
+       97,
+       97,
+       97,
+       97,
+       97,
+       98,
+       98,
+       98,
+       98
       ],
       "precipitation": [
        0,
@@ -11077,57 +13172,33 @@
        0,
        0,
        0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
+       0.001,
+       0.004,
+       0.015,
+       0.004,
+       0.004,
+       0.004,
+       0.008,
+       0.012,
+       0.012,
+       0.004,
+       0.02,
        0.067,
-       0.012
+       0.071,
+       0.071,
+       0.098,
+       0.083,
+       0.035,
+       0.102,
+       0.047,
+       0.059,
+       0.079,
+       0.051,
+       0.047,
+       0.004,
+       0.008
       ],
       "wind_speed_10m": [
-       2.9,
-       3.7,
-       2.5,
-       2.2,
-       0.7,
-       1.2,
-       1.7,
-       1.8,
-       1.6,
-       2.9,
-       5.1,
-       7.2,
-       8.5,
-       7.7,
-       6.1,
-       4.4,
-       2.9,
-       2.7,
-       1,
-       3.7,
-       3.7,
-       1.4,
-       0.4,
-       2,
        0.8,
        3.1,
        3.9,
@@ -11215,89 +13286,89 @@
        1,
        0.8,
        1,
-       2,
-       2.8,
-       3,
-       4.6,
-       4.2,
-       3.3,
-       3.3,
-       2.5,
-       2.6,
-       2.9,
-       3.5,
-       3,
-       1,
        1.2,
-       1.6,
-       2.8,
-       3.1,
-       1.4,
-       1.1,
+       2.3,
+       2.1,
+       3,
+       2.7,
+       1.2,
+       1.2,
        1.8,
        3.3,
-       3.3,
-       2.8,
-       2.5,
-       1.9,
-       1.6,
-       2.4,
-       2.1,
-       4.6,
-       3.4,
-       3.5,
-       3.3,
-       1.6,
-       0.8,
-       2.7,
        2.2,
-       1.6,
-       2.6,
-       2,
-       1.5,
-       1.7,
-       2.2,
-       0.4,
+       0.5,
+       3.2,
+       3.7,
+       0.6,
        4.7,
+       1.1,
+       3.4,
+       2.7,
+       0.4,
+       2.2,
+       2.9,
+       3.2,
+       3.3,
+       3.5,
+       3.8,
+       2.6,
+       1.1,
+       4.2,
+       1.8,
+       1.6,
+       1,
+       2.6,
+       3.4,
+       0.6,
+       3.5,
+       1.5,
+       0.4,
+       0.8,
+       0,
+       2.2,
+       1.6,
+       2,
+       0,
+       3.2,
+       4.3,
+       4.3,
+       5.5,
        5.8,
-       6.6,
+       6.4,
+       4.3,
+       4.2,
+       4.9,
+       4.1,
+       4.5,
+       6.9,
+       6,
+       6.8,
        7.2,
-       8.4,
-       8.8,
-       7.1,
-       7.5,
-       8.2,
-       9.7,
-       9.6,
-       8.3,
-       8.5,
-       9.7
+       7.8,
+       10,
+       10.9,
+       12.2,
+       13.5,
+       13.6,
+       13.3,
+       13.3,
+       12.3,
+       13.1,
+       12.1,
+       12.8,
+       11.2,
+       12.7,
+       12.7,
+       12,
+       13.7,
+       12.7,
+       12.8,
+       12.9,
+       12.6,
+       12.8,
+       13.2
       ],
       "wind_gusts_10m": [
-       8.2,
-       8.6,
-       7.4,
-       6.4,
-       5.6,
-       3.7,
-       3.3,
-       8.4,
-       3.5,
-       7.4,
-       15.2,
-       16.7,
-       15.9,
-       13.4,
-       10.7,
-       9.7,
-       7.6,
-       7,
-       1,
-       3.7,
-       4.1,
-       2.1,
-       1,
-       1.9,
        2.1,
        4.1,
        3.9,
@@ -11385,89 +13456,89 @@
        2.3,
        2.5,
        2.3,
-       2.7,
-       3.9,
-       3.5,
-       6.6,
-       7.8,
-       7,
-       6.2,
-       4.5,
-       4.7,
-       6,
-       4.7,
-       5.6,
-       5.1,
-       5.4,
-       2.7,
-       3.7,
-       3.3,
-       1.4,
-       2.9,
-       7.2,
-       6.6,
-       5.6,
+       1.6,
        4.3,
-       4.3,
-       3.3,
        2.7,
        3.1,
-       2.1,
-       5.2,
-       4.1,
-       3.9,
-       3.3,
+       4.7,
+       3.1,
+       1.6,
        1.9,
-       1.7,
-       3.3,
-       3.1,
-       2.9,
        3.9,
-       3.7,
-       3.5,
        3.1,
-       3.3,
        4.9,
+       6.4,
+       3.5,
+       6.4,
+       4.7,
+       1.2,
+       3.3,
+       3.5,
+       2.9,
+       6.6,
+       6.4,
+       6.2,
+       5.8,
+       6,
+       5.2,
+       3.3,
+       2.1,
+       4.3,
+       1.7,
+       1.6,
+       1,
+       2.7,
+       3.9,
+       0.6,
+       4.5,
+       2.9,
+       1.6,
+       1.2,
+       2.3,
+       3.5,
+       4.1,
+       4.1,
+       4.5,
+       10.7,
+       10.7,
+       9.7,
+       11.7,
        12.4,
-       12.7,
-       10.9,
-       11.6,
-       11.9,
-       12.1,
        12.8,
-       15.9,
-       18.7,
-       22.7,
-       24.3,
-       23.3,
-       23.5,
-       25.7
+       11.5,
+       11.7,
+       10.7,
+       10.1,
+       14.2,
+       15.7,
+       14.2,
+       21.8,
+       23.4,
+       25.9,
+       27.8,
+       28.6,
+       29.9,
+       30.9,
+       31.7,
+       31.9,
+       30.7,
+       30.1,
+       31.9,
+       30.3,
+       30.3,
+       28.6,
+       31.3,
+       29.4,
+       29.2,
+       31.7,
+       32.7,
+       32.7,
+       30.5,
+       29.7,
+       30.1,
+       30.9
       ],
       "wind_direction_10m": [
-       242,
-       251,
-       256,
-       227,
-       223,
-       198,
-       243,
-       337,
-       196,
-       283,
-       325,
-       336,
-       342,
-       338,
-       338,
-       346,
-       349,
-       339,
-       178,
-       183,
-       189,
-       279,
-       279,
-       340,
        293,
        297,
        242,
@@ -11555,89 +13626,89 @@
        226,
        203,
        88,
-       116,
-       150,
-       114,
-       156,
-       178,
-       209,
-       192,
-       234,
-       198,
-       189,
-       162,
-       178,
-       279,
-       240,
-       54,
-       357,
-       211,
-       271,
-       338,
-       285,
-       296,
-       296,
-       291,
-       297,
-       303,
-       219,
-       179,
-       155,
-       156,
-       165,
-       195,
-       206,
-       189,
-       175,
+       89,
+       94,
+       65,
+       144,
        193,
-       174,
-       106,
-       135,
-       110,
-       149,
+       170,
+       228,
+       41,
+       116,
+       125,
+       144,
+       74,
+       52,
        9,
-       342,
-       72,
-       118,
-       122,
-       118,
-       121,
-       124,
-       121,
+       69,
+       324,
+       255,
+       275,
+       279,
+       317,
+       307,
+       236,
+       258,
+       273,
+       294,
+       315,
+       310,
+       223,
+       183,
+       99,
+       99,
+       180,
+       202,
+       350,
+       183,
+       149,
+       279,
+       324,
+       279,
+       84,
+       106,
+       26,
+       279,
+       113,
+       129,
+       104,
+       115,
+       114,
+       113,
        107,
-       100,
-       93,
-       90,
-       98,
-       106,
-       106,
-       105
+       112,
+       101,
+       107,
+       99,
+       115,
+       114,
+       113,
+       119,
+       129,
+       137,
+       134,
+       137,
+       136,
+       146,
+       142,
+       141,
+       151,
+       162,
+       161,
+       166,
+       166,
+       168,
+       173,
+       157,
+       168,
+       169,
+       183,
+       184,
+       181,
+       178,
+       180
       ],
       "pressure_msl": [
-       1020,
-       1020.1,
-       1020.1,
-       1020.5,
-       1020.6,
-       1021.2,
-       1022.1,
-       1023.5,
-       1024.6,
-       1025.4,
-       1026.3,
-       1026.4,
-       1025.8,
-       1025.3,
-       1024.5,
-       1023.9,
-       1023.6,
-       1024.4,
-       1024.2,
-       1024.3,
-       1025.3,
-       1025.2,
-       1026.1,
-       1026.2,
        1025.9,
        1026,
        1026.3,
@@ -11726,88 +13797,88 @@
        1022.1,
        1021.2,
        1020.5,
-       1020.6,
-       1021.2,
-       1020.6,
-       1021.5,
-       1022,
-       1022.4,
-       1021.8,
-       1021,
-       1020.4,
-       1020.8,
-       1020.8,
-       1021,
-       1020.6,
-       1020.6,
-       1020.9,
-       1022.1,
-       1023.1,
-       1023.2,
-       1023.5,
-       1023.6,
-       1022.3,
-       1021.3,
-       1020.7,
-       1020.5,
-       1020.1,
        1019.9,
-       1020.4,
-       1021.1,
-       1021.4,
-       1021.6,
-       1021.5,
-       1021.5,
-       1021.3,
-       1021.1,
-       1020.9,
-       1020.8,
        1020.5,
-       1020.3,
-       1020.8,
-       1021.3,
+       1021,
+       1021.2,
        1021.5,
-       1021.9,
        1022.1,
-       1021.9,
+       1022.2,
+       1021.7,
+       1020.9,
+       1021,
+       1020.3,
+       1020.3,
+       1020.2,
+       1020.2,
+       1020.9,
+       1022.1,
+       1022.1,
+       1022.4,
+       1022.1,
+       1021.1,
        1020.5,
-       1019.2,
-       1018,
-       1017.4,
-       1016.9,
-       1016.8,
-       1016.9,
+       1020.2,
+       1019.3,
+       1019.6,
+       1019.1,
+       1019.6,
+       1020.1,
+       1020.1,
+       1020.2,
+       1020.4,
+       1020.6,
+       1020.7,
+       1020.9,
+       1020.6,
+       1020.4,
+       1020.3,
+       1019.9,
+       1020,
+       1020.3,
+       1020.9,
+       1020.9,
+       1021.5,
+       1021.8,
+       1021.9,
+       1020.7,
+       1019.8,
+       1019.4,
+       1019,
+       1018.6,
+       1018.2,
+       1018.3,
+       1018.6,
+       1018.7,
+       1018.7,
+       1018.6,
+       1018.3,
        1017.5,
-       1017.7,
-       1017.4,
-       1016.7,
-       1016.1
+       1016.8,
+       1015.9,
+       1015.4,
+       1014.6,
+       1013.4,
+       1013.3,
+       1013.2,
+       1012.8,
+       1013,
+       1012.9,
+       1012.3,
+       1011.5,
+       1011.1,
+       1009.8,
+       1009.5,
+       1008.6,
+       1008.4,
+       1007.8,
+       1008.3,
+       1008.7,
+       1008.5,
+       1008,
+       1007.6
       ],
       "cloud_cover": [
-       0,
-       0,
-       2,
-       2,
-       4,
-       6,
-       7,
-       76,
-       37,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       12,
        36,
        5,
        3,
@@ -11895,9 +13966,63 @@
        32,
        64,
        98,
-       95,
+       93,
+       98,
+       87,
+       97,
+       97,
+       97,
+       97,
+       100,
+       98,
+       98,
+       98,
+       97,
+       97,
        100,
        100,
+       42,
+       100,
+       100,
+       100,
+       100,
+       92,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       87,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       3,
+       3,
+       3,
+       4,
+       9,
+       27,
+       3,
+       14,
+       24,
+       7,
+       69,
+       81,
+       100,
+       100,
+       100,
+       57,
+       100,
+       100,
+       100,
+       100,
+       59,
        100,
        99,
        100,
@@ -11908,41 +14033,11 @@
        100,
        100,
        100,
-       90,
        100,
-       85,
-       0,
-       0,
-       0,
-       0,
-       4,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1,
-       1,
-       2,
-       5,
-       4,
-       5,
-       8,
-       13,
-       9,
-       12,
-       17,
-       16,
-       58,
-       60,
-       7,
+       100,
+       100,
+       100,
+       100,
        100,
        100,
        100,
@@ -11954,30 +14049,6 @@
        100
       ],
       "relative_humidity_2m": [
-       87,
-       87,
-       90,
-       91,
-       92,
-       90,
-       92,
-       96,
-       96,
-       85,
-       62,
-       46,
-       43,
-       41,
-       40,
-       40,
-       39,
-       38,
-       47,
-       57,
-       66,
-       75,
-       81,
-       91,
        94,
        91,
        92,
@@ -12065,89 +14136,89 @@
        55,
        44,
        39,
-       39,
-       38,
+       41,
+       40,
        43,
        53,
-       56,
-       61,
+       51,
        65,
-       67,
-       64,
-       63,
-       65,
-       62,
-       65,
-       69,
-       73,
-       73,
-       75,
-       75,
-       69,
-       50,
-       42,
-       37,
-       32,
-       30,
-       28,
-       28,
-       29,
-       36,
-       54,
-       60,
-       58,
-       60,
-       67,
-       72,
-       72,
-       73,
-       76,
-       76,
-       77,
-       78,
-       83,
-       86,
-       77,
-       63,
-       61,
-       62,
-       61,
-       60,
-       60,
        66,
-       70,
-       72,
-       78,
-       82,
+       75,
+       80,
+       84,
+       86,
        88,
+       85,
+       92,
+       98,
+       90,
+       87,
+       92,
+       85,
+       55,
+       37,
+       31,
+       28,
+       27,
+       26,
+       27,
+       30,
+       32,
+       37,
+       57,
+       66,
+       66,
+       56,
+       63,
+       67,
+       74,
+       76,
+       77,
+       77,
+       78,
+       79,
+       86,
+       82,
+       64,
+       59,
+       61,
+       63,
+       64,
+       62,
+       68,
+       71,
+       76,
+       78,
+       81,
+       86,
+       90,
+       91,
+       90,
+       90,
+       87,
+       88,
+       90,
+       90,
        93,
-       93
+       93,
+       93,
+       93,
+       93,
+       94,
+       95,
+       97,
+       96,
+       95,
+       96,
+       94,
+       95,
+       95,
+       94,
+       96,
+       96,
+       96
       ],
       "weather_code": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       2,
-       1,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
        1,
        0,
        0,
@@ -12249,23 +14320,20 @@
        3,
        3,
        3,
+       45,
+       1,
        3,
        3,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
        0,
        0,
        0,
@@ -12282,15 +14350,42 @@
        1,
        0,
        0,
+       1,
        0,
+       2,
        3,
        3,
        3,
        3,
+       2,
        3,
        3,
        3,
-       61,
+       3,
+       1,
+       3,
+       3,
+       51,
+       51,
+       51,
+       51,
+       51,
+       51,
+       51,
+       53,
+       80,
+       80,
+       80,
+       81,
+       80,
+       53,
+       81,
+       55,
+       80,
+       80,
+       80,
+       55,
+       51,
        51
       ]
      },
@@ -12302,74 +14397,58 @@
      },
      "daily": {
       "time": [
-       "2026-12-16",
        "2026-12-17",
        "2026-12-18",
        "2026-12-19",
        "2026-12-20",
        "2026-12-21",
-       "2026-12-22"
+       "2026-12-22",
+       "2026-12-23"
       ],
       "sunrise": [
-       "2026-12-16T07:26",
        "2026-12-17T07:27",
        "2026-12-18T07:27",
        "2026-12-19T07:28",
        "2026-12-20T07:28",
        "2026-12-21T07:29",
-       "2026-12-22T07:29"
+       "2026-12-22T07:29",
+       "2026-12-23T07:30"
       ],
       "sunset": [
-       "2026-12-16T17:30",
        "2026-12-17T17:31",
        "2026-12-18T17:31",
        "2026-12-19T17:32",
        "2026-12-20T17:32",
        "2026-12-21T17:33",
-       "2026-12-22T17:33"
+       "2026-12-22T17:33",
+       "2026-12-23T17:34"
       ],
       "weather_code": [
-       2,
        3,
        45,
        3,
        3,
+       45,
        3,
-       61
+       81
       ]
      }
     },
     "nws": [
      {
-      "name": "This Afternoon",
-      "start": "2026-12-20T16:00:00-05:00",
-      "temp_f": 56,
+      "name": "Today",
+      "start": "2026-12-21T08:00:00-05:00",
+      "temp_f": 63,
       "wind": " 0 mph",
-      "short": "Partly Sunny",
+      "short": "Mostly Sunny",
       "pop": 0
      },
      {
       "name": "Tonight",
-      "start": "2026-12-20T18:00:00-05:00",
-      "temp_f": 33,
-      "wind": " 0 mph",
-      "short": "Mostly Cloudy",
-      "pop": 0
-     },
-     {
-      "name": "Monday",
-      "start": "2026-12-21T06:00:00-05:00",
-      "temp_f": 64,
-      "wind": " 0 mph",
-      "short": "Partly Sunny",
-      "pop": 0
-     },
-     {
-      "name": "Monday Night",
       "start": "2026-12-21T18:00:00-05:00",
-      "temp_f": 40,
+      "temp_f": 36,
       "wind": " 0 mph",
-      "short": "Mostly Cloudy",
+      "short": "Clear",
       "pop": 0
      },
      {
@@ -12377,36 +14456,35 @@
       "start": "2026-12-22T06:00:00-05:00",
       "temp_f": 70,
       "wind": "E 0 to 5 mph",
-      "short": "Partly Sunny then Chance Rain Showers",
-      "pop": 37
+      "short": "Sunny",
+      "pop": 9
      },
      {
       "name": "Tuesday Night",
       "start": "2026-12-22T18:00:00-05:00",
-      "temp_f": 61,
+      "temp_f": 60,
       "wind": "SE 5 to 10 mph",
       "short": "Rain Showers",
-      "pop": 95
+      "pop": 96
+     },
+     {
+      "name": "Wednesday",
+      "start": "2026-12-23T06:00:00-05:00",
+      "temp_f": 72,
+      "wind": "S 10 to 15 mph",
+      "short": "Showers And Thunderstorms",
+      "pop": 100
+     },
+     {
+      "name": "Wednesday Night",
+      "start": "2026-12-23T18:00:00-05:00",
+      "temp_f": 55,
+      "wind": "S 10 to 15 mph",
+      "short": "Showers And Thunderstorms",
+      "pop": 100
      }
     ],
     "astro": [
-     {
-      "date": "2026-12-20",
-      "sunrise": "2026-12-20T07:29-05:00",
-      "sunset": "2026-12-20T17:32-05:00",
-      "first_light": "2026-12-20T07:01-05:00",
-      "last_light": "2026-12-20T17:59-05:00",
-      "moonrise": "2026-12-20T14:19-05:00",
-      "moonset": "2026-12-20T03:37-05:00",
-      "moon_overhead": "2026-12-20T21:29-05:00",
-      "moon_underfoot": "2026-12-20T09:01-05:00",
-      "illum_pct": 84.2,
-      "phase_angle": 133.24,
-      "next_full_moon": "2026-12-23T20:28-05:00",
-      "next_new_moon": "2027-01-07T15:25-05:00",
-      "prev_full_moon": "2026-11-24T09:54-05:00",
-      "prev_new_moon": "2026-12-08T19:52-05:00"
-     },
      {
       "date": "2026-12-21",
       "sunrise": "2026-12-21T07:29-05:00",
@@ -12440,12 +14518,29 @@
       "next_new_moon": "2027-01-07T15:25-05:00",
       "prev_full_moon": "2026-11-24T09:54-05:00",
       "prev_new_moon": "2026-12-08T19:52-05:00"
+     },
+     {
+      "date": "2026-12-23",
+      "sunrise": "2026-12-23T07:30-05:00",
+      "sunset": "2026-12-23T17:34-05:00",
+      "first_light": "2026-12-23T07:03-05:00",
+      "last_light": "2026-12-23T18:01-05:00",
+      "moonrise": "2026-12-23T17:09-05:00",
+      "moonset": "2026-12-23T07:12-05:00",
+      "moon_overhead": null,
+      "moon_underfoot": "2026-12-23T12:10-05:00",
+      "illum_pct": 99.7,
+      "phase_angle": 174.95,
+      "next_full_moon": "2026-12-23T20:28-05:00",
+      "next_new_moon": "2027-01-07T15:25-05:00",
+      "prev_full_moon": "2026-11-24T09:54-05:00",
+      "prev_new_moon": "2026-12-08T19:52-05:00"
      }
     ],
     "dates": [
-     "2026-12-20",
      "2026-12-21",
-     "2026-12-22"
+     "2026-12-22",
+     "2026-12-23"
     ],
     "river": {
      "gauge_id": "02215260",
@@ -12454,15 +14549,15 @@
      "gauge_lat": 31.99666667,
      "gauge_lon": -83.2790278,
      "distance_mi": 2,
-     "stage_ft": 4.75,
-     "stage_time": "2026-12-20T15:45-05:00",
-     "change_24h_ft": 0,
-     "change_7d_ft": -0.33,
-     "stage_7d_ago_ft": 5.08,
-     "trend_24h": "Steady",
+     "stage_ft": 4.42,
+     "stage_time": "2026-12-21T07:45-05:00",
+     "change_24h_ft": -0.39,
+     "change_7d_ft": -0.65,
+     "stage_7d_ago_ft": 5.07,
+     "trend_24h": "Falling",
      "trend_7d": "Falling",
-     "discharge_cfs": 3030,
-     "discharge_time": "2026-12-20T15:45-05:00",
+     "discharge_cfs": 2840,
+     "discharge_time": "2026-12-21T07:45-05:00",
      "water_temp_f": null,
      "flood": {
       "action": 10,
@@ -12475,8 +14570,8 @@
     },
     "notes": []
    },
-   "updated_iso": "2026-12-20T16:14:14-05:00",
-   "updated_label": "Sun Dec 20, 2026 4:14 PM ET"
+   "updated_iso": "2026-12-21T08:53:07-05:00",
+   "updated_label": "Mon Dec 21, 2026 8:53 AM ET"
   }
  }
 }

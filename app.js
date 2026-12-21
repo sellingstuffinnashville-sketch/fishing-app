@@ -645,12 +645,259 @@
     document.getElementById('foot').innerHTML = h;
   }
 
+
+  // ---------------- Deer Stands: wind & scent ----------------
+  var standPeriod = 'morning';
+  var standFocus = 0;
+  var standMap = null, standLayers = [];
+  var STAND_COLORS = { Good: '#1d8a45', Caution: '#e0a100', Bad: '#d62828', Neutral: '#3b6ea5', Unknown: '#3b6ea5' };
+  var STAND_HALF_ANGLE = 22.5, STAND_RADIUS_M = 146; // ~160 yards
+
+  function destPoint(lat, lon, bearingDeg, distM) {
+    var R = 6371000, b = bearingDeg * Math.PI / 180, d = distM / R;
+    var p1 = lat * Math.PI / 180, l1 = lon * Math.PI / 180;
+    var p2 = Math.asin(Math.sin(p1) * Math.cos(d) + Math.cos(p1) * Math.sin(d) * Math.cos(b));
+    var l2 = l1 + Math.atan2(Math.sin(b) * Math.sin(d) * Math.cos(p1), Math.cos(d) - Math.sin(p1) * Math.sin(p2));
+    return [p2 * 180 / Math.PI, l2 * 180 / Math.PI];
+  }
+  function kt1(x) { return (x === null || x === undefined || isNaN(x)) ? 'n/a' : (Math.round(x * 10) / 10).toFixed(1).replace(/\.0$/, ''); }
+  function windKtMph(w) { return w ? kt1(w.avg_kt) + ' kt (' + kt1(w.avg_mph) + ' mph)' : 'n/a'; }
+  function standStatusCls(st) { return st === 'Good' ? 'b-good' : (st === 'Caution' ? 'b-warn' : (st === 'Bad' ? 'b-bad' : 'b-info')); }
+  function standStatusText(st) { return st === 'Neutral' ? 'MULTI' : (st === 'Unknown' ? 'No data' : st.toUpperCase()); }
+  function uniqDirs(a) { var o = []; (a || []).forEach(function (x) { if (o.indexOf(x) < 0) o.push(x); }); return o; }
+  function standWin(stand, ds, key) { return stand.days && stand.days[ds] ? stand.days[ds][key] : null; }
+  function avoidText(stand) {
+    var f = stand.shortNote || (stand.fieldDir ? 'Field ' + stand.fieldDir : (stand.note || ''));
+    if (stand.avoidText) return (f ? f + ' · ' : '') + stand.avoidText;
+    var bad = stand.badWinds || [];
+    if (!bad.length) return f;
+    var compact = bad.length > 3 ? bad[0] + ', ' + bad[Math.floor(bad.length / 2)] + ', ' + bad[bad.length - 1] : bad.join(', ');
+    return (f ? f + ' · ' : '') + 'Avoid ' + compact;
+  }
+
+  // Sit window label for a day, e.g. "Morning (6:29\u201310:29 AM)", from the first stand's computed window.
+  function sitLabel(d, ds, key, sep) {
+    var st = (d.stands || [])[0];
+    var w = st ? standWin(st, ds, key) : null;
+    var name = key === 'morning' ? 'Morning' : 'Afternoon / Eve';
+    return w && w.window_text ? name + (sep || ' ') + '(' + w.window_text + ')' : name;
+  }
+
+  function renderStands(d) {
+    var stands = d.stands || [];
+    if (!stands.length) return '';
+    var day = d.days[rselected], ds = day.date;
+    if (standFocus >= stands.length) standFocus = 0;
+    var h = '<section class="card stands" id="stands"><h2>' + ICONS.deer + 'Deer Stands &mdash; Wind &amp; Scent</h2>';
+    h += '<p class="src stands-day">' + esc(day.label.weekday) + ', ' + esc(day.label.date) + ' &middot; wind averaged over the period &middot; times Eastern</p>';
+    h += '<div class="ptoggle" role="tablist">';
+    ['morning', 'evening'].forEach(function (k) {
+      h += '<button class="ptab" type="button" role="tab" data-p="' + k + '" aria-selected="' + (k === standPeriod) + '">' + esc(sitLabel(d, ds, k)) + '</button>';
+    });
+    h += '</div>';
+    if (stands.length > 1) {
+      h += '<div class="stand-jump"><button type="button" class="jbtn" data-i="-1" aria-pressed="' + (standFocus === -1) + '">All Stands</button>'
+        + stands.map(function (st, i) { return '<button type="button" class="jbtn" data-i="' + i + '" aria-pressed="' + (standFocus === i) + '">' + esc(st.name) + '</button>'; }).join('')
+        + '</div>';
+    }
+    h += '<div class="map-wrap"><div id="stand-map" aria-label="Satellite map of deer stands"></div>'
+      + '<div class="map-readout" id="map-readout"></div>'
+      + '<div class="map-north" aria-hidden="true"><span>N</span><svg viewBox="0 0 20 26"><path d="M10 2 L16 22 L10 17 L4 22 Z" fill="#fff" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/></svg></div>'
+      + '<div class="map-legend"><span><i class="lg lg-good"></i>Good</span><span><i class="lg lg-caut"></i>Caution</span><span><i class="lg lg-bad"></i>Bad</span><span><i class="lg lg-neu"></i>Multi</span><span><i class="lg lg-face"></i>Stand faces</span></div>'
+      + '</div>';
+    h += '<div class="map-readout map-readout-all" id="map-readout-all" hidden></div>';
+    h += '<p class="src map-note">Scent cone fans out downwind from the stand (wind FROM direction + 180&deg;). Satellite imagery: Esri World Imagery.</p>';
+    h += '<div class="stand-list">';
+    stands.forEach(function (st, i) {
+      h += '<div class="stand-card' + (i === standFocus ? ' focused' : '') + '" data-i="' + i + '">';
+      h += '<button class="stand-head" type="button" data-i="' + i + '"><span class="stand-name">' + esc(st.name) + '</span><span class="stand-note">' + esc(avoidText(st)) + '</span></button>';
+      h += '<div class="stand-periods">';
+      ['morning', 'evening'].map(function (k) { return [k, sitLabel(d, ds, k)]; }).forEach(function (pk) {
+        var w = standWin(st, ds, pk[0]);
+        h += '<button type="button" class="spbox' + (pk[0] === standPeriod ? ' active' : '') + '" data-p="' + pk[0] + '" data-i="' + i + '">'
+          + '<span class="sp-t">' + pk[1] + '</span>'
+          + '<span class="sp-d">' + (w ? 'FROM ' + esc(w.dir) + ' ' + w.dir_deg + '&deg;' : 'n/a') + '</span>'
+          + '<span class="sp-s">' + windKtMph(w) + '</span>'
+          + (w && w.gust_kt !== null ? '<span class="sp-g">Gusts ' + kt1(w.gust_kt) + ' kt (' + kt1(w.gust_mph) + ' mph)</span>' : '')
+          + '<span class="sp-c">' + (w ? 'Scent &rarr; ' + esc(w.downwind) : '') + '</span>'
+          + '<span class="badge ' + standStatusCls(w ? w.status : 'Unknown') + '">' + standStatusText(w ? w.status : 'Unknown') + '</span>'
+          + (w && w.shift && w.shift.shift ? '<span class="sp-shift">' + esc(w.shift.text) + '</span>' : '')
+          + (w && w.bad_hours_warning ? '<span class="sp-badhrs">Bad wind part of sit (' + esc(uniqDirs(w.bad_hours).join(', ')) + ')</span>' : '')
+          + '</button>';
+      });
+      h += '</div>';
+      var windy = 'https://www.windy.com/' + st.lat.toFixed(3) + '/' + st.lon.toFixed(3) + '?wind,' + st.lat.toFixed(3) + ',' + st.lon.toFixed(3) + ',15';
+      h += '<div class="stand-actions"><a class="sbtn" href="' + windy + '" target="_blank" rel="noopener">Open in Windy</a>'
+        + '<a class="sbtn sbtn-alt" href="' + esc(st.mapsUrl || ('https://www.google.com/maps?q=' + st.lat + ',' + st.lon)) + '" target="_blank" rel="noopener">Google Maps</a></div>';
+      if ((st.badWinds || []).length || (st.cautionWinds || []).length) {
+        h += '<p class="src stand-flags">Bad winds (from): ' + esc((st.badWinds || []).join(', ') || 'none')
+          + ((st.cautionWinds || []).length ? ' &middot; Caution: ' + esc(st.cautionWinds.join(', ')) : '')
+          + ((st.facingDegs && st.facingDegs.length) ? ' &middot; Faces ' + st.facingDegs.map(function (fd) { return RC.compass16(fd) + ' (' + fd + '&deg;)'; }).join(', ') : (st.facingDeg !== undefined && st.facingDeg !== null ? ' &middot; Faces ' + RC.compass16(st.facingDeg) + ' (' + st.facingDeg + '&deg;)' : '')) + '</p>';
+      }
+      h += '</div>';
+    });
+    h += '</div></section>';
+    return h;
+  }
+
+  function updateReadout() {
+    var el = document.getElementById('map-readout');
+    var allEl = document.getElementById('map-readout-all');
+    if (!el || !RDATA || !RDATA.stands || !RDATA.stands.length) return;
+    el.hidden = standFocus === -1;
+    if (allEl) allEl.hidden = standFocus !== -1;
+    if (standFocus === -1 && allEl) el = allEl;
+    var ds = RDATA.days[rselected].date;
+    if (standFocus === -1) {
+      el.innerHTML = RDATA.stands.map(function (s) {
+        var ww = standWin(s, ds, standPeriod);
+        return '<div class="mr-line"><b>' + esc(s.name) + ':</b> ' + (ww ? 'FROM ' + esc(ww.dir) + ' &middot; ' + windKtMph(ww) + ' &rarr; Scent ' + esc(ww.downwind) + ' <span class="badge ' + standStatusCls(ww.status) + '">' + standStatusText(ww.status) + '</span>' + (ww.shift && ww.shift.shift ? ' <span class="mr-shift">' + esc(ww.shift.text) + '</span>' : '') + (ww.bad_hours_warning ? ' <span class="mr-shift">Bad part of sit</span>' : '') : 'n/a') + '</div>';
+      }).join('');
+      return;
+    }
+    var st = RDATA.stands[standFocus];
+    var w = standWin(st, ds, standPeriod);
+    var selWin = standWin(st, ds, standPeriod);
+    var pl = (standPeriod === 'morning' ? 'Morning' : 'Aft / Eve') + (selWin && selWin.window_text ? ' ' + selWin.window_text : '');
+    if (!w) { el.innerHTML = '<b>' + esc(st.name) + '</b> &middot; ' + pl + ': no wind data'; return; }
+    el.innerHTML = '<div class="mr-top"><b>' + esc(st.name) + '</b> &middot; ' + pl + ' <span class="badge ' + standStatusCls(w.status) + '">' + standStatusText(w.status) + '</span></div>'
+      + '<div class="mr-main">Wind FROM ' + esc(w.dir) + ' &middot; ' + windKtMph(w) + ' &rarr; Scent ' + esc(w.downwind) + '</div>'
+      + ((w.shift && w.shift.shift) || w.bad_hours_warning ? '<div class="mr-note">' + (w.shift && w.shift.shift ? esc(w.shift.text) : '') + (w.bad_hours_warning ? (w.shift && w.shift.shift ? ' &middot; ' : '') + 'Bad wind part of sit (' + esc(uniqDirs(w.bad_hours).join(', ')) + ')' : '') + '</div>' : '');
+  }
+
+  function drawStandLayers() {
+    if (!standMap || !window.L) return;
+    var L = window.L;
+    standLayers.forEach(function (l) { standMap.removeLayer(l); });
+    standLayers = [];
+    var ds = RDATA.days[rselected].date;
+    RDATA.stands.forEach(function (st, i) {
+      var w = standWin(st, ds, standPeriod);
+      var focus = i === standFocus;
+      // facing sightline (dashed white), drawn first so it sits under the cone
+      var facings = (st.facingDegs && st.facingDegs.length) ? st.facingDegs : ((st.facingDeg !== undefined && st.facingDeg !== null) ? [st.facingDeg] : []);
+      if (st.facingArc && facings.length > 1) {
+        var arc = [];
+        var a0 = facings[0], a1 = facings[facings.length - 1];
+        var span = ((a1 - a0) % 360 + 360) % 360;
+        for (var aa = 0; aa <= span + 0.01; aa += 4) arc.push(destPoint(st.lat, st.lon, a0 + aa, STAND_RADIUS_M + 22));
+        standLayers.push(L.polyline(arc, { color: '#000000', weight: 5, opacity: 0.55, dashArray: '7 6' }).addTo(standMap));
+        standLayers.push(L.polyline(arc, { color: '#ffffff', weight: 3, opacity: 0.95, dashArray: '7 6' }).addTo(standMap));
+        facings = [];
+      }
+      facings.forEach(function (fd) {
+        var facingDeg = fd;
+        var fEnd = destPoint(st.lat, st.lon, facingDeg, STAND_RADIUS_M + 25);
+        var fl = L.polyline([[st.lat, st.lon], fEnd], { color: '#ffffff', weight: 3, dashArray: '8 7', opacity: 0.95 }).addTo(standMap);
+        var fa = L.marker(fEnd, { interactive: false, icon: L.divIcon({ className: 'face-arrow', iconSize: [18, 18], iconAnchor: [9, 9],
+          html: '<svg viewBox="0 0 18 18" style="transform:rotate(' + facingDeg + 'deg)"><path d="M9 1 L16 16 L9 12 L2 16 Z" fill="#fff" stroke="#000" stroke-width="1.4" stroke-linejoin="round"/></svg>' }) }).addTo(standMap);
+        standLayers.push(fl, fa);
+      });
+      if (w && w.downwind_deg !== null && w.downwind_deg !== undefined) {
+        var col = STAND_COLORS[w.status] || STAND_COLORS.Neutral;
+        var pts = [[st.lat, st.lon]];
+        for (var a = -STAND_HALF_ANGLE; a <= STAND_HALF_ANGLE + 0.01; a += 2.5) pts.push(destPoint(st.lat, st.lon, w.downwind_deg + a, STAND_RADIUS_M));
+        pts.push([st.lat, st.lon]);
+        standLayers.push(L.polygon(pts, { color: '#ffffff', weight: 4, opacity: 0.95, fill: false }).addTo(standMap));
+        standLayers.push(L.polygon(pts, { color: col, weight: 2.5, opacity: 1, fillColor: col, fillOpacity: focus ? 0.5 : 0.35 }).addTo(standMap));
+        var cEnd = destPoint(st.lat, st.lon, w.downwind_deg, STAND_RADIUS_M - 8);
+        standLayers.push(L.polyline([[st.lat, st.lon], cEnd], { color: '#ffffff', weight: 5, opacity: 0.95 }).addTo(standMap));
+        standLayers.push(L.polyline([[st.lat, st.lon], cEnd], { color: col, weight: 2.5, opacity: 1 }).addTo(standMap));
+        standLayers.push(L.marker(cEnd, { interactive: false, icon: L.divIcon({ className: 'cone-arrow', iconSize: [20, 20], iconAnchor: [10, 10],
+          html: '<svg viewBox="0 0 20 20" style="transform:rotate(' + w.downwind_deg + 'deg)"><path d="M10 1 L18 18 L10 13.5 L2 18 Z" fill="' + col + '" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>' }) }).addTo(standMap));
+      }
+      var pin = L.marker([st.lat, st.lon], { icon: L.divIcon({ className: 'stand-pin', iconSize: [22, 22], iconAnchor: [11, 11],
+        html: '<span class="pin-dot' + (i === standFocus ? ' sel' : '') + '"></span><span class="pin-label' + (i === standFocus ? ' sel' : '') + ' pos-' + labelPos(st, i) + '">' + esc(st.name) + '</span>' }) }).addTo(standMap);
+      (function (idx) { pin.on('click', function () { focusStand(idx); }); })(i);
+      standLayers.push(pin);
+    });
+    updateReadout();
+    if (standFocus === -1) fitAllStands();
+  }
+
+  function labelPos(st, i) {
+    if (standFocus !== -1) return i === standFocus ? 'right' : 'right';
+    return st.labelPos || 'right';
+  }
+  function standView(st) { return [st.lat, st.lon]; } // selected stand dead center, zoom 17 (~400 yd wide)
+  function fitAllStands() {
+    var L = window.L;
+    var b = L.latLngBounds(RDATA.stands.map(function (s) { return [s.lat, s.lon]; }));
+    var lg = document.querySelector('.map-legend');
+    var bottom = (lg ? lg.offsetHeight + 26 : 70) + 40;
+    // integer zoom so tiles stay sharp; labels need room on every side
+    standMap.fitBounds(b, { paddingTopLeft: [70, 50], paddingBottomRight: [70, bottom], animate: false });
+  }
+  function labelsOverlapPanels() {
+    var panels = [document.getElementById('map-readout'), document.querySelector('.map-legend')].filter(Boolean).map(function (e) { return e.getBoundingClientRect(); });
+    var labs = Array.prototype.map.call(document.querySelectorAll('#stand-map .pin-label, #stand-map .pin-dot'), function (e) { return e.getBoundingClientRect(); });
+    return labs.some(function (a) { return panels.some(function (p) { return !(a.right < p.left || a.left > p.right || a.bottom < p.top || a.top > p.bottom); }); });
+  }
+  function applyStandView() {
+    if (!standMap || !window.L) return;
+    if (standFocus === -1) {
+      // provisional fit; refined after labels are drawn (see drawStandLayers)
+      var ro = null;
+      standMap.fitBounds(window.L.latLngBounds(RDATA.stands.map(function (s) { return [s.lat, s.lon]; })), { paddingTopLeft: [44, (ro ? ro.offsetHeight : 120) + 42], paddingBottomRight: [44, 104], animate: false });
+    } else {
+      standMap.setView(standView(RDATA.stands[standFocus]), 17, { animate: false });
+    }
+  }
+  function focusStand(i) {
+    standFocus = i;
+    applyStandView();
+    Array.prototype.forEach.call(document.querySelectorAll('.jbtn'), function (b) { b.setAttribute('aria-pressed', String(+b.getAttribute('data-i') === i)); });
+    Array.prototype.forEach.call(document.querySelectorAll('.stand-card'), function (c) { c.classList.toggle('focused', +c.getAttribute('data-i') === i); });
+    drawStandLayers();
+  }
+
+  function setStandPeriod(p) {
+    standPeriod = p;
+    Array.prototype.forEach.call(document.querySelectorAll('.ptab'), function (b) { b.setAttribute('aria-selected', String(b.getAttribute('data-p') === p)); });
+    Array.prototype.forEach.call(document.querySelectorAll('.spbox'), function (b) { b.classList.toggle('active', b.getAttribute('data-p') === p); });
+    drawStandLayers();
+  }
+
+  function initStands() {
+    var el = document.getElementById('stand-map');
+    if (standMap) { standMap.remove(); standMap = null; standLayers = []; }
+    if (!el || !RDATA.stands || !RDATA.stands.length) return;
+    if (!window.L) { el.innerHTML = '<p class="err">Map library did not load. Stand wind data is listed below.</p>'; return; }
+    var L = window.L;
+    standMap = L.map(el, { zoomControl: false, attributionControl: true, scrollWheelZoom: false });
+    applyStandView();
+    var tiles = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+      maxZoom: 19, attribution: 'Imagery &copy; Esri, Maxar, Earthstar Geographics' }).addTo(standMap);
+    tiles.on('load', function () { window.__standTilesLoaded = true; });
+    drawStandLayers();
+    Array.prototype.forEach.call(document.querySelectorAll('.ptab'), function (b) {
+      b.addEventListener('click', function () { setStandPeriod(b.getAttribute('data-p')); });
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.spbox'), function (b) {
+      b.addEventListener('click', function () { standFocus = +b.getAttribute('data-i'); setStandPeriod(b.getAttribute('data-p')); focusStand(standFocus); });
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.jbtn'), function (b) {
+      b.addEventListener('click', function () { focusStand(+b.getAttribute('data-i')); });
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.stand-head'), function (b) {
+      b.addEventListener('click', function () { focusStand(+b.getAttribute('data-i')); var m = document.getElementById('stand-map'); if (m) m.scrollIntoView({ block: 'center' }); });
+    });
+  }
+
+  function renderStandsSection() {
+    var wrap = document.getElementById('stands-wrap');
+    if (!wrap) return;
+    wrap.innerHTML = renderStands(RDATA);
+    initStands();
+  }
+
   function renderRhine() {
     setHeader('rhine');
     var app = document.getElementById('app');
     if (!RDATA || !RDATA.days) { app.innerHTML = '<p class="err">Data did not load. Tap Refresh.</p>'; return; }
     if (rselected >= RDATA.days.length) rselected = 0;
     app.innerHTML = renderRhineTabs(RDATA) + '<div id="summary-wrap">' + renderRhineSummary(RDATA) + '</div>'
+      + '<div id="stands-wrap"></div>'
       + '<div id="details">' + renderRhineSolunar(RDATA) + renderRhineWeather(RDATA) + renderRhineRiver(RDATA) + '</div>';
     Array.prototype.forEach.call(app.querySelectorAll('.tab'), function (b) {
       b.addEventListener('click', function () {
@@ -658,8 +905,10 @@
         Array.prototype.forEach.call(app.querySelectorAll('.tab'), function (x) { x.setAttribute('aria-selected', String(+x.getAttribute('data-i') === rselected)); });
         document.getElementById('summary-wrap').innerHTML = renderRhineSummary(RDATA);
         document.getElementById('details').innerHTML = renderRhineSolunar(RDATA) + renderRhineWeather(RDATA) + renderRhineRiver(RDATA);
+        renderStandsSection();
       });
     });
+    renderStandsSection();
     renderRhineFoot(RDATA);
   }
 
@@ -809,6 +1058,30 @@
       refreshingR = false;
     });
   }
+
+  // ---------------- Light / Dark mode (dark by default, saved in localStorage) ----------------
+  function currentTheme() { return document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark'; }
+  function paintThemeButton() {
+    var b = document.getElementById('theme-toggle');
+    if (!b) return;
+    var dark = currentTheme() === 'dark';
+    var icon = dark
+      ? '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>'
+      : '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>';
+    b.innerHTML = icon + '<span>' + (dark ? 'Light' : 'Dark') + '</span>';
+    b.setAttribute('aria-pressed', String(dark));
+    var m = document.querySelector('meta[name="theme-color"]');
+    if (m) m.setAttribute('content', dark ? '#0b1117' : '#0f2a3d');
+  }
+  function setTheme(t) {
+    document.documentElement.setAttribute('data-theme', t);
+    try { localStorage.setItem('fa-theme', t); } catch (e) {}
+    paintThemeButton();
+  }
+  if (document.getElementById('theme-toggle')) {
+    document.getElementById('theme-toggle').addEventListener('click', function () { setTheme(currentTheme() === 'dark' ? 'light' : 'dark'); });
+  }
+  paintThemeButton();
 
   document.getElementById('refresh').addEventListener('click', function () {
     if (page === 'rhine') refreshRhine(); else refresh();
