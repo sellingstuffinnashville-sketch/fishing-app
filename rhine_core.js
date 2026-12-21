@@ -153,6 +153,7 @@
       fieldDir: 'WNW',
       facingDeg: 290,
       facingDegs: [245, 290, 0],
+      facingArc: true,
       badWinds: ['ENE', 'E', 'ESE', 'SE', 'SSE', 'S'],
       cautionWinds: ['NE', 'SSW']
     },
@@ -193,6 +194,7 @@
       fieldDir: 'ENE',
       facingDeg: 155,
       facingDegs: [60, 155, 225],
+      facingArc: true,
       badWinds: [],
       cautionWinds: []
     },

@@ -1,7 +1,7 @@
 window.FISHING_DATA = {
  "app": "Fishing App",
  "version": 3,
- "updated_label": "Mon Dec 21, 2026 8:39 AM CT",
+ "updated_label": "Mon Dec 21, 2026 9:49 AM CT",
  "linton": {
   "app": "Fishing App",
   "location": {
@@ -12,8 +12,8 @@ window.FISHING_DATA = {
    "lon": -87.9105625,
    "coords_source": "Google Maps pin shared by Brian (Linton Park), plus code M3QQ+2Q Cadiz, Kentucky"
   },
-  "updated_iso": "2026-12-21T08:39:21-06:00",
-  "updated_label": "Mon Dec 21, 2026 8:39 AM CT",
+  "updated_iso": "2026-12-21T09:49:18-06:00",
+  "updated_label": "Mon Dec 21, 2026 9:49 AM CT",
   "water": {
    "sources": [
     "USACE CWMS Barkley Lock & Dam hourly pool (BAHK2)",
@@ -24,15 +24,15 @@ window.FISHING_DATA = {
    "dam_change_24h_ft": 0.15,
    "dam_change_7d_ft": 0,
    "dam_7d_ago_ft": 354.7,
-   "dover_elev_ft": 354.47,
-   "dover_elev_time": "2026-12-21T08:30-06:00",
+   "dover_elev_ft": 354.52,
+   "dover_elev_time": "2026-12-21T09:30-06:00",
    "dover_change_24h_ft": 0.04,
    "dover_change_7d_ft": -0.35,
-   "dover_7d_ago_ft": 354.82,
+   "dover_7d_ago_ft": 354.87,
    "dover_distance_mi": 14.2,
    "water_temp_f": 45.3,
-   "water_temp_time": "2026-12-21T08:30-06:00",
-   "water_temp_change_24h_f": -0.2,
+   "water_temp_time": "2026-12-21T09:30-06:00",
+   "water_temp_change_24h_f": -0.4,
    "water_temp_source": "USACE CWMS, Cumberland River at Dover, TN (DOVT1)",
    "water_temp_distance_mi": 14.2,
    "outflow_cfs": 30200,
@@ -60,10 +60,10 @@ window.FISHING_DATA = {
     "clarity": "Muddy",
     "as_of": "6 AM CST Dec. 21",
     "url": "https://www.explorekentuckylake.com/lake-levels/",
-    "fetched_at": "2026-12-21T08:39-06:00"
+    "fetched_at": "2026-12-21T09:49-06:00"
    },
-   "pool_ft": 354.47,
-   "pool_time": "2026-12-21T08:30-06:00",
+   "pool_ft": 354.52,
+   "pool_time": "2026-12-21T09:30-06:00",
    "pool_source": "USACE CWMS Cumberland River at Dover, TN gauge (DOVT1), Lake Barkley pool",
    "pool_source_short": "Dover gauge, 14.2 mi from Linton",
    "change_24h_ft": 0.04,
@@ -124,7 +124,7 @@ window.FISHING_DATA = {
     "weather": {
      "high_f": 59,
      "low_f": 40,
-     "feels_high_f": 54,
+     "feels_high_f": 55,
      "feels_low_f": 34,
      "sky": "Clear",
      "sky_worst": "Overcast",
@@ -139,15 +139,15 @@ window.FISHING_DATA = {
      "daylight_wind_text": "SSW 6 kt, gusts 14 kt",
      "precip_in": 0,
      "pop_max": 0,
-     "cloud_avg": 0,
+     "cloud_avg": 1,
      "humidity_avg": 66,
      "pressure": {
       "morning_inhg": 30.03,
-      "midday_inhg": 30.03,
-      "evening_inhg": 30,
-      "change_6a_6p_inhg": -0.04,
-      "trend": "Falling",
-      "change_24h_inhg": -0.05
+      "midday_inhg": 30.07,
+      "evening_inhg": 30.02,
+      "change_6a_6p_inhg": -0.01,
+      "trend": "Steady",
+      "change_24h_inhg": -0.06
      },
      "snapshots": [
       {
@@ -155,9 +155,9 @@ window.FISHING_DATA = {
        "temp_f": 41,
        "feels_f": 35,
        "wind_kt": 4,
-       "gust_kt": 10,
+       "gust_kt": 9,
        "wind_dir": "SE",
-       "wind_text": "SE 4 kt, gusts 10 kt",
+       "wind_text": "SE 4 kt, gusts 9 kt",
        "pop": 0,
        "cloud": 0,
        "pressure_inhg": 30.03,
@@ -169,24 +169,24 @@ window.FISHING_DATA = {
        "feels_f": 51,
        "wind_kt": 5,
        "gust_kt": 12,
-       "wind_dir": "SW",
-       "wind_text": "SW 5 kt, gusts 12 kt",
+       "wind_dir": "SSW",
+       "wind_text": "SSW 5 kt, gusts 12 kt",
        "pop": 0,
        "cloud": 1,
-       "pressure_inhg": 30.03,
+       "pressure_inhg": 30.07,
        "sky": "Clear"
       },
       {
        "label": "Evening",
        "temp_f": 53,
-       "feels_f": 49,
-       "wind_kt": 5,
+       "feels_f": 50,
+       "wind_kt": 4,
        "gust_kt": 12,
        "wind_dir": "SSW",
-       "wind_text": "SSW 5 kt, gusts 12 kt",
+       "wind_text": "SSW 4 kt, gusts 12 kt",
        "pop": 0,
        "cloud": 0,
-       "pressure_inhg": 29.99,
+       "pressure_inhg": 30.02,
        "sky": "Clear"
       }
      ],
@@ -278,14 +278,14 @@ window.FISHING_DATA = {
      ]
     },
     "fish": {
-     "score": 76,
+     "score": 77,
      "label": "Good",
      "reasons": [
       "level near winter pool",
       "level steady",
       "above-average current",
       "muddy water",
-      "barometer falling slowly"
+      "steady barometer"
      ]
     },
     "bottom_line": "Water 354.70 ft and rising (normal for winter pool) and muddy. Clear, 40°F to 59°F, wind SSW 6 kt, gusts 14 kt. Best solunar window 8:18 AM - 10:18 AM (moon underfoot). Comfort great and fishing good."
@@ -314,16 +314,16 @@ window.FISHING_DATA = {
      "daylight_wind_dir": "SE",
      "daylight_wind_text": "SE 8 kt, gusts 23 kt",
      "precip_in": 0.06,
-     "pop_max": 89,
+     "pop_max": 95,
      "cloud_avg": 65,
-     "humidity_avg": 71,
+     "humidity_avg": 72,
      "pressure": {
       "morning_inhg": 29.97,
       "midday_inhg": 29.92,
       "evening_inhg": 29.82,
       "change_6a_6p_inhg": -0.15,
       "trend": "Falling",
-      "change_24h_inhg": -0.26
+      "change_24h_inhg": -0.25
      },
      "snapshots": [
       {
@@ -452,7 +452,7 @@ window.FISHING_DATA = {
      "reasons": [
       "cold start, feels like 38°F",
       "gusts 23 kt",
-      "89% rain chance"
+      "95% rain chance"
      ]
     },
     "fish": {
@@ -467,7 +467,7 @@ window.FISHING_DATA = {
       "gusts 23 kt"
      ]
     },
-    "bottom_line": "Water 354.70 ft and rising (normal for winter pool) and muddy. Overcast, drizzle later, 44°F to 63°F, wind SE 8 kt, gusts 23 kt, 89% rain chance. Best solunar window 9:22 AM - 11:22 AM (moon underfoot). Comfort fair and fishing fair."
+    "bottom_line": "Water 354.70 ft and rising (normal for winter pool) and muddy. Overcast, drizzle later, 44°F to 63°F, wind SE 8 kt, gusts 23 kt, 95% rain chance. Best solunar window 9:22 AM - 11:22 AM (moon underfoot). Comfort fair and fishing fair."
    },
    {
     "date": "2026-12-23",
@@ -493,7 +493,7 @@ window.FISHING_DATA = {
      "daylight_wind_dir": "SSW",
      "daylight_wind_text": "SSW 16 kt, gusts 32 kt",
      "precip_in": 0.41,
-     "pop_max": 96,
+     "pop_max": 95,
      "cloud_avg": 90,
      "humidity_avg": 83,
      "pressure": {
@@ -513,7 +513,7 @@ window.FISHING_DATA = {
        "gust_kt": 31,
        "wind_dir": "SSE",
        "wind_text": "SSE 14 kt, gusts 31 kt",
-       "pop": 96,
+       "pop": 95,
        "cloud": 100,
        "pressure_inhg": 29.61,
        "sky": "Light drizzle"
@@ -526,7 +526,7 @@ window.FISHING_DATA = {
        "gust_kt": 27,
        "wind_dir": "S",
        "wind_text": "S 14 kt, gusts 27 kt",
-       "pop": 82,
+       "pop": 86,
        "cloud": 100,
        "pressure_inhg": 29.52,
        "sky": "Overcast"
@@ -539,7 +539,7 @@ window.FISHING_DATA = {
        "gust_kt": 32,
        "wind_dir": "S",
        "wind_text": "S 15 kt, gusts 32 kt",
-       "pop": 82,
+       "pop": 86,
        "cloud": 56,
        "pressure_inhg": 29.43,
        "sky": "Drizzle"
@@ -623,7 +623,7 @@ window.FISHING_DATA = {
       "cold start, feels like 33°F",
       "wind 16 kt",
       "gusts 32 kt",
-      "96% rain chance",
+      "95% rain chance",
       "thunderstorms"
      ]
     },
@@ -640,15 +640,15 @@ window.FISHING_DATA = {
       "thunderstorms"
      ]
     },
-    "bottom_line": "Water 354.70 ft and rising (normal for winter pool) and muddy. Overcast, thunderstorms later, 43°F to 65°F, wind SSW 16 kt, gusts 32 kt, 96% rain chance. Best solunar window 10:29 AM - 12:29 PM (moon underfoot). Comfort rough and fishing fair."
+    "bottom_line": "Water 354.70 ft and rising (normal for winter pool) and muddy. Overcast, thunderstorms later, 43°F to 65°F, wind SSW 16 kt, gusts 32 kt, 95% rain chance. Best solunar window 10:29 AM - 12:29 PM (moon underfoot). Comfort rough and fishing fair."
    }
   ],
   "nws": [
    {
     "name": "Today",
-    "start": "2026-12-21T07:00:00-06:00",
+    "start": "2026-12-21T09:00:00-06:00",
     "temp_f": 60,
-    "wind": "S 5 mph",
+    "wind": "SSW 5 mph",
     "short": "Sunny",
     "pop": 0
    },
@@ -709,7 +709,7 @@ window.FISHING_DATA = {
   },
   "inputs": {
    "raw": {
-    "fetched_at": "2026-12-21T08:39:21-06:00",
+    "fetched_at": "2026-12-21T09:49:18-06:00",
     "location": {
      "name": "Linton Park (Linton Public Use Area) boat ramp",
      "address": "6511 Linton Rd, Cadiz, KY 42211",
@@ -721,7 +721,7 @@ window.FISHING_DATA = {
     "open_meteo": {
      "latitude": 36.69376,
      "longitude": -87.90478,
-     "generationtime_ms": 0.6338357925415039,
+     "generationtime_ms": 0.49698352813720703,
      "utc_offset_seconds": -21600,
      "timezone": "America/Chicago",
      "timezone_abbreviation": "GMT-6",
@@ -1016,25 +1016,25 @@ window.FISHING_DATA = {
        41.7,
        40.8,
        40.1,
-       42.2,
-       46.9,
-       49.5,
-       52.7,
-       55.2,
-       57.2,
-       58.5,
-       58.6,
-       56.9,
-       52.5,
-       49.9,
-       48,
-       47.2,
-       47.4,
-       47.2,
-       46.6,
+       42.3,
        46.4,
-       46.1,
+       49.4,
+       52.6,
+       55.4,
+       57.5,
+       58.9,
+       58.9,
+       57.1,
+       52.7,
+       50.3,
        48.8,
+       48,
+       48,
+       47.3,
+       46.8,
+       46.2,
+       46.3,
+       46.3,
        46.8,
        45.7,
        45,
@@ -1187,24 +1187,24 @@ window.FISHING_DATA = {
        34.7,
        33.9,
        36.9,
-       40.9,
-       44.1,
-       47.8,
-       50.9,
-       53.2,
-       54,
-       54.2,
-       53.2,
-       48.7,
-       46,
+       40.4,
        44,
-       42.9,
-       42.9,
-       42.6,
-       42.1,
+       47.8,
+       51.2,
+       53.7,
+       54.7,
+       54.7,
+       53.7,
+       49.2,
+       46.7,
+       44.9,
+       43.9,
+       43.6,
+       42.8,
+       42.4,
+       41.8,
        41.5,
-       40.6,
-       43.4,
+       40.7,
        41.2,
        39.9,
        39,
@@ -1391,35 +1391,35 @@ window.FISHING_DATA = {
        7,
        8,
        8,
-       89,
-       89,
-       89,
-       89,
-       89,
-       89,
-       96,
-       96,
-       96,
-       96,
-       96,
-       96,
+       18,
+       30,
+       95,
+       95,
+       95,
+       95,
+       95,
+       95,
+       95,
+       95,
+       95,
+       95,
        73,
        73,
        73,
        73,
        73,
        73,
-       82,
-       82,
-       82,
-       82,
-       82,
-       82,
-       38,
-       38,
-       38,
-       38,
-       38
+       86,
+       86,
+       86,
+       86,
+       86,
+       86,
+       23,
+       23,
+       23,
+       23,
+       23
       ],
       "precipitation": [
        0,
@@ -1696,25 +1696,25 @@ window.FISHING_DATA = {
        3.2,
        4.2,
        4.2,
-       3.5,
+       3.6,
        5.6,
-       5.1,
+       5.2,
+       4.9,
+       4.7,
        5,
-       4.7,
-       5.1,
-       6.4,
        6.2,
-       4.6,
+       6.4,
+       4.4,
        4.3,
-       4,
-       4,
-       4.7,
-       5.6,
-       5.6,
+       4.1,
+       4.4,
+       4.9,
+       5.5,
+       5.4,
        5.4,
        5.1,
-       5.5,
-       6.2,
+       4.9,
+       5.4,
        5.6,
        5.2,
        5.3,
@@ -1866,25 +1866,25 @@ window.FISHING_DATA = {
        7.4,
        6.6,
        6,
-       10.3,
-       14.4,
-       11.9,
-       12.1,
-       9.7,
-       11.1,
-       13,
-       13.6,
-       12.2,
-       8.9,
-       9.9,
        9.3,
-       11.9,
        14,
-       13.4,
-       12.6,
-       11.9,
-       12.8,
        11.7,
+       12.1,
+       9.9,
+       10.5,
+       11.9,
+       13.2,
+       11.5,
+       8.4,
+       9.9,
+       11.1,
+       12.2,
+       13,
+       13.2,
+       12.4,
+       12.1,
+       11.5,
+       11.9,
        11.7,
        11.9,
        12.4,
@@ -2036,25 +2036,25 @@ window.FISHING_DATA = {
        148,
        133,
        133,
-       192,
-       222,
-       223,
-       222,
-       224,
-       215,
-       206,
-       210,
-       208,
-       183,
-       172,
-       175,
-       179,
-       186,
-       184,
-       186,
-       179,
-       178,
        173,
+       222,
+       217,
+       223,
+       221,
+       212,
+       200,
+       209,
+       209,
+       186,
+       167,
+       173,
+       181,
+       182,
+       186,
+       188,
+       186,
+       177,
+       171,
        172,
        173,
        178,
@@ -2206,25 +2206,25 @@ window.FISHING_DATA = {
        1016.5,
        1017,
        1017.1,
-       1016.8,
-       1018,
-       1017.9,
-       1017.8,
-       1017.1,
-       1016.3,
-       1015.3,
-       1015.3,
-       1015.7,
-       1015.7,
+       1017.6,
+       1018.6,
+       1018.6,
+       1018.3,
+       1018.4,
+       1017.2,
        1015.8,
-       1015.8,
-       1015.8,
+       1015,
+       1015.6,
+       1016.7,
+       1016.6,
+       1016,
        1015.7,
-       1015.4,
-       1015.4,
+       1015.6,
+       1015.5,
        1014.8,
-       1014.2,
-       1014,
+       1014.7,
+       1014.6,
+       1015,
        1013.9,
        1013.8,
        1014.2,
@@ -2378,23 +2378,23 @@ window.FISHING_DATA = {
        0,
        0,
        0,
-       0,
+       1,
        1,
        1,
        1,
        2,
+       1,
        0,
        0,
        0,
-       0,
-       50,
+       2,
+       12,
        9,
-       7,
-       83,
-       98,
-       5,
-       2,
-       38,
+       91,
+       77,
+       17,
+       8,
+       45,
        2,
        1,
        0,
@@ -2547,24 +2547,24 @@ window.FISHING_DATA = {
        66,
        67,
        70,
-       64,
+       65,
        63,
        62,
+       62,
+       62,
        61,
-       61,
-       60,
-       60,
-       63,
-       71,
-       75,
-       79,
-       82,
-       84,
-       84,
-       85,
-       78,
+       62,
+       65,
        73,
-       72,
+       78,
+       81,
+       83,
+       84,
+       84,
+       86,
+       86,
+       79,
+       71,
        70,
        67,
        67,
@@ -2727,11 +2727,11 @@ window.FISHING_DATA = {
        0,
        0,
        0,
+       0,
+       0,
+       0,
+       3,
        2,
-       0,
-       0,
-       3,
-       3,
        0,
        0,
        1,
@@ -2832,10 +2832,6 @@ window.FISHING_DATA = {
       "name": "BAHK2-BARKLEY.Elev-Pool.Inst.1Hour.0.man-rev",
       "units": "ft",
       "values": [
-       [
-        1797087600000,
-        355.74999999999994
-       ],
        [
         1797091200000,
         355.7
@@ -3695,10 +3691,6 @@ window.FISHING_DATA = {
       "units": "cfs",
       "values": [
        [
-        1797087600000,
-        37700.000000056505
-       ],
-       [
         1797091200000,
         37700.000000056505
        ],
@@ -4556,10 +4548,6 @@ window.FISHING_DATA = {
       "name": "BAHK2-BARKLEY.Flow-In.Ave.1Hour.1Hour.man-rev",
       "units": "cfs",
       "values": [
-       [
-        1797087600000,
-        37700.000000056505
-       ],
        [
         1797091200000,
         7461.327340277407
@@ -5419,10 +5407,6 @@ window.FISHING_DATA = {
       "units": "ft",
       "values": [
        [
-        1797087600000,
-        316.4499999999999
-       ],
-       [
         1797091200000,
         316.4
        ],
@@ -6280,14 +6264,6 @@ window.FISHING_DATA = {
       "name": "DOVT1-CumberlandR-DoverTN.Elev.Inst.30Minutes.0.dcp-rev",
       "units": "ft",
       "values": [
-       [
-        1797087600000,
-        355.5199999999999
-       ],
-       [
-        1797089400000,
-        355.5199999999999
-       ],
        [
         1797091200000,
         355.5199999999999
@@ -7999,6 +7975,14 @@ window.FISHING_DATA = {
        [
         1797863400000,
         354.46999999999997
+       ],
+       [
+        1797865200000,
+        354.46999999999997
+       ],
+       [
+        1797867000000,
+        354.5199999999999
        ]
       ]
      },
@@ -8006,14 +7990,6 @@ window.FISHING_DATA = {
       "name": "DOVT1-CumberlandR-DoverTN.Temp-Water.Inst.30Minutes.0.dcp-rev",
       "units": "F",
       "values": [
-       [
-        1797087600000,
-        48.2
-       ],
-       [
-        1797089400000,
-        48.2
-       ],
        [
         1797091200000,
         48.2
@@ -9725,6 +9701,14 @@ window.FISHING_DATA = {
        [
         1797863400000,
         45.32
+       ],
+       [
+        1797865200000,
+        45.32
+       ],
+       [
+        1797867000000,
+        45.32
        ]
       ]
      }
@@ -9732,9 +9716,9 @@ window.FISHING_DATA = {
     "nws": [
      {
       "name": "Today",
-      "start": "2026-12-21T07:00:00-06:00",
+      "start": "2026-12-21T09:00:00-06:00",
       "temp_f": 60,
-      "wind": "S 5 mph",
+      "wind": "SSW 5 mph",
       "short": "Sunny",
       "pop": 0
      },
@@ -9847,15 +9831,15 @@ window.FISHING_DATA = {
      "dam_change_24h_ft": 0.15,
      "dam_change_7d_ft": 0,
      "dam_7d_ago_ft": 354.7,
-     "dover_elev_ft": 354.47,
-     "dover_elev_time": "2026-12-21T08:30-06:00",
+     "dover_elev_ft": 354.52,
+     "dover_elev_time": "2026-12-21T09:30-06:00",
      "dover_change_24h_ft": 0.04,
      "dover_change_7d_ft": -0.35,
-     "dover_7d_ago_ft": 354.82,
+     "dover_7d_ago_ft": 354.87,
      "dover_distance_mi": 14.2,
      "water_temp_f": 45.3,
-     "water_temp_time": "2026-12-21T08:30-06:00",
-     "water_temp_change_24h_f": -0.2,
+     "water_temp_time": "2026-12-21T09:30-06:00",
+     "water_temp_change_24h_f": -0.4,
      "water_temp_source": "USACE CWMS, Cumberland River at Dover, TN (DOVT1)",
      "water_temp_distance_mi": 14.2,
      "outflow_cfs": 30200,
@@ -9883,10 +9867,10 @@ window.FISHING_DATA = {
       "clarity": "Muddy",
       "as_of": "6 AM CST Dec. 21",
       "url": "https://www.explorekentuckylake.com/lake-levels/",
-      "fetched_at": "2026-12-21T08:39-06:00"
+      "fetched_at": "2026-12-21T09:49-06:00"
      },
-     "pool_ft": 354.47,
-     "pool_time": "2026-12-21T08:30-06:00",
+     "pool_ft": 354.52,
+     "pool_time": "2026-12-21T09:30-06:00",
      "pool_source": "USACE CWMS Cumberland River at Dover, TN gauge (DOVT1), Lake Barkley pool",
      "pool_source_short": "Dover gauge, 14.2 mi from Linton",
      "change_24h_ft": 0.04,
@@ -9910,8 +9894,8 @@ window.FISHING_DATA = {
     "url": "https://www.explorekentuckylake.com/fishing/reports/insiders-cast/",
     "source": "Explore Kentucky Lake fishing reports"
    },
-   "updated_iso": "2026-12-21T08:39:21-06:00",
-   "updated_label": "Mon Dec 21, 2026 8:39 AM CT"
+   "updated_iso": "2026-12-21T09:49:18-06:00",
+   "updated_label": "Mon Dec 21, 2026 9:49 AM CT"
   }
  },
  "rhine": {
@@ -9923,8 +9907,8 @@ window.FISHING_DATA = {
    "lon": -83.2754341,
    "tz": "America/New_York"
   },
-  "updated_iso": "2026-12-21T09:39:27-05:00",
-  "updated_label": "Mon Dec 21, 2026 9:39 AM ET",
+  "updated_iso": "2026-12-21T10:49:26-05:00",
+  "updated_label": "Mon Dec 21, 2026 10:49 AM ET",
   "river": {
    "gauge_id": "02215260",
    "nwps_lid": "ABBG1",
@@ -9932,15 +9916,15 @@ window.FISHING_DATA = {
    "gauge_lat": 31.99666667,
    "gauge_lon": -83.2790278,
    "distance_mi": 2,
-   "stage_ft": 4.4,
-   "stage_time": "2026-12-21T08:45-05:00",
-   "change_24h_ft": -0.39,
-   "change_7d_ft": -0.65,
+   "stage_ft": 4.35,
+   "stage_time": "2026-12-21T09:45-05:00",
+   "change_24h_ft": -0.44,
+   "change_7d_ft": -0.7,
    "stage_7d_ago_ft": 5.05,
    "trend_24h": "Falling",
    "trend_7d": "Falling",
-   "discharge_cfs": 2830,
-   "discharge_time": "2026-12-21T08:45-05:00",
+   "discharge_cfs": 2810,
+   "discharge_time": "2026-12-21T09:45-05:00",
    "water_temp_f": null,
    "flood": {
     "action": 10,
@@ -9953,8 +9937,8 @@ window.FISHING_DATA = {
   },
   "river_status": {
    "status": "Normal",
-   "status_text": "Below action stage (10.0 ft) by 5.60 ft",
-   "to_flood_ft": 7.6
+   "status_text": "Below action stage (10.0 ft) by 5.65 ft",
+   "to_flood_ft": 7.65
   },
   "rain": {
    "days": [
@@ -9987,7 +9971,7 @@ window.FISHING_DATA = {
      "date": "Dec 21"
     },
     "weather": {
-     "high_f": 64,
+     "high_f": 63,
      "low_f": 32,
      "feels_high_f": 58,
      "feels_low_f": 26,
@@ -9995,24 +9979,24 @@ window.FISHING_DATA = {
      "sky_worst": "Fog",
      "worst_code": 45,
      "wind_max_kt": 5,
-     "gust_max_kt": 6,
+     "gust_max_kt": 7,
      "wind_dir": "ENE",
-     "wind_text": "ENE 5 kt, gusts 6 kt",
+     "wind_text": "ENE 5 kt, gusts 7 kt",
      "daylight_wind_kt": 4,
-     "daylight_gust_kt": 6,
-     "daylight_wind_dir": "W",
-     "daylight_wind_text": "W 4 kt, gusts 6 kt",
+     "daylight_gust_kt": 7,
+     "daylight_wind_dir": "WSW",
+     "daylight_wind_text": "WSW 4 kt, gusts 7 kt",
      "precip_in": 0,
      "pop_max": 0,
-     "cloud_avg": 68,
-     "humidity_avg": 59,
+     "cloud_avg": 60,
+     "humidity_avg": 61,
      "pressure": {
       "morning_inhg": 30.15,
-      "midday_inhg": 30.13,
-      "evening_inhg": 30.1,
+      "midday_inhg": 30.14,
+      "evening_inhg": 30.11,
       "change_6a_6p_inhg": -0.04,
       "trend": "Falling",
-      "change_24h_inhg": -0.01
+      "change_24h_inhg": -0.04
      },
      "snapshots": [
       {
@@ -10030,36 +10014,36 @@ window.FISHING_DATA = {
       },
       {
        "label": "Midday",
-       "temp_f": 58,
+       "temp_f": 57,
        "feels_f": 52,
        "wind_kt": 3,
        "gust_kt": 5,
-       "wind_dir": "WSW",
-       "wind_text": "WSW 3 kt, gusts 5 kt",
+       "wind_dir": "SW",
+       "wind_text": "SW 3 kt, gusts 5 kt",
        "pop": 0,
-       "cloud": 33,
-       "pressure_inhg": 30.13,
-       "sky": "Overcast"
+       "cloud": 2,
+       "pressure_inhg": 30.14,
+       "sky": "Clear"
       },
       {
        "label": "Evening",
        "temp_f": 59,
-       "feels_f": 53,
-       "wind_kt": 4,
-       "gust_kt": 5,
+       "feels_f": 54,
+       "wind_kt": 2,
+       "gust_kt": 4,
        "wind_dir": "W",
-       "wind_text": "W 4 kt, gusts 5 kt",
+       "wind_text": "W 2 kt, gusts 4 kt",
        "pop": 0,
-       "cloud": 82,
-       "pressure_inhg": 30.09,
+       "cloud": 67,
+       "pressure_inhg": 30.1,
        "sky": "Overcast"
       }
      ],
      "sunrise": "2026-12-21T07:29-05:00",
      "sunset": "2026-12-21T17:33-05:00",
      "daylight_wind_mph": 5,
-     "daylight_gust_mph": 7,
-     "daylight_wind_text_ktmph": "W 4 kt (5 mph), gusts 6 kt (7 mph)"
+     "daylight_gust_mph": 8,
+     "daylight_wind_text_ktmph": "WSW 4 kt (5 mph), gusts 7 kt (8 mph)"
     },
     "solunar": {
      "phase_name": "Waxing Gibbous",
@@ -10155,7 +10139,7 @@ window.FISHING_DATA = {
       "river normal, bottomlands accessible"
      ]
     },
-    "bottom_line": "Ocmulgee River 4.40 ft and falling (normal), bottomlands accessible. Overcast, 32°F to 64°F, wind W 4 kt (5 mph), gusts 6 kt (7 mph). Best solunar window 8:59 AM - 10:59 AM (moon underfoot). Comfort good and hunting good."
+    "bottom_line": "Ocmulgee River 4.35 ft and falling (normal), bottomlands accessible. Overcast, 32°F to 63°F, wind WSW 4 kt (5 mph), gusts 7 kt (8 mph). Best solunar window 8:59 AM - 10:59 AM (moon underfoot). Comfort good and hunting good."
    },
    {
     "date": "2026-12-22",
@@ -10181,7 +10165,7 @@ window.FISHING_DATA = {
      "daylight_wind_dir": "ESE",
      "daylight_wind_text": "ESE 7 kt, gusts 14 kt",
      "precip_in": 0,
-     "pop_max": 36,
+     "pop_max": 41,
      "cloud_avg": 46,
      "humidity_avg": 78,
      "pressure": {
@@ -10190,7 +10174,7 @@ window.FISHING_DATA = {
       "evening_inhg": 30.05,
       "change_6a_6p_inhg": -0.07,
       "trend": "Falling",
-      "change_24h_inhg": -0.12
+      "change_24h_inhg": -0.09
      },
      "snapshots": [
       {
@@ -10227,7 +10211,7 @@ window.FISHING_DATA = {
        "gust_kt": 12,
        "wind_dir": "ESE",
        "wind_text": "ESE 5 kt, gusts 12 kt",
-       "pop": 7,
+       "pop": 8,
        "cloud": 86,
        "pressure_inhg": 30.04,
        "sky": "Overcast"
@@ -10316,24 +10300,26 @@ window.FISHING_DATA = {
      "prev_full_moon": "2026-11-24T09:54-05:00",
      "prev_new_moon": "2026-12-08T19:52-05:00"
     },
-    "prev_high_f": 64,
+    "prev_high_f": 63,
     "comfort": {
-     "score": 70,
-     "label": "Good",
+     "score": 63,
+     "label": "Fair",
      "reasons": [
-      "feels like 29°F early"
+      "feels like 29°F early",
+      "41% rain chance"
      ]
     },
     "hunt": {
-     "score": 86,
-     "label": "Prime",
+     "score": 80,
+     "label": "Good",
      "reasons": [
       "steady light wind 7 kt",
       "barometer falling",
+      "41% rain chance",
       "river normal, bottomlands accessible"
      ]
     },
-    "bottom_line": "Ocmulgee River 4.40 ft and falling (normal), bottomlands accessible. Clear, 34°F to 67°F, wind ESE 7 kt (8 mph), gusts 14 kt (16 mph), 36% rain chance. Best solunar window 10:02 AM - 12:02 PM (moon underfoot). Comfort good and hunting prime."
+    "bottom_line": "Ocmulgee River 4.35 ft and falling (normal), bottomlands accessible. Clear, 34°F to 67°F, wind ESE 7 kt (8 mph), gusts 14 kt (16 mph), 41% rain chance. Best solunar window 10:02 AM - 12:02 PM (moon underfoot). Comfort fair and hunting good."
    },
    {
     "date": "2026-12-23",
@@ -10379,7 +10365,7 @@ window.FISHING_DATA = {
        "gust_kt": 31,
        "wind_dir": "SE",
        "wind_text": "SE 13 kt, gusts 31 kt",
-       "pop": 93,
+       "pop": 89,
        "cloud": 100,
        "pressure_inhg": 29.93,
        "sky": "Overcast"
@@ -10392,7 +10378,7 @@ window.FISHING_DATA = {
        "gust_kt": 30,
        "wind_dir": "SSE",
        "wind_text": "SSE 13 kt, gusts 30 kt",
-       "pop": 93,
+       "pop": 86,
        "cloud": 100,
        "pressure_inhg": 29.87,
        "sky": "Light showers"
@@ -10405,7 +10391,7 @@ window.FISHING_DATA = {
        "gust_kt": 33,
        "wind_dir": "SSE",
        "wind_text": "SSE 14 kt, gusts 33 kt",
-       "pop": 97,
+       "pop": 96,
        "cloud": 100,
        "pressure_inhg": 29.78,
        "sky": "Heavy drizzle"
@@ -10506,13 +10492,13 @@ window.FISHING_DATA = {
       "river normal, bottomlands accessible"
      ]
     },
-    "bottom_line": "Ocmulgee River 4.40 ft and falling (normal), bottomlands accessible. Light showers, showers later, 59°F to 69°F, wind SSE 14 kt (16 mph), gusts 33 kt (38 mph), 98% rain chance. Best solunar window 11:10 AM - 1:10 PM (moon underfoot). Comfort fair and hunting fair."
+    "bottom_line": "Ocmulgee River 4.35 ft and falling (normal), bottomlands accessible. Light showers, showers later, 59°F to 69°F, wind SSE 14 kt (16 mph), gusts 33 kt (38 mph), 98% rain chance. Best solunar window 11:10 AM - 1:10 PM (moon underfoot). Comfort fair and hunting fair."
    }
   ],
   "nws": [
    {
     "name": "Today",
-    "start": "2026-12-21T08:00:00-05:00",
+    "start": "2026-12-21T10:00:00-05:00",
     "temp_f": 63,
     "wind": " 0 mph",
     "short": "Mostly Sunny",
@@ -10586,14 +10572,14 @@ window.FISHING_DATA = {
     "days": {
      "2026-12-21": {
       "morning": {
-       "dir_deg": 288,
+       "dir_deg": 289,
        "dir": "WNW",
-       "downwind_deg": 108,
+       "downwind_deg": 109,
        "downwind": "ESE",
-       "avg_kt": 2.1,
-       "avg_mph": 2.4,
-       "gust_kt": 4.5,
-       "gust_mph": 5.2,
+       "avg_kt": 1.9,
+       "avg_mph": 2.1,
+       "gust_kt": 3.3,
+       "gust_mph": 3.8,
        "hours": 4,
        "hourly": [
         {
@@ -10610,26 +10596,26 @@ window.FISHING_DATA = {
         },
         {
          "hour": 9,
-         "dir_deg": 324,
-         "dir": "NW",
-         "kt": 1.1
+         "dir_deg": 9,
+         "dir": "N",
+         "kt": 1.4
         },
         {
          "hour": 10,
          "dir_deg": 324,
          "dir": "NW",
-         "kt": 1.6
+         "kt": 0.5
         }
        ],
        "status": "Bad",
        "base_status": "Caution",
        "shift": {
-        "max_change_deg": 113,
+        "max_change_deg": 155,
         "start_end_change_deg": 110,
         "shift": true,
         "from": "SW",
-        "to": "NNW",
-        "text": "Shifts SW → NNW"
+        "to": "N",
+        "text": "Shifts SW → N"
        },
        "bad_hours": [
         "SW"
@@ -10644,46 +10630,49 @@ window.FISHING_DATA = {
        "dir": "W",
        "downwind_deg": 88,
        "downwind": "E",
-       "avg_kt": 3.4,
-       "avg_mph": 3.9,
+       "avg_kt": 2.5,
+       "avg_mph": 2.8,
        "gust_kt": 5.4,
        "gust_mph": 6.2,
        "hours": 4,
        "hourly": [
         {
          "hour": 15,
-         "dir_deg": 262,
-         "dir": "W",
-         "kt": 3.4
+         "dir_deg": 243,
+         "dir": "WSW",
+         "kt": 3.3
         },
         {
          "hour": 16,
-         "dir_deg": 286,
-         "dir": "WNW",
-         "kt": 3.1
+         "dir_deg": 274,
+         "dir": "W",
+         "kt": 2.3
         },
         {
          "hour": 17,
-         "dir_deg": 264,
-         "dir": "W",
-         "kt": 3
+         "dir_deg": 299,
+         "dir": "WNW",
+         "kt": 2.3
         },
         {
          "hour": 18,
-         "dir_deg": 262,
+         "dir_deg": 268,
          "dir": "W",
-         "kt": 4.1
+         "kt": 2
         }
        ],
        "status": "Bad",
        "base_status": "Bad",
        "shift": {
-        "max_change_deg": 24,
-        "start_end_change_deg": 0,
-        "shift": false
+        "max_change_deg": 56,
+        "start_end_change_deg": 25,
+        "shift": true,
+        "from": "WSW",
+        "to": "WNW",
+        "text": "Shifts WSW → WNW"
        },
        "bad_hours": [
-        "W",
+        "WSW",
         "W",
         "W"
        ],
@@ -10926,14 +10915,14 @@ window.FISHING_DATA = {
     "days": {
      "2026-12-21": {
       "morning": {
-       "dir_deg": 288,
+       "dir_deg": 289,
        "dir": "WNW",
-       "downwind_deg": 108,
+       "downwind_deg": 109,
        "downwind": "ESE",
-       "avg_kt": 2.1,
-       "avg_mph": 2.4,
-       "gust_kt": 4.5,
-       "gust_mph": 5.2,
+       "avg_kt": 1.9,
+       "avg_mph": 2.1,
+       "gust_kt": 3.3,
+       "gust_mph": 3.8,
        "hours": 4,
        "hourly": [
         {
@@ -10950,26 +10939,26 @@ window.FISHING_DATA = {
         },
         {
          "hour": 9,
-         "dir_deg": 324,
-         "dir": "NW",
-         "kt": 1.1
+         "dir_deg": 9,
+         "dir": "N",
+         "kt": 1.4
         },
         {
          "hour": 10,
          "dir_deg": 324,
          "dir": "NW",
-         "kt": 1.6
+         "kt": 0.5
         }
        ],
        "status": "Good",
        "base_status": "Good",
        "shift": {
-        "max_change_deg": 113,
+        "max_change_deg": 155,
         "start_end_change_deg": 110,
         "shift": true,
         "from": "SW",
-        "to": "NNW",
-        "text": "Shifts SW → NNW"
+        "to": "N",
+        "text": "Shifts SW → N"
        },
        "bad_hours": [],
        "bad_hours_warning": false,
@@ -10982,43 +10971,46 @@ window.FISHING_DATA = {
        "dir": "W",
        "downwind_deg": 88,
        "downwind": "E",
-       "avg_kt": 3.4,
-       "avg_mph": 3.9,
+       "avg_kt": 2.5,
+       "avg_mph": 2.8,
        "gust_kt": 5.4,
        "gust_mph": 6.2,
        "hours": 4,
        "hourly": [
         {
          "hour": 15,
-         "dir_deg": 262,
-         "dir": "W",
-         "kt": 3.4
+         "dir_deg": 243,
+         "dir": "WSW",
+         "kt": 3.3
         },
         {
          "hour": 16,
-         "dir_deg": 286,
-         "dir": "WNW",
-         "kt": 3.1
+         "dir_deg": 274,
+         "dir": "W",
+         "kt": 2.3
         },
         {
          "hour": 17,
-         "dir_deg": 264,
-         "dir": "W",
-         "kt": 3
+         "dir_deg": 299,
+         "dir": "WNW",
+         "kt": 2.3
         },
         {
          "hour": 18,
-         "dir_deg": 262,
+         "dir_deg": 268,
          "dir": "W",
-         "kt": 4.1
+         "kt": 2
         }
        ],
        "status": "Good",
        "base_status": "Good",
        "shift": {
-        "max_change_deg": 24,
-        "start_end_change_deg": 0,
-        "shift": false
+        "max_change_deg": 56,
+        "start_end_change_deg": 25,
+        "shift": true,
+        "from": "WSW",
+        "to": "WNW",
+        "text": "Shifts WSW → WNW"
        },
        "bad_hours": [],
        "bad_hours_warning": false,
@@ -11267,14 +11259,14 @@ window.FISHING_DATA = {
     "days": {
      "2026-12-21": {
       "morning": {
-       "dir_deg": 288,
+       "dir_deg": 289,
        "dir": "WNW",
-       "downwind_deg": 108,
+       "downwind_deg": 109,
        "downwind": "ESE",
-       "avg_kt": 2.1,
-       "avg_mph": 2.4,
-       "gust_kt": 4.5,
-       "gust_mph": 5.2,
+       "avg_kt": 1.9,
+       "avg_mph": 2.1,
+       "gust_kt": 3.3,
+       "gust_mph": 3.8,
        "hours": 4,
        "hourly": [
         {
@@ -11291,26 +11283,26 @@ window.FISHING_DATA = {
         },
         {
          "hour": 9,
-         "dir_deg": 324,
-         "dir": "NW",
-         "kt": 1.1
+         "dir_deg": 9,
+         "dir": "N",
+         "kt": 1.4
         },
         {
          "hour": 10,
          "dir_deg": 324,
          "dir": "NW",
-         "kt": 1.6
+         "kt": 0.5
         }
        ],
        "status": "Good",
        "base_status": "Good",
        "shift": {
-        "max_change_deg": 113,
+        "max_change_deg": 155,
         "start_end_change_deg": 110,
         "shift": true,
         "from": "SW",
-        "to": "NNW",
-        "text": "Shifts SW → NNW"
+        "to": "N",
+        "text": "Shifts SW → N"
        },
        "bad_hours": [],
        "bad_hours_warning": false,
@@ -11323,43 +11315,46 @@ window.FISHING_DATA = {
        "dir": "W",
        "downwind_deg": 88,
        "downwind": "E",
-       "avg_kt": 3.4,
-       "avg_mph": 3.9,
+       "avg_kt": 2.5,
+       "avg_mph": 2.8,
        "gust_kt": 5.4,
        "gust_mph": 6.2,
        "hours": 4,
        "hourly": [
         {
          "hour": 15,
-         "dir_deg": 262,
-         "dir": "W",
-         "kt": 3.4
+         "dir_deg": 243,
+         "dir": "WSW",
+         "kt": 3.3
         },
         {
          "hour": 16,
-         "dir_deg": 286,
-         "dir": "WNW",
-         "kt": 3.1
+         "dir_deg": 274,
+         "dir": "W",
+         "kt": 2.3
         },
         {
          "hour": 17,
-         "dir_deg": 264,
-         "dir": "W",
-         "kt": 3
+         "dir_deg": 299,
+         "dir": "WNW",
+         "kt": 2.3
         },
         {
          "hour": 18,
-         "dir_deg": 262,
+         "dir_deg": 268,
          "dir": "W",
-         "kt": 4.1
+         "kt": 2
         }
        ],
        "status": "Good",
        "base_status": "Good",
        "shift": {
-        "max_change_deg": 24,
-        "start_end_change_deg": 0,
-        "shift": false
+        "max_change_deg": 56,
+        "start_end_change_deg": 25,
+        "shift": true,
+        "from": "WSW",
+        "to": "WNW",
+        "text": "Shifts WSW → WNW"
        },
        "bad_hours": [],
        "bad_hours_warning": false,
@@ -11606,6 +11601,7 @@ window.FISHING_DATA = {
      290,
      0
     ],
+    "facingArc": true,
     "badWinds": [
      "ENE",
      "E",
@@ -11621,14 +11617,14 @@ window.FISHING_DATA = {
     "days": {
      "2026-12-21": {
       "morning": {
-       "dir_deg": 288,
+       "dir_deg": 289,
        "dir": "WNW",
-       "downwind_deg": 108,
+       "downwind_deg": 109,
        "downwind": "ESE",
-       "avg_kt": 2.1,
-       "avg_mph": 2.4,
-       "gust_kt": 4.5,
-       "gust_mph": 5.2,
+       "avg_kt": 1.9,
+       "avg_mph": 2.1,
+       "gust_kt": 3.3,
+       "gust_mph": 3.8,
        "hours": 4,
        "hourly": [
         {
@@ -11645,26 +11641,26 @@ window.FISHING_DATA = {
         },
         {
          "hour": 9,
-         "dir_deg": 324,
-         "dir": "NW",
-         "kt": 1.1
+         "dir_deg": 9,
+         "dir": "N",
+         "kt": 1.4
         },
         {
          "hour": 10,
          "dir_deg": 324,
          "dir": "NW",
-         "kt": 1.6
+         "kt": 0.5
         }
        ],
        "status": "Good",
        "base_status": "Good",
        "shift": {
-        "max_change_deg": 113,
+        "max_change_deg": 155,
         "start_end_change_deg": 110,
         "shift": true,
         "from": "SW",
-        "to": "NNW",
-        "text": "Shifts SW → NNW"
+        "to": "N",
+        "text": "Shifts SW → N"
        },
        "bad_hours": [],
        "bad_hours_warning": false,
@@ -11677,43 +11673,46 @@ window.FISHING_DATA = {
        "dir": "W",
        "downwind_deg": 88,
        "downwind": "E",
-       "avg_kt": 3.4,
-       "avg_mph": 3.9,
+       "avg_kt": 2.5,
+       "avg_mph": 2.8,
        "gust_kt": 5.4,
        "gust_mph": 6.2,
        "hours": 4,
        "hourly": [
         {
          "hour": 15,
-         "dir_deg": 262,
-         "dir": "W",
-         "kt": 3.4
+         "dir_deg": 243,
+         "dir": "WSW",
+         "kt": 3.3
         },
         {
          "hour": 16,
-         "dir_deg": 286,
-         "dir": "WNW",
-         "kt": 3.1
+         "dir_deg": 274,
+         "dir": "W",
+         "kt": 2.3
         },
         {
          "hour": 17,
-         "dir_deg": 264,
-         "dir": "W",
-         "kt": 3
+         "dir_deg": 299,
+         "dir": "WNW",
+         "kt": 2.3
         },
         {
          "hour": 18,
-         "dir_deg": 262,
+         "dir_deg": 268,
          "dir": "W",
-         "kt": 4.1
+         "kt": 2
         }
        ],
        "status": "Good",
        "base_status": "Good",
        "shift": {
-        "max_change_deg": 24,
-        "start_end_change_deg": 0,
-        "shift": false
+        "max_change_deg": 56,
+        "start_end_change_deg": 25,
+        "shift": true,
+        "from": "WSW",
+        "to": "WNW",
+        "text": "Shifts WSW → WNW"
        },
        "bad_hours": [],
        "bad_hours_warning": false,
@@ -11970,14 +11969,14 @@ window.FISHING_DATA = {
     "days": {
      "2026-12-21": {
       "morning": {
-       "dir_deg": 288,
+       "dir_deg": 289,
        "dir": "WNW",
-       "downwind_deg": 108,
+       "downwind_deg": 109,
        "downwind": "ESE",
-       "avg_kt": 2.1,
-       "avg_mph": 2.4,
-       "gust_kt": 4.5,
-       "gust_mph": 5.2,
+       "avg_kt": 1.9,
+       "avg_mph": 2.1,
+       "gust_kt": 3.3,
+       "gust_mph": 3.8,
        "hours": 4,
        "hourly": [
         {
@@ -11994,26 +11993,26 @@ window.FISHING_DATA = {
         },
         {
          "hour": 9,
-         "dir_deg": 324,
-         "dir": "NW",
-         "kt": 1.1
+         "dir_deg": 9,
+         "dir": "N",
+         "kt": 1.4
         },
         {
          "hour": 10,
          "dir_deg": 324,
          "dir": "NW",
-         "kt": 1.6
+         "kt": 0.5
         }
        ],
        "status": "Neutral",
        "base_status": "Neutral",
        "shift": {
-        "max_change_deg": 113,
+        "max_change_deg": 155,
         "start_end_change_deg": 110,
         "shift": true,
         "from": "SW",
-        "to": "NNW",
-        "text": "Shifts SW → NNW"
+        "to": "N",
+        "text": "Shifts SW → N"
        },
        "bad_hours": [],
        "bad_hours_warning": false,
@@ -12026,43 +12025,46 @@ window.FISHING_DATA = {
        "dir": "W",
        "downwind_deg": 88,
        "downwind": "E",
-       "avg_kt": 3.4,
-       "avg_mph": 3.9,
+       "avg_kt": 2.5,
+       "avg_mph": 2.8,
        "gust_kt": 5.4,
        "gust_mph": 6.2,
        "hours": 4,
        "hourly": [
         {
          "hour": 15,
-         "dir_deg": 262,
-         "dir": "W",
-         "kt": 3.4
+         "dir_deg": 243,
+         "dir": "WSW",
+         "kt": 3.3
         },
         {
          "hour": 16,
-         "dir_deg": 286,
-         "dir": "WNW",
-         "kt": 3.1
+         "dir_deg": 274,
+         "dir": "W",
+         "kt": 2.3
         },
         {
          "hour": 17,
-         "dir_deg": 264,
-         "dir": "W",
-         "kt": 3
+         "dir_deg": 299,
+         "dir": "WNW",
+         "kt": 2.3
         },
         {
          "hour": 18,
-         "dir_deg": 262,
+         "dir_deg": 268,
          "dir": "W",
-         "kt": 4.1
+         "kt": 2
         }
        ],
        "status": "Neutral",
        "base_status": "Neutral",
        "shift": {
-        "max_change_deg": 24,
-        "start_end_change_deg": 0,
-        "shift": false
+        "max_change_deg": 56,
+        "start_end_change_deg": 25,
+        "shift": true,
+        "from": "WSW",
+        "to": "WNW",
+        "text": "Shifts WSW → WNW"
        },
        "bad_hours": [],
        "bad_hours_warning": false,
@@ -12306,14 +12308,14 @@ window.FISHING_DATA = {
     "days": {
      "2026-12-21": {
       "morning": {
-       "dir_deg": 288,
+       "dir_deg": 289,
        "dir": "WNW",
-       "downwind_deg": 108,
+       "downwind_deg": 109,
        "downwind": "ESE",
-       "avg_kt": 2.1,
-       "avg_mph": 2.4,
-       "gust_kt": 4.5,
-       "gust_mph": 5.2,
+       "avg_kt": 1.9,
+       "avg_mph": 2.1,
+       "gust_kt": 3.3,
+       "gust_mph": 3.8,
        "hours": 4,
        "hourly": [
         {
@@ -12330,26 +12332,26 @@ window.FISHING_DATA = {
         },
         {
          "hour": 9,
-         "dir_deg": 324,
-         "dir": "NW",
-         "kt": 1.1
+         "dir_deg": 9,
+         "dir": "N",
+         "kt": 1.4
         },
         {
          "hour": 10,
          "dir_deg": 324,
          "dir": "NW",
-         "kt": 1.6
+         "kt": 0.5
         }
        ],
        "status": "Good",
        "base_status": "Good",
        "shift": {
-        "max_change_deg": 113,
+        "max_change_deg": 155,
         "start_end_change_deg": 110,
         "shift": true,
         "from": "SW",
-        "to": "NNW",
-        "text": "Shifts SW → NNW"
+        "to": "N",
+        "text": "Shifts SW → N"
        },
        "bad_hours": [],
        "bad_hours_warning": false,
@@ -12362,43 +12364,46 @@ window.FISHING_DATA = {
        "dir": "W",
        "downwind_deg": 88,
        "downwind": "E",
-       "avg_kt": 3.4,
-       "avg_mph": 3.9,
+       "avg_kt": 2.5,
+       "avg_mph": 2.8,
        "gust_kt": 5.4,
        "gust_mph": 6.2,
        "hours": 4,
        "hourly": [
         {
          "hour": 15,
-         "dir_deg": 262,
-         "dir": "W",
-         "kt": 3.4
+         "dir_deg": 243,
+         "dir": "WSW",
+         "kt": 3.3
         },
         {
          "hour": 16,
-         "dir_deg": 286,
-         "dir": "WNW",
-         "kt": 3.1
+         "dir_deg": 274,
+         "dir": "W",
+         "kt": 2.3
         },
         {
          "hour": 17,
-         "dir_deg": 264,
-         "dir": "W",
-         "kt": 3
+         "dir_deg": 299,
+         "dir": "WNW",
+         "kt": 2.3
         },
         {
          "hour": 18,
-         "dir_deg": 262,
+         "dir_deg": 268,
          "dir": "W",
-         "kt": 4.1
+         "kt": 2
         }
        ],
        "status": "Good",
        "base_status": "Good",
        "shift": {
-        "max_change_deg": 24,
-        "start_end_change_deg": 0,
-        "shift": false
+        "max_change_deg": 56,
+        "start_end_change_deg": 25,
+        "shift": true,
+        "from": "WSW",
+        "to": "WNW",
+        "text": "Shifts WSW → WNW"
        },
        "bad_hours": [],
        "bad_hours_warning": false,
@@ -12631,19 +12636,20 @@ window.FISHING_DATA = {
      155,
      225
     ],
+    "facingArc": true,
     "badWinds": [],
     "cautionWinds": [],
     "days": {
      "2026-12-21": {
       "morning": {
-       "dir_deg": 288,
+       "dir_deg": 289,
        "dir": "WNW",
-       "downwind_deg": 108,
+       "downwind_deg": 109,
        "downwind": "ESE",
-       "avg_kt": 2.1,
-       "avg_mph": 2.4,
-       "gust_kt": 4.5,
-       "gust_mph": 5.2,
+       "avg_kt": 1.9,
+       "avg_mph": 2.1,
+       "gust_kt": 3.3,
+       "gust_mph": 3.8,
        "hours": 4,
        "hourly": [
         {
@@ -12660,26 +12666,26 @@ window.FISHING_DATA = {
         },
         {
          "hour": 9,
-         "dir_deg": 324,
-         "dir": "NW",
-         "kt": 1.1
+         "dir_deg": 9,
+         "dir": "N",
+         "kt": 1.4
         },
         {
          "hour": 10,
          "dir_deg": 324,
          "dir": "NW",
-         "kt": 1.6
+         "kt": 0.5
         }
        ],
        "status": "Neutral",
        "base_status": "Neutral",
        "shift": {
-        "max_change_deg": 113,
+        "max_change_deg": 155,
         "start_end_change_deg": 110,
         "shift": true,
         "from": "SW",
-        "to": "NNW",
-        "text": "Shifts SW → NNW"
+        "to": "N",
+        "text": "Shifts SW → N"
        },
        "bad_hours": [],
        "bad_hours_warning": false,
@@ -12692,43 +12698,46 @@ window.FISHING_DATA = {
        "dir": "W",
        "downwind_deg": 88,
        "downwind": "E",
-       "avg_kt": 3.4,
-       "avg_mph": 3.9,
+       "avg_kt": 2.5,
+       "avg_mph": 2.8,
        "gust_kt": 5.4,
        "gust_mph": 6.2,
        "hours": 4,
        "hourly": [
         {
          "hour": 15,
-         "dir_deg": 262,
-         "dir": "W",
-         "kt": 3.4
+         "dir_deg": 243,
+         "dir": "WSW",
+         "kt": 3.3
         },
         {
          "hour": 16,
-         "dir_deg": 286,
-         "dir": "WNW",
-         "kt": 3.1
+         "dir_deg": 274,
+         "dir": "W",
+         "kt": 2.3
         },
         {
          "hour": 17,
-         "dir_deg": 264,
-         "dir": "W",
-         "kt": 3
+         "dir_deg": 299,
+         "dir": "WNW",
+         "kt": 2.3
         },
         {
          "hour": 18,
-         "dir_deg": 262,
+         "dir_deg": 268,
          "dir": "W",
-         "kt": 4.1
+         "kt": 2
         }
        ],
        "status": "Neutral",
        "base_status": "Neutral",
        "shift": {
-        "max_change_deg": 24,
-        "start_end_change_deg": 0,
-        "shift": false
+        "max_change_deg": 56,
+        "start_end_change_deg": 25,
+        "shift": true,
+        "from": "WSW",
+        "to": "WNW",
+        "text": "Shifts WSW → WNW"
        },
        "bad_hours": [],
        "bad_hours_warning": false,
@@ -12978,14 +12987,14 @@ window.FISHING_DATA = {
     "days": {
      "2026-12-21": {
       "morning": {
-       "dir_deg": 288,
+       "dir_deg": 289,
        "dir": "WNW",
-       "downwind_deg": 108,
+       "downwind_deg": 109,
        "downwind": "ESE",
-       "avg_kt": 2.1,
-       "avg_mph": 2.4,
-       "gust_kt": 4.5,
-       "gust_mph": 5.2,
+       "avg_kt": 1.9,
+       "avg_mph": 2.1,
+       "gust_kt": 3.3,
+       "gust_mph": 3.8,
        "hours": 4,
        "hourly": [
         {
@@ -13002,26 +13011,26 @@ window.FISHING_DATA = {
         },
         {
          "hour": 9,
-         "dir_deg": 324,
-         "dir": "NW",
-         "kt": 1.1
+         "dir_deg": 9,
+         "dir": "N",
+         "kt": 1.4
         },
         {
          "hour": 10,
          "dir_deg": 324,
          "dir": "NW",
-         "kt": 1.6
+         "kt": 0.5
         }
        ],
        "status": "Bad",
        "base_status": "Caution",
        "shift": {
-        "max_change_deg": 113,
+        "max_change_deg": 155,
         "start_end_change_deg": 110,
         "shift": true,
         "from": "SW",
-        "to": "NNW",
-        "text": "Shifts SW → NNW"
+        "to": "N",
+        "text": "Shifts SW → N"
        },
        "bad_hours": [
         "SW"
@@ -13036,46 +13045,51 @@ window.FISHING_DATA = {
        "dir": "W",
        "downwind_deg": 88,
        "downwind": "E",
-       "avg_kt": 3.4,
-       "avg_mph": 3.9,
+       "avg_kt": 2.5,
+       "avg_mph": 2.8,
        "gust_kt": 5.4,
        "gust_mph": 6.2,
        "hours": 4,
        "hourly": [
         {
          "hour": 15,
-         "dir_deg": 262,
-         "dir": "W",
-         "kt": 3.4
+         "dir_deg": 243,
+         "dir": "WSW",
+         "kt": 3.3
         },
         {
          "hour": 16,
-         "dir_deg": 286,
-         "dir": "WNW",
-         "kt": 3.1
+         "dir_deg": 274,
+         "dir": "W",
+         "kt": 2.3
         },
         {
          "hour": 17,
-         "dir_deg": 264,
-         "dir": "W",
-         "kt": 3
+         "dir_deg": 299,
+         "dir": "WNW",
+         "kt": 2.3
         },
         {
          "hour": 18,
-         "dir_deg": 262,
+         "dir_deg": 268,
          "dir": "W",
-         "kt": 4.1
+         "kt": 2
         }
        ],
-       "status": "Caution",
+       "status": "Bad",
        "base_status": "Caution",
        "shift": {
-        "max_change_deg": 24,
-        "start_end_change_deg": 0,
-        "shift": false
+        "max_change_deg": 56,
+        "start_end_change_deg": 25,
+        "shift": true,
+        "from": "WSW",
+        "to": "WNW",
+        "text": "Shifts WSW → WNW"
        },
-       "bad_hours": [],
-       "bad_hours_warning": false,
+       "bad_hours": [
+        "WSW"
+       ],
+       "bad_hours_warning": true,
        "window_start": "2026-12-21T19:33:00.000Z",
        "window_end": "2026-12-21T23:33:00.000Z",
        "window_text": "2:33–6:33 PM"
@@ -13323,7 +13337,7 @@ window.FISHING_DATA = {
     "open_meteo": {
      "latitude": 31.961187,
      "longitude": -83.2618,
-     "generationtime_ms": 0.48923492431640625,
+     "generationtime_ms": 0.4788637161254883,
      "utc_offset_seconds": -18000,
      "timezone": "America/New_York",
      "timezone_abbreviation": "GMT-5",
@@ -13619,25 +13633,25 @@ window.FISHING_DATA = {
        33.3,
        32.2,
        32.6,
-       38.2,
-       46.8,
-       53.4,
-       58,
-       61.2,
-       63,
-       63.9,
+       36.3,
+       44.5,
+       52.2,
+       57.4,
+       60.7,
+       62.6,
        63.4,
-       60.1,
-       54.5,
-       49.8,
-       46,
+       63,
+       59.9,
+       54.3,
+       50.4,
+       46.8,
        44.1,
-       43.2,
-       41.8,
-       39.6,
+       42.4,
+       41.5,
+       39.9,
        38.6,
-       37.2,
-       36,
+       37.3,
+       36.1,
        35.4,
        34.7,
        33.8,
@@ -13789,25 +13803,25 @@ window.FISHING_DATA = {
        28.7,
        26.4,
        27.5,
-       34.2,
-       41.9,
-       48.4,
-       52.9,
-       56.1,
-       57.2,
-       57.9,
-       57.5,
-       54.2,
-       47.8,
-       43.1,
+       32.6,
        41,
-       39.1,
-       37.3,
-       35.6,
-       34.2,
-       32.9,
-       32.3,
-       31.1,
+       48.1,
+       52.8,
+       55.6,
+       56.7,
+       57.6,
+       57.6,
+       54.6,
+       48.6,
+       44.2,
+       41,
+       38.1,
+       37.5,
+       36.3,
+       34.6,
+       33.1,
+       32,
+       31.3,
        30.6,
        29.6,
        28.7,
@@ -13992,32 +14006,32 @@ window.FISHING_DATA = {
        3,
        4,
        6,
-       7,
+       8,
        9,
-       36,
-       36,
-       36,
-       36,
-       36,
-       36,
-       80,
-       80,
-       80,
-       80,
-       80,
-       80,
-       93,
-       93,
-       93,
-       93,
-       93,
-       93,
-       97,
-       97,
-       97,
-       97,
-       97,
-       97,
+       10,
+       11,
+       41,
+       41,
+       41,
+       41,
+       89,
+       89,
+       89,
+       89,
+       89,
+       89,
+       86,
+       86,
+       86,
+       86,
+       86,
+       86,
+       96,
+       96,
+       96,
+       96,
+       96,
+       96,
        98,
        98,
        98,
@@ -14299,25 +14313,25 @@ window.FISHING_DATA = {
        1.1,
        3.2,
        2.3,
-       1.1,
-       1.6,
-       1.2,
+       1.4,
+       0.5,
+       1,
+       2,
+       3.2,
+       4,
+       3.3,
        2.3,
-       2.6,
-       3.9,
-       3.4,
-       3.1,
-       3,
-       4.1,
-       4.2,
-       0.7,
-       0.9,
+       2.3,
+       2,
+       2.9,
+       1.9,
        2.5,
-       3.1,
-       1.7,
-       2.1,
-       0.7,
-       1.5,
+       0.4,
+       0.9,
+       1,
+       1.6,
+       1.3,
+       0.4,
        1.2,
        1.8,
        1.6,
@@ -14469,25 +14483,25 @@ window.FISHING_DATA = {
        1.2,
        3.3,
        3.1,
-       2.7,
-       4.5,
-       3.7,
-       5.2,
-       4.7,
-       6.4,
-       5.4,
-       4.3,
-       4.7,
-       4.1,
-       4.3,
-       1.2,
-       1.6,
-       2.5,
-       3.1,
-       2.5,
-       3.1,
-       1.7,
        1.4,
+       2.3,
+       2.9,
+       5.4,
+       5.4,
+       7.2,
+       5.4,
+       3.5,
+       3.1,
+       2.1,
+       2.9,
+       2.1,
+       2.5,
+       0.6,
+       1,
+       1.7,
+       2.3,
+       2.7,
+       1.6,
        2.5,
        3.1,
        3.9,
@@ -14639,25 +14653,25 @@ window.FISHING_DATA = {
        324,
        214,
        327,
+       9,
        324,
-       324,
-       240,
-       259,
+       226,
+       268,
+       214,
+       250,
+       243,
+       274,
+       299,
+       268,
        237,
        242,
-       262,
-       286,
-       264,
-       262,
-       265,
-       313,
-       35,
-       189,
-       189,
-       153,
-       184,
-       155,
-       346,
+       336,
+       252,
+       252,
+       121,
+       175,
+       125,
+       305,
        117,
        105,
        144,
@@ -14809,25 +14823,25 @@ window.FISHING_DATA = {
        1020.9,
        1021.6,
        1021.9,
-       1021.2,
+       1021.4,
        1021.5,
        1020.8,
-       1020.4,
-       1018.9,
-       1018.6,
-       1018.4,
-       1019.1,
-       1018.9,
-       1019.4,
-       1019.7,
-       1020.2,
-       1020.9,
-       1020.7,
-       1020.4,
        1020.5,
-       1020.2,
+       1020.5,
+       1019.6,
+       1018.6,
+       1018.6,
+       1019.2,
+       1019.6,
+       1020,
+       1020.4,
+       1020,
+       1020.3,
+       1020,
        1019.7,
        1019.6,
+       1020,
+       1020.1,
        1019.5,
        1019.3,
        1019.9,
@@ -14979,25 +14993,25 @@ window.FISHING_DATA = {
        42,
        97,
        94,
-       100,
-       16,
-       0,
-       100,
-       0,
-       100,
-       87,
-       100,
-       100,
+       98,
        47,
        0,
        0,
+       5,
+       100,
+       100,
+       100,
+       92,
+       8,
+       100,
+       61,
        0,
        0,
        0,
        0,
        0,
        0,
-       2,
+       0,
        1,
        3,
        19,
@@ -15149,25 +15163,25 @@ window.FISHING_DATA = {
        90,
        88,
        94,
-       84,
-       53,
-       37,
-       31,
-       27,
-       27,
-       26,
-       26,
+       100,
+       70,
+       48,
+       36,
+       30,
        29,
+       28,
+       28,
+       31,
        32,
-       39,
-       46,
-       50,
-       51,
+       37,
+       42,
+       47,
        52,
+       52,
+       56,
        59,
-       61,
-       67,
-       78,
+       63,
+       68,
        77,
        79,
        81,
@@ -15320,17 +15334,17 @@ window.FISHING_DATA = {
        3,
        3,
        3,
-       0,
-       0,
-       3,
-       0,
-       3,
-       3,
-       3,
-       3,
        1,
        0,
        0,
+       0,
+       3,
+       3,
+       3,
+       3,
+       0,
+       3,
+       2,
        0,
        0,
        0,
@@ -15432,7 +15446,7 @@ window.FISHING_DATA = {
     "nws": [
      {
       "name": "Today",
-      "start": "2026-12-21T08:00:00-05:00",
+      "start": "2026-12-21T10:00:00-05:00",
       "temp_f": 63,
       "wind": " 0 mph",
       "short": "Mostly Sunny",
@@ -15544,15 +15558,15 @@ window.FISHING_DATA = {
      "gauge_lat": 31.99666667,
      "gauge_lon": -83.2790278,
      "distance_mi": 2,
-     "stage_ft": 4.4,
-     "stage_time": "2026-12-21T08:45-05:00",
-     "change_24h_ft": -0.39,
-     "change_7d_ft": -0.65,
+     "stage_ft": 4.35,
+     "stage_time": "2026-12-21T09:45-05:00",
+     "change_24h_ft": -0.44,
+     "change_7d_ft": -0.7,
      "stage_7d_ago_ft": 5.05,
      "trend_24h": "Falling",
      "trend_7d": "Falling",
-     "discharge_cfs": 2830,
-     "discharge_time": "2026-12-21T08:45-05:00",
+     "discharge_cfs": 2810,
+     "discharge_time": "2026-12-21T09:45-05:00",
      "water_temp_f": null,
      "flood": {
       "action": 10,
@@ -15565,8 +15579,8 @@ window.FISHING_DATA = {
     },
     "notes": []
    },
-   "updated_iso": "2026-12-21T09:39:27-05:00",
-   "updated_label": "Mon Dec 21, 2026 9:39 AM ET"
+   "updated_iso": "2026-12-21T10:49:26-05:00",
+   "updated_label": "Mon Dec 21, 2026 10:49 AM ET"
   }
  },
  "cheatham": {
@@ -15606,8 +15620,8 @@ window.FISHING_DATA = {
     "maps": "https://www.google.com/maps/search/?api=1&query=36.31695%2C-87.20575"
    }
   },
-  "updated_iso": "2026-12-21T08:39:49-06:00",
-  "updated_label": "Mon Dec 21, 2026 8:39 AM CT",
+  "updated_iso": "2026-12-21T09:49:48-06:00",
+  "updated_label": "Mon Dec 21, 2026 9:49 AM CT",
   "dam": {
    "pool_ft": 385.19,
    "pool_time": "2026-12-21T06:00-06:00",
@@ -15639,9 +15653,9 @@ window.FISHING_DATA = {
      "lat": 36.27055556,
      "lon": -87.0761111,
      "distance_mi": 8.8,
-     "gage_height_ft": 17.37,
-     "gage_height_time": "2026-12-21T08:00-06:00",
-     "gage_change_24h_ft": -0.17
+     "gage_height_ft": 17.35,
+     "gage_height_time": "2026-12-21T09:00-06:00",
+     "gage_change_24h_ft": -0.13
     },
     "bordeaux": {
      "site": "03431514",
@@ -15649,13 +15663,12 @@ window.FISHING_DATA = {
      "lat": 36.1889717,
      "lon": -86.8283959,
      "distance_mi": 23.7,
-     "water_temp_f": 49.8,
-     "water_temp_time": "2026-12-21T07:45-06:00",
-     "water_temp_change_24h_f": -0.4,
+     "water_temp_f": 50,
+     "water_temp_time": "2026-12-21T08:45-06:00",
+     "water_temp_change_24h_f": -0.2,
      "gage_height_ft": 16.42,
-     "gage_height_time": "2026-12-21T07:45-06:00",
-     "gage_change_24h_ft": -0.06,
-     "elevation_ft": 385.44
+     "gage_height_time": "2026-12-21T08:45-06:00",
+     "gage_change_24h_ft": -0.08
     },
     "below": {
      "site": "03435000",
@@ -15665,9 +15678,9 @@ window.FISHING_DATA = {
      "distance_mi": 0.4
     }
    },
-   "water_temp_f": 49.8,
-   "water_temp_time": "2026-12-21T07:45-06:00",
-   "water_temp_change_24h_f": -0.4,
+   "water_temp_f": 50,
+   "water_temp_time": "2026-12-21T08:45-06:00",
+   "water_temp_change_24h_f": -0.2,
    "water_temp_source": "USGS 03431514 Cumberland River near Bordeaux, TN (upriver)",
    "water_temp_distance_mi": 23.7,
    "dam_temp_note": "The USACE Cheatham tailwater temperature sensor last reported in October 2025.",
@@ -16797,37 +16810,37 @@ window.FISHING_DATA = {
      "feels_high_f": 57,
      "feels_low_f": 30,
      "sky": "Clear",
-     "sky_worst": "Overcast",
-     "worst_code": 3,
+     "sky_worst": "Clear",
+     "worst_code": 0,
      "wind_max_kt": 7,
-     "gust_max_kt": 14,
+     "gust_max_kt": 13,
      "wind_dir": "E",
-     "wind_text": "E 7 kt, gusts 14 kt",
+     "wind_text": "E 7 kt, gusts 13 kt",
      "daylight_wind_kt": 7,
-     "daylight_gust_kt": 14,
+     "daylight_gust_kt": 13,
      "daylight_wind_dir": "E",
-     "daylight_wind_text": "E 7 kt, gusts 14 kt",
+     "daylight_wind_text": "E 7 kt, gusts 13 kt",
      "precip_in": 0,
      "pop_max": 0,
      "cloud_avg": 0,
-     "humidity_avg": 60,
+     "humidity_avg": 61,
      "pressure": {
       "morning_inhg": 30.06,
-      "midday_inhg": 30.03,
-      "evening_inhg": 30.01,
-      "change_6a_6p_inhg": -0.04,
-      "trend": "Falling",
-      "change_24h_inhg": -0.03
+      "midday_inhg": 30.07,
+      "evening_inhg": 30.04,
+      "change_6a_6p_inhg": -0.01,
+      "trend": "Steady",
+      "change_24h_inhg": -0.04
      },
      "snapshots": [
       {
        "label": "Morning",
        "temp_f": 39,
-       "feels_f": 32,
+       "feels_f": 33,
        "wind_kt": 7,
-       "gust_kt": 10,
+       "gust_kt": 8,
        "wind_dir": "E",
-       "wind_text": "E 7 kt, gusts 10 kt",
+       "wind_text": "E 7 kt, gusts 8 kt",
        "pop": 0,
        "cloud": 0,
        "pressure_inhg": 30.06,
@@ -16842,8 +16855,8 @@ window.FISHING_DATA = {
        "wind_dir": "SW",
        "wind_text": "SW 5 kt, gusts 9 kt",
        "pop": 0,
-       "cloud": 0,
-       "pressure_inhg": 30.03,
+       "cloud": 1,
+       "pressure_inhg": 30.07,
        "sky": "Clear"
       },
       {
@@ -16856,7 +16869,7 @@ window.FISHING_DATA = {
        "wind_text": "SSW 4 kt, gusts 10 kt",
        "pop": 0,
        "cloud": 0,
-       "pressure_inhg": 30.01,
+       "pressure_inhg": 30.04,
        "sky": "Clear"
       }
      ],
@@ -17260,11 +17273,11 @@ window.FISHING_DATA = {
       "generation current moving (14,000 cfs)",
       "scheduled generation changes in daylight",
       "pool near normal",
-      "barometer falling slowly",
+      "steady barometer",
       "water 50°F suits winter stripers and whites"
      ]
     },
-    "bottom_line": "Pool 385.19 ft, tailwater 356.81 ft, discharge 14,000 cfs (moderate flow). Scheduled release 7,024 to 21,073 cfs. Wind E 7 kt, gusts 14 kt in daylight. Best solunar window 8:15 AM - 10:15 AM (moon underfoot). Both ramps usable."
+    "bottom_line": "Pool 385.19 ft, tailwater 356.81 ft, discharge 14,000 cfs (moderate flow). Scheduled release 7,024 to 21,073 cfs. Wind E 7 kt, gusts 13 kt in daylight. Best solunar window 8:15 AM - 10:15 AM (moon underfoot). Both ramps usable."
    },
    {
     "date": "2026-12-22",
@@ -17290,7 +17303,7 @@ window.FISHING_DATA = {
      "daylight_wind_dir": "SSE",
      "daylight_wind_text": "SSE 11 kt, gusts 21 kt",
      "precip_in": 0.1,
-     "pop_max": 75,
+     "pop_max": 81,
      "cloud_avg": 13,
      "humidity_avg": 63,
      "pressure": {
@@ -17299,7 +17312,7 @@ window.FISHING_DATA = {
       "evening_inhg": 29.85,
       "change_6a_6p_inhg": -0.14,
       "trend": "Falling",
-      "change_24h_inhg": -0.23
+      "change_24h_inhg": -0.22
      },
      "snapshots": [
       {
@@ -17336,7 +17349,7 @@ window.FISHING_DATA = {
        "gust_kt": 19,
        "wind_dir": "SSE",
        "wind_text": "SSE 7 kt, gusts 19 kt",
-       "pop": 10,
+       "pop": 11,
        "cloud": 52,
        "pressure_inhg": 29.85,
        "sky": "Clear"
@@ -17734,7 +17747,7 @@ window.FISHING_DATA = {
      "reasons": [
       "cold start, feels like 33°F",
       "breeze 11 kt",
-      "75% rain chance"
+      "81% rain chance"
      ]
     },
     "fish": {
@@ -17774,7 +17787,7 @@ window.FISHING_DATA = {
      "daylight_wind_dir": "S",
      "daylight_wind_text": "S 14 kt, gusts 31 kt",
      "precip_in": 0.8,
-     "pop_max": 91,
+     "pop_max": 95,
      "cloud_avg": 97,
      "humidity_avg": 86,
      "pressure": {
@@ -17794,7 +17807,7 @@ window.FISHING_DATA = {
        "gust_kt": 30,
        "wind_dir": "SSE",
        "wind_text": "SSE 12 kt, gusts 30 kt",
-       "pop": 90,
+       "pop": 95,
        "cloud": 100,
        "pressure_inhg": 29.65,
        "sky": "Light drizzle"
@@ -17807,7 +17820,7 @@ window.FISHING_DATA = {
        "gust_kt": 29,
        "wind_dir": "S",
        "wind_text": "S 14 kt, gusts 29 kt",
-       "pop": 91,
+       "pop": 94,
        "cloud": 100,
        "pressure_inhg": 29.57,
        "sky": "Light drizzle"
@@ -17820,7 +17833,7 @@ window.FISHING_DATA = {
        "gust_kt": 29,
        "wind_dir": "S",
        "wind_text": "S 13 kt, gusts 29 kt",
-       "pop": 91,
+       "pop": 94,
        "cloud": 88,
        "pressure_inhg": 29.47,
        "sky": "Light drizzle"
@@ -18135,7 +18148,7 @@ window.FISHING_DATA = {
       "cold start, feels like 36°F",
       "breeze 14 kt",
       "gusts 31 kt",
-      "91% rain chance"
+      "95% rain chance"
      ]
     },
     "fish": {
@@ -18157,7 +18170,7 @@ window.FISHING_DATA = {
   "nws": [
    {
     "name": "Today",
-    "start": "2026-12-21T08:00:00-06:00",
+    "start": "2026-12-21T09:00:00-06:00",
     "temp_f": 63,
     "wind": "SSW 5 mph",
     "short": "Sunny",
@@ -18204,7 +18217,9 @@ window.FISHING_DATA = {
     "pop": 32
    }
   ],
-  "notes": [],
+  "notes": [
+   "USGS 03431514 63160 unavailable: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
+  ],
   "tz": "America/Chicago",
   "benchmarks": {
    "full_pool_ft": 385,
@@ -18251,7 +18266,7 @@ window.FISHING_DATA = {
     "open_meteo": {
      "latitude": 36.308155,
      "longitude": -87.21455,
-     "generationtime_ms": 0.512242317199707,
+     "generationtime_ms": 0.49424171447753906,
      "utc_offset_seconds": -21600,
      "timezone": "America/Chicago",
      "timezone_abbreviation": "GMT-6",
@@ -18547,24 +18562,24 @@ window.FISHING_DATA = {
        37.8,
        38,
        41.5,
-       48.9,
-       53.5,
-       56.8,
+       48.3,
+       53.2,
+       56.4,
        59.5,
-       61.1,
+       61.2,
        61.8,
-       61.7,
-       59.3,
+       61.6,
+       59.1,
        53.7,
-       50.2,
-       48.1,
-       46.2,
-       45.2,
-       44.6,
-       43.6,
-       42.9,
-       42.3,
-       41,
+       50.5,
+       48.2,
+       46.4,
+       45.4,
+       44.5,
+       43.4,
+       42.5,
+       41.5,
+       40.8,
        40.5,
        40.3,
        40.1,
@@ -18716,25 +18731,25 @@ window.FISHING_DATA = {
        33.2,
        30.2,
        30.7,
-       36.2,
-       42.7,
-       47.5,
-       51.2,
-       54.3,
-       56.4,
-       57,
-       57,
-       55.2,
-       49,
-       45.7,
-       43.3,
-       41.4,
-       40.1,
-       39.3,
-       38.3,
-       37.5,
-       36.3,
-       34.8,
+       36.7,
+       42.5,
+       47.4,
+       50.9,
+       54.6,
+       56.8,
+       57.2,
+       56.7,
+       55.1,
+       49.2,
+       46.2,
+       43.5,
+       42,
+       40.5,
+       39.4,
+       38.4,
+       37.6,
+       35.9,
+       35.1,
        34.2,
        33.9,
        33.5,
@@ -18919,37 +18934,37 @@ window.FISHING_DATA = {
        1,
        3,
        5,
-       7,
-       10,
-       75,
-       75,
-       75,
-       75,
-       75,
-       75,
-       90,
-       90,
-       90,
-       90,
-       90,
-       90,
+       8,
+       11,
+       16,
+       16,
+       81,
+       81,
+       81,
+       81,
+       95,
+       95,
+       95,
+       95,
+       95,
+       95,
        69,
        69,
        69,
        69,
        69,
        69,
-       91,
-       91,
-       91,
-       91,
-       91,
-       91,
-       41,
-       41,
-       41,
-       41,
-       41
+       94,
+       94,
+       94,
+       94,
+       94,
+       94,
+       38,
+       38,
+       38,
+       38,
+       38
       ],
       "precipitation": [
        0,
@@ -19226,25 +19241,25 @@ window.FISHING_DATA = {
        2.5,
        6.8,
        6.6,
-       3.3,
-       5.1,
-       5,
-       5.4,
-       5.4,
-       5.2,
-       5.7,
-       5.4,
-       4,
-       4.4,
-       3.7,
-       4.3,
-       4.3,
-       4.4,
-       4.4,
-       4,
-       3.9,
+       2.6,
        4.6,
-       4.5,
+       4.7,
+       5.3,
+       5,
+       4.9,
+       5.4,
+       5.9,
+       3.8,
+       4.3,
+       3.7,
+       4.6,
+       4.1,
+       4.4,
+       4.2,
+       3.8,
+       3.3,
+       4.4,
+       3.9,
        4.7,
        4.5,
        4.9,
@@ -19396,25 +19411,25 @@ window.FISHING_DATA = {
        8.4,
        6.8,
        6.6,
+       7.8,
+       13.4,
+       11.1,
+       9.1,
+       8,
+       7.6,
+       8.4,
        10.1,
-       14.4,
-       11.7,
-       9.3,
+       9.9,
+       6,
+       6.6,
+       8,
+       9.9,
+       10.5,
+       10.5,
+       10.7,
+       9.7,
        8.9,
        8,
-       9.1,
-       9.7,
-       10.3,
-       7.8,
-       8,
-       7,
-       9.9,
-       11.1,
-       11.3,
-       11.1,
-       11.3,
-       10.1,
-       8.6,
        8.7,
        8.6,
        9.1,
@@ -19566,25 +19581,25 @@ window.FISHING_DATA = {
        115,
        95,
        93,
-       169,
-       216,
-       238,
-       230,
-       227,
+       123,
+       214,
+       231,
+       225,
        228,
-       209,
-       201,
+       223,
+       199,
+       194,
        198,
-       202,
-       189,
-       156,
-       168,
-       163,
-       163,
-       151,
-       145,
-       136,
-       127,
+       192,
+       195,
+       166,
+       167,
+       166,
+       153,
+       152,
+       117,
+       109,
+       123,
        126,
        122,
        120,
@@ -19736,25 +19751,25 @@ window.FISHING_DATA = {
        1017.2,
        1017.8,
        1017.9,
-       1017.4,
-       1017.9,
        1018.1,
-       1017.7,
-       1017,
-       1016.6,
-       1015.8,
-       1015.7,
-       1015.9,
-       1016.4,
-       1016.4,
-       1016.5,
-       1016.7,
-       1016.8,
+       1018.4,
+       1018.8,
+       1017.9,
+       1018.3,
+       1017.6,
        1016.2,
+       1015.3,
        1016,
+       1017.2,
+       1017.3,
+       1016.8,
+       1016.4,
+       1016.7,
+       1016.4,
+       1015.4,
+       1015.3,
        1015.6,
-       1015.2,
-       1015.2,
+       1016,
        1014.9,
        1014.7,
        1015,
@@ -19906,6 +19921,12 @@ window.FISHING_DATA = {
        0,
        0,
        0,
+       1,
+       0,
+       0,
+       0,
+       1,
+       1,
        0,
        0,
        0,
@@ -19915,14 +19936,8 @@ window.FISHING_DATA = {
        0,
        0,
        0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       2,
-       90,
-       0,
+       18,
+       7,
        0,
        0,
        1,
@@ -20076,25 +20091,25 @@ window.FISHING_DATA = {
        63,
        70,
        73,
-       71,
-       54,
-       47,
-       47,
-       47,
-       48,
-       47,
-       47,
-       51,
-       57,
-       64,
-       69,
-       75,
        74,
-       71,
+       56,
+       48,
+       48,
+       48,
+       49,
+       48,
+       48,
+       51,
+       59,
+       66,
        72,
-       70,
-       67,
-       68,
+       77,
+       76,
+       74,
+       75,
+       76,
+       76,
+       72,
        67,
        65,
        65,
@@ -20261,7 +20276,7 @@ window.FISHING_DATA = {
        0,
        0,
        0,
-       3,
+       0,
        0,
        0,
        0,
@@ -20351,7 +20366,7 @@ window.FISHING_DATA = {
        45,
        3,
        0,
-       3,
+       0,
        61,
        80
       ]
@@ -20360,7 +20375,7 @@ window.FISHING_DATA = {
     "nws": [
      {
       "name": "Today",
-      "start": "2026-12-21T08:00:00-06:00",
+      "start": "2026-12-21T09:00:00-06:00",
       "temp_f": 63,
       "wind": "SSW 5 mph",
       "short": "Sunny",
@@ -20470,10 +20485,6 @@ window.FISHING_DATA = {
       "name": "CHPT1-CHEATHAM.Elev-Pool.Inst.1Hour.0.man-rev",
       "units": "ft",
       "values": [
-       [
-        1797087600000,
-        384.55999999999995
-       ],
        [
         1797091200000,
         384.47999999999996
@@ -21333,10 +21344,6 @@ window.FISHING_DATA = {
       "units": "ft",
       "values": [
        [
-        1797087600000,
-        360.2
-       ],
-       [
         1797091200000,
         360.24999999999994
        ],
@@ -22194,10 +22201,6 @@ window.FISHING_DATA = {
       "name": "ASHT1-CHEATHAM.Flow.Ave.1Hour.1Hour.man-rev",
       "units": "cfs",
       "values": [
-       [
-        1797087600000,
-        22284.00000013674
-       ],
        [
         1797091200000,
         22361.999999989268
@@ -23057,10 +23060,6 @@ window.FISHING_DATA = {
       "units": "cfs",
       "values": [
        [
-        1797087600000,
-        22284.00000013674
-       ],
-       [
         1797091200000,
         22361.999999989268
        ],
@@ -23918,10 +23917,6 @@ window.FISHING_DATA = {
       "name": "ASHT1-CHEATHAM.Flow-Spillway.Ave.1Hour.1Hour.man-rev",
       "units": "cfs",
       "values": [
-       [
-        1797087600000,
-        0
-       ],
        [
         1797091200000,
         0
@@ -24781,10 +24776,6 @@ window.FISHING_DATA = {
       "units": "cfs",
       "values": [
        [
-        1797087600000,
-        17892.973507300874
-       ],
-       [
         1797091200000,
         15412.828505460793
        ],
@@ -25641,10 +25632,6 @@ window.FISHING_DATA = {
     },
     "forecast": {
      "flow": [
-      [
-       1797087600000,
-       14400.000000000002
-      ],
       [
        1797091200000,
        14400.000000000002
@@ -26888,13 +26875,13 @@ window.FISHING_DATA = {
       [
        1798207200000,
        7024.390000000001
+      ],
+      [
+       1798210800000,
+       7024.390000000001
       ]
      ],
      "spill": [
-      [
-       1797087600000,
-       0
-      ],
       [
        1797091200000,
        0
@@ -28138,13 +28125,13 @@ window.FISHING_DATA = {
       [
        1798207200000,
        0
+      ],
+      [
+       1798210800000,
+       0
       ]
      ],
      "gen_mw": [
-      [
-       1797087600000,
-       36
-      ],
       [
        1797091200000,
        36
@@ -29198,9 +29185,9 @@ window.FISHING_DATA = {
        "lat": 36.27055556,
        "lon": -87.0761111,
        "distance_mi": 8.8,
-       "gage_height_ft": 17.37,
-       "gage_height_time": "2026-12-21T08:00-06:00",
-       "gage_change_24h_ft": -0.17
+       "gage_height_ft": 17.35,
+       "gage_height_time": "2026-12-21T09:00-06:00",
+       "gage_change_24h_ft": -0.13
       },
       "bordeaux": {
        "site": "03431514",
@@ -29208,13 +29195,12 @@ window.FISHING_DATA = {
        "lat": 36.1889717,
        "lon": -86.8283959,
        "distance_mi": 23.7,
-       "water_temp_f": 49.8,
-       "water_temp_time": "2026-12-21T07:45-06:00",
-       "water_temp_change_24h_f": -0.4,
+       "water_temp_f": 50,
+       "water_temp_time": "2026-12-21T08:45-06:00",
+       "water_temp_change_24h_f": -0.2,
        "gage_height_ft": 16.42,
-       "gage_height_time": "2026-12-21T07:45-06:00",
-       "gage_change_24h_ft": -0.06,
-       "elevation_ft": 385.44
+       "gage_height_time": "2026-12-21T08:45-06:00",
+       "gage_change_24h_ft": -0.08
       },
       "below": {
        "site": "03435000",
@@ -29224,9 +29210,9 @@ window.FISHING_DATA = {
        "distance_mi": 0.4
       }
      },
-     "water_temp_f": 49.8,
-     "water_temp_time": "2026-12-21T07:45-06:00",
-     "water_temp_change_24h_f": -0.4,
+     "water_temp_f": 50,
+     "water_temp_time": "2026-12-21T08:45-06:00",
+     "water_temp_change_24h_f": -0.2,
      "water_temp_source": "USGS 03431514 Cumberland River near Bordeaux, TN (upriver)",
      "water_temp_distance_mi": 23.7,
      "dam_temp_note": "The USACE Cheatham tailwater temperature sensor last reported in October 2025.",
@@ -29440,10 +29426,12 @@ window.FISHING_DATA = {
      ],
      "preschedule_url": "https://www.lrn-wc.usace.army.mil/preschedule.shtml"
     },
-    "notes": []
+    "notes": [
+     "USGS 03431514 63160 unavailable: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
+    ]
    },
-   "updated_iso": "2026-12-21T08:39:49-06:00",
-   "updated_label": "Mon Dec 21, 2026 8:39 AM CT"
+   "updated_iso": "2026-12-21T09:49:48-06:00",
+   "updated_label": "Mon Dec 21, 2026 9:49 AM CT"
   }
  }
 };

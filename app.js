@@ -820,6 +820,7 @@
         var a0 = facings[0], a1 = facings[facings.length - 1];
         var span = ((a1 - a0) % 360 + 360) % 360;
         for (var aa = 0; aa <= span + 0.01; aa += 4) arc.push(destPoint(st.lat, st.lon, a0 + aa, STAND_RADIUS_M + 22));
+        if (span % 4 > 0.01) arc.push(destPoint(st.lat, st.lon, a1, STAND_RADIUS_M + 22)); // end the arc exactly on the last facing
         standLayers.push(L.polyline(arc, { color: '#000000', weight: 5, opacity: 0.55, dashArray: '7 6' }).addTo(standMap));
         standLayers.push(L.polyline(arc, { color: '#ffffff', weight: 3, opacity: 0.95, dashArray: '7 6' }).addTo(standMap));
         facings = [];
