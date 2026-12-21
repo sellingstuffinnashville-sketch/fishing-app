@@ -230,7 +230,7 @@
     if (!DATA || !DATA.days) { app.innerHTML = '<p class="err">Data did not load. Tap Refresh.</p>'; return; }
     if (selected >= DATA.days.length) selected = 0;
     document.getElementById('updated').textContent = 'Updated ' + DATA.updated_label + (DATA.refreshed_label ? ' · Refreshed ' + DATA.refreshed_label : '');
-    app.innerHTML = renderTabs(DATA) + '<div id="summary-wrap">' + renderSummary(DATA) + '</div>' + renderReport(DATA)
+    app.innerHTML = renderReport(DATA) + renderTabs(DATA) + '<div id="summary-wrap">' + renderSummary(DATA) + '</div>'
       + '<div id="details">' + renderDetails(DATA) + '</div>';
     Array.prototype.forEach.call(app.querySelectorAll('.tab'), function (b) {
       b.addEventListener('click', function () {
@@ -502,6 +502,19 @@
     } else h += '<div class="loc-glance">Data did not load</div>';
     h += '<div class="loc-go">Open fishing forecast &#8250;</div></a>';
 
+    // Cheatham Dam card
+    var cd = CDATA && CDATA.days ? CDATA.days[0] : null;
+    h += '<a class="loc-card" href="#cheatham" id="card-cheatham"><div class="loc-top"><div>'
+      + '<div class="loc-name">Cheatham Dam, TN</div><div class="loc-place">Cumberland River &middot; Striped &amp; White Bass &middot; Lock A &amp; Tailwater</div></div>'
+      + '<span class="loc-kind">' + ICONS.fish + 'Fishing Forecast</span></div>';
+    if (cd) {
+      var cdm = CDATA.dam;
+      h += '<div class="loc-day">Today, ' + esc(cd.label.short) + '</div><div class="gpills">' + scorePill('Comfort', cd.comfort) + scorePill('Fishing', cd.fish) + '</div>';
+      h += '<div class="loc-glance">' + ICONS.level + 'Pool ' + num(cdm.pool_ft, 2) + ' ft &middot; Tailwater ' + num(cdm.tailwater_ft, 2) + ' ft &middot; Discharge ' + comma(cdm.discharge_cfs) + ' cfs<br>'
+        + esc(cd.weather.sky) + ', ' + num(cd.weather.low_f) + '&deg; to ' + num(cd.weather.high_f) + '&deg;F &middot; Wind ' + esc(cd.weather.daylight_wind_dir) + ' ' + num(cd.weather.daylight_wind_kt) + ' kt</div>';
+    } else h += '<div class="loc-glance">Data did not load</div>';
+    h += '<div class="loc-go">Open fishing forecast &#8250;</div></a>';
+
     // Rhine card
     var rd = RDATA && RDATA.days ? RDATA.days[0] : null;
     h += '<a class="loc-card hunt" href="#rhine" id="card-rhine"><div class="loc-top"><div>'
@@ -515,18 +528,6 @@
     } else h += '<div class="loc-glance">Data did not load</div>';
     h += '<div class="loc-go">Open hunting forecast &#8250;</div></a>';
 
-    // Cheatham Dam card
-    var cd = CDATA && CDATA.days ? CDATA.days[0] : null;
-    h += '<a class="loc-card" href="#cheatham" id="card-cheatham"><div class="loc-top"><div>'
-      + '<div class="loc-name">Cheatham Dam, TN</div><div class="loc-place">Cumberland River &middot; Striped &amp; White Bass &middot; Lock A &amp; Tailwater</div></div>'
-      + '<span class="loc-kind">' + ICONS.fish + 'Fishing Forecast</span></div>';
-    if (cd) {
-      var cdm = CDATA.dam;
-      h += '<div class="loc-day">Today, ' + esc(cd.label.short) + '</div><div class="gpills">' + scorePill('Comfort', cd.comfort) + scorePill('Fishing', cd.fish) + '</div>';
-      h += '<div class="loc-glance">' + ICONS.level + 'Pool ' + num(cdm.pool_ft, 2) + ' ft &middot; Tailwater ' + num(cdm.tailwater_ft, 2) + ' ft &middot; Discharge ' + comma(cdm.discharge_cfs) + ' cfs<br>'
-        + esc(cd.weather.sky) + ', ' + num(cd.weather.low_f) + '&deg; to ' + num(cd.weather.high_f) + '&deg;F &middot; Wind ' + esc(cd.weather.daylight_wind_dir) + ' ' + num(cd.weather.daylight_wind_kt) + ' kt</div>';
-    } else h += '<div class="loc-glance">Data did not load</div>';
-    h += '<div class="loc-go">Open fishing forecast &#8250;</div></a>';
     app.innerHTML = h;
 
     var f = '<h2>About</h2><ul><li>Each location opens its own forecast. Tap Refresh on a location page to pull live data.</li>';
@@ -734,13 +735,16 @@
         + stands.map(function (st, i) { return '<button type="button" class="jbtn" data-i="' + i + '" aria-pressed="' + (standFocus === i) + '">' + esc(st.name) + '</button>'; }).join('')
         + '</div>';
     }
+    h += '<div class="map-readout map-readout-top" id="map-readout"></div>';
     h += '<div class="map-wrap"><div id="stand-map" aria-label="Satellite map of deer stands"></div>'
-      + '<div class="map-readout" id="map-readout"></div>'
       + '<div class="map-north" aria-hidden="true"><span>N</span><svg viewBox="0 0 20 26"><path d="M10 2 L16 22 L10 17 L4 22 Z" fill="#fff" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/></svg></div>'
       + '<div class="map-legend"><span><i class="lg lg-good"></i>Good</span><span><i class="lg lg-caut"></i>Caution</span><span><i class="lg lg-bad"></i>Bad</span><span><i class="lg lg-neu"></i>Multi</span><span><i class="lg lg-face"></i>Stand faces</span></div>'
       + '</div>';
     h += '<div class="map-readout map-readout-all" id="map-readout-all" hidden></div>';
-    h += '<p class="src map-note">Scent cone fans out downwind from the stand (wind FROM direction + 180&deg;). Satellite imagery: Esri World Imagery.</p>';
+    h += '<div class="basemap-row"><span class="bm-k">Satellite</span><div class="basemap-switch" role="group" aria-label="Satellite imagery source">'
+      + ['google', 'usgs', 'esri'].map(function (k) { return '<button type="button" class="blbtn" data-bl="' + k + '" aria-pressed="' + (k === baseLayerKey) + '">' + BASE_LAYERS[k].name + '</button>'; }).join('')
+      + '</div></div>';
+    h += '<p class="src map-note">Scent cone fans out downwind from the stand (wind FROM direction + 180&deg;).</p>';
     h += '<div class="stand-list">';
     stands.forEach(function (st, i) {
       h += '<div class="stand-card' + (i === standFocus ? ' focused' : '') + '" data-i="' + i + '">';
@@ -806,6 +810,7 @@
     standLayers = [];
     var ds = RDATA.days[rselected].date;
     RDATA.stands.forEach(function (st, i) {
+      if (standFocus !== -1 && i !== standFocus) return; // single-stand view: hide neighboring stands entirely
       var w = standWin(st, ds, standPeriod);
       var focus = i === standFocus;
       // facing sightline (dashed white), drawn first so it sits under the cone
@@ -840,10 +845,13 @@
         standLayers.push(L.marker(cEnd, { interactive: false, icon: L.divIcon({ className: 'cone-arrow', iconSize: [20, 20], iconAnchor: [10, 10],
           html: '<svg viewBox="0 0 20 20" style="transform:rotate(' + w.downwind_deg + 'deg)"><path d="M10 1 L18 18 L10 13.5 L2 18 Z" fill="' + col + '" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>' }) }).addTo(standMap));
       }
-      var pin = L.marker([st.lat, st.lon], { icon: L.divIcon({ className: 'stand-pin', iconSize: [22, 22], iconAnchor: [11, 11],
-        html: '<span class="pin-dot' + (i === standFocus ? ' sel' : '') + '"></span><span class="pin-label' + (i === standFocus ? ' sel' : '') + ' pos-' + labelPos(st, i) + '">' + esc(st.name) + '</span>' }) }).addTo(standMap);
-      (function (idx) { pin.on('click', function () { focusStand(idx); }); })(i);
-      standLayers.push(pin);
+      // Stand dot as a circleMarker on the same vector layer/projection as the cone and sightlines: exact GPS point.
+      var dot = L.circleMarker([st.lat, st.lon], { radius: 9, color: '#ffd23f', weight: 3,
+        fillColor: '#ffffff', fillOpacity: 1, className: 'stand-dot' }).addTo(standMap);
+      var lab = L.marker([st.lat, st.lon], { interactive: false, keyboard: false, icon: L.divIcon({ className: 'stand-label-anchor', iconSize: [0, 0], iconAnchor: [0, 0],
+        html: '<span class="pin-label sel pos-' + labelPos(st, i) + '">' + esc(st.name) + '</span>' }) }).addTo(standMap);
+      (function (idx) { dot.on('click', function () { focusStand(idx); }); })(i);
+      standLayers.push(dot, lab);
     });
     updateReadout();
     if (standFocus === -1) fitAllStands();
@@ -869,12 +877,18 @@
   }
   function applyStandView() {
     if (!standMap || !window.L) return;
+    standMap.invalidateSize(false);
     if (standFocus === -1) {
       // provisional fit; refined after labels are drawn (see drawStandLayers)
       var ro = null;
       standMap.fitBounds(window.L.latLngBounds(RDATA.stands.map(function (s) { return [s.lat, s.lon]; })), { paddingTopLeft: [44, (ro ? ro.offsetHeight : 120) + 42], paddingBottomRight: [44, 104], animate: false });
     } else {
-      standMap.setView(standView(RDATA.stands[standFocus]), 17, { animate: false });
+      standMap.invalidateSize(false);
+      // frame ~400 yd x 400 yd: +/-200 yd (182.88 m) from the stand in every direction
+      var stf = RDATA.stands[standFocus];
+      var fb = window.L.latLngBounds([destPoint(stf.lat, stf.lon, 0, 182.88), destPoint(stf.lat, stf.lon, 90, 182.88),
+        destPoint(stf.lat, stf.lon, 180, 182.88), destPoint(stf.lat, stf.lon, 270, 182.88)]);
+      standMap.fitBounds(fb, { padding: [0, 0], animate: false });
     }
   }
   function focusStand(i) {
@@ -892,20 +906,42 @@
     drawStandLayers();
   }
 
+  // Satellite base layers: Google Satellite by default, USGS and Esri as backups
+  var BASE_LAYERS = {
+    google: { name: 'Google', url: 'https://mt{s}.google.com/vt/lyrs=s&x={x}&y={y}&z={z}', opts: { subdomains: ['0', '1', '2', '3'], maxZoom: 20, maxNativeZoom: 20, attribution: 'Imagery &copy; Google' } },
+    usgs: { name: 'USGS', url: 'https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}', opts: { maxZoom: 20, maxNativeZoom: 16, attribution: 'Imagery &copy; USGS National Map' } },
+    esri: { name: 'Esri', url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', opts: { maxZoom: 20, maxNativeZoom: 19, attribution: 'Imagery &copy; Esri, Maxar, Earthstar Geographics' } }
+  };
+  var baseLayerKey = 'google';
+  try { var savedBase = localStorage.getItem('fa-basemap'); if (savedBase && BASE_LAYERS[savedBase]) baseLayerKey = savedBase; } catch (e) {}
+  var baseLayer = null;
+  function setBaseLayer(key) {
+    if (!standMap || !window.L || !BASE_LAYERS[key]) return;
+    if (baseLayer) standMap.removeLayer(baseLayer);
+    baseLayerKey = key;
+    try { localStorage.setItem('fa-basemap', key); } catch (e) {}
+    window.__standTilesLoaded = false;
+    window.__standBaseLayer = key;
+    baseLayer = window.L.tileLayer(BASE_LAYERS[key].url, BASE_LAYERS[key].opts).addTo(standMap);
+    baseLayer.on('load', function () { window.__standTilesLoaded = true; });
+    Array.prototype.forEach.call(document.querySelectorAll('.blbtn'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-bl') === key)); });
+  }
+
   function initStands() {
     var el = document.getElementById('stand-map');
     if (standMap) { standMap.remove(); standMap = null; standLayers = []; }
     if (!el || !RDATA.stands || !RDATA.stands.length) return;
     if (!window.L) { el.innerHTML = '<p class="err">Map library did not load. Stand wind data is listed below.</p>'; return; }
     var L = window.L;
-    standMap = L.map(el, { zoomControl: false, attributionControl: true, scrollWheelZoom: false });
+    standMap = L.map(el, { zoomControl: false, attributionControl: true, scrollWheelZoom: false, zoomSnap: 0.1 });
     applyStandView();
-    var tiles = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
-      maxZoom: 19, attribution: 'Imagery &copy; Esri, Maxar, Earthstar Geographics' }).addTo(standMap);
-    tiles.on('load', function () { window.__standTilesLoaded = true; });
+    setBaseLayer(baseLayerKey);
     drawStandLayers();
     Array.prototype.forEach.call(document.querySelectorAll('.ptab'), function (b) {
       b.addEventListener('click', function () { setStandPeriod(b.getAttribute('data-p')); });
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.blbtn'), function (b) {
+      b.addEventListener('click', function () { setBaseLayer(b.getAttribute('data-bl')); });
     });
     Array.prototype.forEach.call(document.querySelectorAll('.spbox'), function (b) {
       b.addEventListener('click', function () { standFocus = +b.getAttribute('data-i'); setStandPeriod(b.getAttribute('data-p')); focusStand(standFocus); });
@@ -1314,10 +1350,10 @@
     if (cselected >= CDATA.days.length) cselected = 0;
     document.getElementById('updated').textContent = 'Updated ' + CDATA.updated_label + (CDATA.refreshed_label ? ' · Refreshed ' + CDATA.refreshed_label : '');
     function body() {
-      return '<div id="summary-wrap">' + renderCheathamSummary(CDATA) + '</div>' + renderRampDecision(CDATA) + renderCheathamReport(CDATA)
+      return '<div id="summary-wrap">' + renderCheathamSummary(CDATA) + '</div>' + renderRampDecision(CDATA)
         + '<div id="details">' + renderCheathamSolunar(CDATA) + renderCheathamWeather(CDATA) + renderCheathamWater(CDATA) + '</div>';
     }
-    app.innerHTML = renderCheathamTabs(CDATA) + body();
+    app.innerHTML = renderCheathamReport(CDATA) + renderCheathamTabs(CDATA) + body();
     Array.prototype.forEach.call(app.querySelectorAll('.tab'), function (b) {
       b.addEventListener('click', function () {
         cselected = +b.getAttribute('data-i');

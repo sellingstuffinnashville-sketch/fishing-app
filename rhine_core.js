@@ -195,6 +195,20 @@
       facingDegs: [60, 155, 225],
       badWinds: [],
       cautionWinds: []
+    },
+    {
+      id: 'new-stand',
+      name: 'New Stand', labelPos: 'right',
+      lat: 31.9690064, lon: -83.2643281,
+      mapsUrl: 'https://maps.app.goo.gl/fYRaza6mJVtPid52A',
+      note: 'Open WNW\u2013ESE \u00b7 Avoid S/SW winds',
+      shortNote: 'Open WNW\u2013ESE', avoidText: 'Avoid S/SW winds',
+      fieldDir: 'N',
+      facingDeg: 345,
+      facingDegs: [280, 345, 65, 115],
+      facingArc: true,
+      badWinds: ['SE', 'SSE', 'S', 'SSW', 'SW', 'WSW'],
+      cautionWinds: ['ESE', 'E', 'W', 'WNW']
     }
   ];
   var PERIODS = [
